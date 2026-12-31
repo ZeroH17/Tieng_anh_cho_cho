@@ -1,0 +1,4793 @@
+[
+  {
+    "unit": 1,
+    "lessonId": "a1-01",
+    "title": "Hello! Nice to Meet You",
+    "grammarSummary": {
+      "title": "The verb be: am, is, are",
+      "points": [
+        "Short form",
+        "I am a student.",
+        "You are my friend.",
+        "He is a teacher.",
+        "She is a student.",
+        "It is a pen.",
+        "Use am only with I.",
+        "Use is with he, she and it."
+      ]
+    },
+    "mainReading": {
+      "id": "read-a1-01",
+      "kind": "reading",
+      "unit": 1,
+      "lessonId": "a1-01",
+      "title": "My First Day",
+      "subtitle": "Unit 1 • Đọc hiểu & Đúng/Sai + Trắc nghiệm",
+      "cefr": "A1",
+      "paragraphs": [
+        "Hello! My name is Sara. I am twenty years old. I am a student. Today is my first day at a new English school. My teacher is Mr Brown. He is very kind. In my class there are ten students. My new friend is Maria. She is from Spain. She is nice and funny. In my bag, I have two books, a pen and a phone. At the end of the day, I say,",
+        "\"Goodbye, Mr Brown! See you tomorrow.\""
+      ],
+      "questions": [
+        {
+          "id": "a1-r01-tf1",
+          "type": "tf",
+          "prompt": "Sara is a teacher.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r01-tf2",
+          "type": "tf",
+          "prompt": "Mr Brown is kind.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r01-tf3",
+          "type": "tf",
+          "prompt": "There are ten students in the class.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r01-tf4",
+          "type": "tf",
+          "prompt": "Maria is from Italy.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r01-tf5",
+          "type": "tf",
+          "prompt": "Sara has two books in her bag.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r01-q1",
+          "type": "mcq",
+          "prompt": "How old is Sara?",
+          "options": [
+            "twelve",
+            "twenty",
+            "two"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r01-q2",
+          "type": "mcq",
+          "prompt": "Who is Maria?",
+          "options": [
+            "Sara's teacher",
+            "Sara's new friend",
+            "Sara's mother"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r01-q3",
+          "type": "mcq",
+          "prompt": "What does Sara say at the end of the day?",
+          "options": [
+            "Good morning",
+            "Goodbye",
+            "Thank you"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "story": {
+      "id": "story-a1-01",
+      "kind": "story",
+      "unit": 1,
+      "lessonId": "a1-01",
+      "title": "Room 7, Episode 1: The Black Phone",
+      "subtitle": "Tập 1/12 • Truyện dài kỳ Room 7",
+      "cefr": "A1",
+      "paragraphs": [
+        "It is Monday morning. Anna is at her new school. She is early, and Room 7 is empty. On a desk, there is a black phone. \"Hello? Is this your phone?\" Anna asks. Nobody answers.",
+        "Then the phone rings. On the screen, it says \"Mum\". Anna answers. \"Hello?\"",
+        "\"Leo? Is that you?\" a woman asks.",
+        "\"No, sorry. My name is Anna. This is not my phone.\"",
+        "\"Oh no! It's my son's phone. His name is Leo. He's twenty, and he's a student at your school. Please help me!\" Anna looks at the phone. There is a photo on the screen: a young man with a big smile and a red bag.",
+        "Is this Leo? And where is he?"
+      ],
+      "questions": [
+        {
+          "id": "a1-st01-q1",
+          "type": "mcq",
+          "prompt": "Where is Anna?",
+          "options": [
+            "in Room 7",
+            "in Room 5",
+            "at home"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-st01-q2",
+          "type": "mcq",
+          "prompt": "What colour is the phone?",
+          "options": [
+            "white",
+            "black",
+            "blue"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-st01-q3",
+          "type": "mcq",
+          "prompt": "Who is Leo?",
+          "options": [
+            "Anna's friend",
+            "the teacher",
+            "the woman's son"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "a1-st01-q4",
+          "type": "mcq",
+          "prompt": "How old is Leo?",
+          "options": [
+            "twelve",
+            "twenty",
+            "thirty"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "practice": {
+      "fillGrammar": [
+        {
+          "id": "u01-g1",
+          "sentence": "I ___ a student.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "am"
+        },
+        {
+          "id": "u01-g2",
+          "sentence": "She ___ my teacher.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "is"
+        },
+        {
+          "id": "u01-g3",
+          "sentence": "You ___ my friend.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "are"
+        },
+        {
+          "id": "u01-g4",
+          "sentence": "It ___ a book.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "is"
+        },
+        {
+          "id": "u01-g5",
+          "sentence": "He ___ a doctor.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "is"
+        },
+        {
+          "id": "u01-g6",
+          "sentence": "___ name is Tom.",
+          "options": [
+            "My",
+            "I",
+            "Me"
+          ],
+          "answer": "My"
+        },
+        {
+          "id": "u01-g7",
+          "sentence": "It is ___ pen.",
+          "options": [
+            "a",
+            "an"
+          ],
+          "answer": "a"
+        },
+        {
+          "id": "u01-g8",
+          "sentence": "It is ___ apple.",
+          "options": [
+            "a",
+            "an"
+          ],
+          "answer": "an"
+        },
+        {
+          "id": "u01-g9",
+          "sentence": "This is Anna. ___ name is Anna.",
+          "options": [
+            "His",
+            "Her",
+            "My"
+          ],
+          "answer": "Her"
+        },
+        {
+          "id": "u01-g10",
+          "sentence": "\"Are you a teacher?\" \"No, I'm ___ .\"",
+          "options": [
+            "not",
+            "no",
+            "isn't"
+          ],
+          "answer": "not"
+        }
+      ],
+      "wordOrder": [
+        {
+          "id": "u01-wo1",
+          "tokens": [
+            "My",
+            "is",
+            "Sara",
+            "name"
+          ],
+          "answer": "My name is Sara."
+        },
+        {
+          "id": "u01-wo2",
+          "tokens": [
+            "a",
+            "student",
+            "I",
+            "am"
+          ],
+          "answer": "I am a student."
+        },
+        {
+          "id": "u01-wo3",
+          "tokens": [
+            "She",
+            "my",
+            "friend",
+            "is"
+          ],
+          "answer": "She is my friend."
+        },
+        {
+          "id": "u01-wo4",
+          "tokens": [
+            "name",
+            "your",
+            "is",
+            "What",
+            "?"
+          ],
+          "answer": "What is your name?"
+        },
+        {
+          "id": "u01-wo5",
+          "tokens": [
+            "to",
+            "you",
+            "Nice",
+            "meet"
+          ],
+          "answer": "Nice to meet you."
+        }
+      ],
+      "errorCorrection": [
+        {
+          "id": "u01-ef1",
+          "wrongSentence": "I is a teacher.",
+          "answer": "I am a teacher."
+        },
+        {
+          "id": "u01-ef2",
+          "wrongSentence": "She are my friend.",
+          "answer": "She is my friend."
+        },
+        {
+          "id": "u01-ef3",
+          "wrongSentence": "It is a apple.",
+          "answer": "It is an apple."
+        },
+        {
+          "id": "u01-ef4",
+          "wrongSentence": "My name Tom.",
+          "answer": "My name is Tom."
+        }
+      ]
+    },
+    "writingPrompt": {
+      "id": "write-a1-01",
+      "unit": 1,
+      "lessonId": "a1-01",
+      "title": "About me",
+      "modelParagraph": "Hello! My name is Adam. I am nineteen years old. I am a student. My friend is Sam. He is very nice. Nice to meet you!",
+      "sentenceFrames": [
+        "Hello! My name is ___.",
+        "I am ___ years old.",
+        "I am a ___.",
+        "My friend is ___.",
+        "He / She is very ___."
+      ],
+      "checklist": [
+        "I wrote my name",
+        "I used I am or I'm",
+        "I used He is or She is",
+        "Every sentence starts with a capital letter",
+        "Every sentence ends with a full stop (.)"
+      ],
+      "minWords": 25
+    }
+  },
+  {
+    "unit": 2,
+    "lessonId": "a1-02",
+    "title": "Where Are You From?",
+    "grammarSummary": {
+      "title": "be with we, you, they + not",
+      "points": [
+        "Now use be with all people, and say what is NOT true. Read, listen and repeat.",
+        "Short form",
+        "I'm from Egypt.",
+        "You're from Japan.",
+        "he / she / it",
+        "he's / she's / it's",
+        "She's from India.",
+        "We're from Brazil."
+      ]
+    },
+    "mainReading": {
+      "id": "read-a1-02",
+      "kind": "reading",
+      "unit": 2,
+      "lessonId": "a1-02",
+      "title": "My Class Is a Small World",
+      "subtitle": "Unit 2 • Đọc hiểu & Đúng/Sai + Trắc nghiệm",
+      "cefr": "A1",
+      "paragraphs": [
+        "Hi! I'm Ana. I'm twenty-three, and I'm from Brazil. Now I'm a student at an English school in London. London is a big and beautiful city, but it is cold in winter! My class is a small world. There are twelve students from eight countries. Ken and Yumi are from Japan. They are very friendly. Omar is from Egypt. He is funny, and his English is very good. Priya is Indian, and Marco is Italian. My best friend in the class is Chloé. She is French, and she is twenty-one. Our teacher is Mrs Green. She is British.",
+        "She is not young, but she is very kind. We are all different, but we all speak one language in class: English!"
+      ],
+      "questions": [
+        {
+          "id": "a1-r02-tf1",
+          "type": "tf",
+          "prompt": "Ana is from Brazil.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r02-tf2",
+          "type": "tf",
+          "prompt": "London is small.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r02-tf3",
+          "type": "tf",
+          "prompt": "Ken and Yumi are from China.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r02-tf4",
+          "type": "tf",
+          "prompt": "Chloé is French.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r02-tf5",
+          "type": "tf",
+          "prompt": "The teacher is American.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r02-q1",
+          "type": "mcq",
+          "prompt": "How old is Ana?",
+          "options": [
+            "twenty-one",
+            "twenty-three",
+            "thirty-three"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r02-q2",
+          "type": "mcq",
+          "prompt": "How many students are in the class?",
+          "options": [
+            "eight",
+            "ten",
+            "twelve"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "a1-r02-q3",
+          "type": "mcq",
+          "prompt": "What language do they speak in class?",
+          "options": [
+            "English",
+            "French",
+            "Japanese"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    "story": {
+      "id": "story-a1-02",
+      "kind": "story",
+      "unit": 2,
+      "lessonId": "a1-02",
+      "title": "Room 7, Episode 2: Who Is Leo?",
+      "subtitle": "Tập 2/12 • Truyện dài kỳ Room 7",
+      "cefr": "A1",
+      "paragraphs": [
+        "Anna shows the photo to her classmates. \"Is this Leo?\"",
+        "\"No, it isn't. I'm Ken, and I'm from Japan,\" a young man says.",
+        "\"Sorry, he isn't in our class,\" says Marco, from Italy.",
+        "\"No, and I'm Ana, with one N!\" says a girl from Brazil. Anna asks her teacher, Mrs Green. \"Is Leo a student here?\"",
+        "\"Yes, he is. He's new. He's from Canada, and he's in Room 12.\" Anna goes to Room 12. The room is empty. But on the board, there are three words: \"Leo. Airport. 3 pm.\"",
+        "Anna looks at the clock. It's two o'clock. Is Leo at the airport now? And his phone is here, in Anna's hand! Ken is in the hall. \"Ken, can you help me?\" Anna asks.",
+        "\"Of course!\" Ken says. \"Where to?\"",
+        "\"To the airport!\""
+      ],
+      "questions": [
+        {
+          "id": "a1-st02-q2",
+          "type": "mcq",
+          "prompt": "Where is Leo from?",
+          "options": [
+            "Italy",
+            "Canada",
+            "Japan"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-st02-q3",
+          "type": "mcq",
+          "prompt": "What is on the board?",
+          "options": [
+            "three words",
+            "a map",
+            "a phone number"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-st02-q4",
+          "type": "mcq",
+          "prompt": "What time is it?",
+          "options": [
+            "three o'clock",
+            "twelve o'clock",
+            "two o'clock"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    "practice": {
+      "fillGrammar": [
+        {
+          "id": "u02-g1",
+          "sentence": "We ___ from Brazil.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "are"
+        },
+        {
+          "id": "u02-g2",
+          "sentence": "They ___ Japanese.",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "answer": "are"
+        },
+        {
+          "id": "u02-g3",
+          "sentence": "Paris ___ in France.",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "answer": "is"
+        },
+        {
+          "id": "u02-g4",
+          "sentence": "I'm from Spain. I'm ___ .",
+          "options": [
+            "Spain",
+            "Spanish",
+            "Spanian"
+          ],
+          "answer": "Spanish"
+        },
+        {
+          "id": "u02-g5",
+          "sentence": "Ken is from Japan. He's ___ .",
+          "options": [
+            "Japan",
+            "Japanish",
+            "Japanese"
+          ],
+          "answer": "Japanese"
+        },
+        {
+          "id": "u02-g6",
+          "sentence": "She ___ French. She's Italian.",
+          "options": [
+            "isn't",
+            "aren't",
+            "not"
+          ],
+          "answer": "isn't"
+        },
+        {
+          "id": "u02-g7",
+          "sentence": "They ___ from Canada. They're from the USA.",
+          "options": [
+            "isn't",
+            "aren't",
+            "not"
+          ],
+          "answer": "aren't"
+        },
+        {
+          "id": "u02-g8",
+          "sentence": "We are students. ___ teacher is British.",
+          "options": [
+            "We",
+            "Our",
+            "Their"
+          ],
+          "answer": "Our"
+        },
+        {
+          "id": "u02-g9",
+          "sentence": "Tom and Ana are here. ___ hotel is new.",
+          "options": [
+            "They",
+            "Their",
+            "Our"
+          ],
+          "answer": "Their"
+        },
+        {
+          "id": "u02-g10",
+          "sentence": "\" ___ are you from?\" \"I'm from India.\"",
+          "options": [
+            "What",
+            "Where",
+            "Who"
+          ],
+          "answer": "Where"
+        }
+      ],
+      "wordOrder": [
+        {
+          "id": "u02-wo1",
+          "tokens": [
+            "you",
+            "from",
+            "Where",
+            "are",
+            "?"
+          ],
+          "answer": "Where are you from?"
+        },
+        {
+          "id": "u02-wo2",
+          "tokens": [
+            "Brazil",
+            "from",
+            "I",
+            "am"
+          ],
+          "answer": "I am from Brazil."
+        },
+        {
+          "id": "u02-wo3",
+          "tokens": [
+            "not",
+            "They",
+            "from",
+            "are",
+            "Italy"
+          ],
+          "answer": "They are not from Italy."
+        },
+        {
+          "id": "u02-wo4",
+          "tokens": [
+            "British",
+            "Our",
+            "is",
+            "teacher"
+          ],
+          "answer": "Our teacher is British."
+        },
+        {
+          "id": "u02-wo5",
+          "tokens": [
+            "from",
+            "Is",
+            "she",
+            "Spain",
+            "?"
+          ],
+          "answer": "Is she from Spain?"
+        }
+      ],
+      "errorCorrection": [
+        {
+          "id": "u02-ef1",
+          "wrongSentence": "They is from Egypt.",
+          "answer": "They are from Egypt."
+        },
+        {
+          "id": "u02-ef2",
+          "wrongSentence": "I'm from japan.",
+          "answer": "I'm from Japan."
+        },
+        {
+          "id": "u02-ef3",
+          "wrongSentence": "She is Spain.",
+          "answer": "She is Spanish."
+        },
+        {
+          "id": "u02-ef4",
+          "wrongSentence": "We amn't French.",
+          "answer": "We aren't French."
+        },
+        {
+          "id": "u02-ef5",
+          "wrongSentence": "He isn't from the Canada.",
+          "answer": "He isn't from Canada."
+        }
+      ]
+    },
+    "writingPrompt": {
+      "id": "write-a1-02",
+      "unit": 2,
+      "lessonId": "a1-02",
+      "title": "Me and my friends",
+      "modelParagraph": "Hi! I'm Lucas. I'm twenty-five, and I'm from Brazil. I'm Brazilian. My city is Rio. It is big, hot and beautiful. My friends are Ken and Yumi. They are from Japan. They are Japanese. We are students in London.",
+      "sentenceFrames": [
+        "Hi! I'm ___. I'm ___ years old.",
+        "I'm from ___. I'm ___ .",
+        "My city is ___. It is ___ and ___.",
+        "My friend is ___. He / She is from ___.",
+        "We are ___."
+      ],
+      "checklist": [
+        "I said where I am from",
+        "I said where my friend is from",
+        "I used we are or they are",
+        "Every sentence starts with a capital letter",
+        "Every sentence ends with a full stop (.)"
+      ],
+      "minWords": 25
+    }
+  },
+  {
+    "unit": 3,
+    "lessonId": "a1-03",
+    "title": "My Family",
+    "grammarSummary": {
+      "title": "have got / has got + possessive 's",
+      "points": [
+        "Use have got to talk about family, things and how people look. Read, listen and repeat.",
+        "have got",
+        "Short form",
+        "have got",
+        "I've got",
+        "I've got two brothers.",
+        "have got",
+        "you've got"
+      ]
+    },
+    "mainReading": {
+      "id": "read-a1-03",
+      "kind": "reading",
+      "unit": 3,
+      "lessonId": "a1-03",
+      "title": "My Family Photo",
+      "subtitle": "Unit 3 • Đọc hiểu & Đúng/Sai + Trắc nghiệm",
+      "cefr": "A1",
+      "paragraphs": [
+        "Hi! It's Ana again. This is a photo of my family. We're in our garden in Brazil. My family isn't very big. I've got one brother and one sister. My brother's name is Pedro. He's seventeen, and he's very tall. He's got short dark hair and brown eyes. My sister, Julia, is ten. She's funny, and she's got long curly hair. My parents are Carlos and Paula. My dad is forty-eight, and he's got a beard. My mum is forty-five. She's kind and quiet. My grandmother is in the photo, too. She's seventy-six, and she's got glasses. Oh, and the dog! His name is Max. He's my mum's favourite!"
+      ],
+      "questions": [
+        {
+          "id": "a1-r03-tf1",
+          "type": "tf",
+          "prompt": "Ana has got two brothers.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r03-tf2",
+          "type": "tf",
+          "prompt": "Pedro is very tall.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r03-tf3",
+          "type": "tf",
+          "prompt": "Julia has got short hair.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r03-tf4",
+          "type": "tf",
+          "prompt": "Ana's dad has got a beard.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r03-tf5",
+          "type": "tf",
+          "prompt": "Max is a cat.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r03-q1",
+          "type": "mcq",
+          "prompt": "How old is Pedro?",
+          "options": [
+            "seventeen",
+            "seventy",
+            "seven"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r03-q2",
+          "type": "mcq",
+          "prompt": "Who has got glasses?",
+          "options": [
+            "Ana's mum",
+            "Ana's grandmother",
+            "Julia"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r03-q3",
+          "type": "mcq",
+          "prompt": "Where are they in the photo?",
+          "options": [
+            "in a park",
+            "at school",
+            "in their garden"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    "story": {
+      "id": "story-a1-03",
+      "kind": "story",
+      "unit": 3,
+      "lessonId": "a1-03",
+      "title": "Room 7, Episode 3: At the Airport",
+      "subtitle": "Tập 3/12 • Truyện dài kỳ Room 7",
+      "cefr": "A1",
+      "paragraphs": [
+        "Anna and Ken are at the airport. It's three o'clock, and there are a lot of people.",
+        "\"Look at the photo again,\" Ken says. \"Leo has got a red bag.\" Anna looks around. A young man with a red bag is with an old man and an old woman.",
+        "\"Excuse me. Are you Leo?\" Anna asks.",
+        "\"Yes, I am. Who are you?\"",
+        "\"I'm Anna. And this is your phone!\"",
+        "\"My phone! Thank you!\" Leo smiles. \"This is my grandmother, Jean, and this is my grandfather, Bill. They're from Canada. They're here for my birthday.\"",
+        "\"But why is your phone in Room 7?\" Anna asks. \"Your class is in Room 12.\" Leo laughs. \"My little sister, Mia, has got a guitar lesson in Room 7 on Sundays. I go with her and wait. Sometimes I put my phone on the desk... and then I go home without it!\"",
+        "\"Anna, you're very kind,\" says Leo's grandmother. \"Come to Leo's birthday party on Saturday!\" Then Anna's phone rings. It's Mrs Green. \"Anna, where are you? Your English test is at four o'clock!\"",
+        "Anna looks at the clock. It's half past three!",
+        "\"Ken, quick! The bus!\""
+      ],
+      "questions": [
+        {
+          "id": "a1-st03-q1",
+          "type": "mcq",
+          "prompt": "Who is with Leo?",
+          "options": [
+            "his parents",
+            "his grandparents",
+            "his sister"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-st03-q2",
+          "type": "mcq",
+          "prompt": "Where are Jean and Bill from?",
+          "options": [
+            "Canada",
+            "Japan",
+            "Brazil"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-st03-q3",
+          "type": "mcq",
+          "prompt": "Why is the phone in Room 7?",
+          "options": [
+            "Leo's class is in Room 7.",
+            "Ken has got it.",
+            "Leo's sister has got a lesson there."
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "a1-st03-q4",
+          "type": "mcq",
+          "prompt": "What time is Anna's test?",
+          "options": [
+            "three o'clock",
+            "half past three",
+            "four o'clock"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    "practice": {
+      "fillGrammar": [
+        {
+          "id": "u03-g1",
+          "sentence": "I ___ got two brothers.",
+          "options": [
+            "has",
+            "have",
+            "am"
+          ],
+          "answer": "have"
+        },
+        {
+          "id": "u03-g2",
+          "sentence": "She ___ got blue eyes.",
+          "options": [
+            "has",
+            "have",
+            "is"
+          ],
+          "answer": "has"
+        },
+        {
+          "id": "u03-g3",
+          "sentence": "They ___ got a dog. They've got a cat.",
+          "options": [
+            "hasn't",
+            "haven't",
+            "aren't"
+          ],
+          "answer": "haven't"
+        },
+        {
+          "id": "u03-g4",
+          "sentence": "My dad is young. He ___ got grey hair.",
+          "options": [
+            "hasn't",
+            "haven't",
+            "isn't"
+          ],
+          "answer": "hasn't"
+        },
+        {
+          "id": "u03-g5",
+          "sentence": "My mother's sister is my ___ .",
+          "options": [
+            "uncle",
+            "aunt",
+            "cousin"
+          ],
+          "answer": "aunt"
+        },
+        {
+          "id": "u03-g6",
+          "sentence": "My father's father is my ___ .",
+          "options": [
+            "grandfather",
+            "grandmother",
+            "uncle"
+          ],
+          "answer": "grandfather"
+        },
+        {
+          "id": "u03-g7",
+          "sentence": "Tom is ___ brother. He's ten.",
+          "options": [
+            "Anna",
+            "Annas",
+            "Anna's"
+          ],
+          "answer": "Anna's"
+        },
+        {
+          "id": "u03-g8",
+          "sentence": "\" ___ you got a pet?\" \"Yes, I have.\"",
+          "options": [
+            "Has",
+            "Have",
+            "Are"
+          ],
+          "answer": "Have"
+        },
+        {
+          "id": "u03-g9",
+          "sentence": "\"Has she got a brother?\" \"No, she ___ .\"",
+          "options": [
+            "isn't",
+            "haven't",
+            "hasn't"
+          ],
+          "answer": "hasn't"
+        },
+        {
+          "id": "u03-g10",
+          "sentence": "My aunt's son is my ___ .",
+          "options": [
+            "cousin",
+            "uncle",
+            "brother"
+          ],
+          "answer": "cousin"
+        }
+      ],
+      "wordOrder": [
+        {
+          "id": "u03-wo1",
+          "tokens": [
+            "got",
+            "I",
+            "two",
+            "sisters",
+            "have"
+          ],
+          "answer": "I have got two sisters."
+        },
+        {
+          "id": "u03-wo2",
+          "tokens": [
+            "brother",
+            "got",
+            "you",
+            "a",
+            "Have",
+            "?"
+          ],
+          "answer": "Have you got a brother?"
+        },
+        {
+          "id": "u03-wo3",
+          "tokens": [
+            "name",
+            "is",
+            "Rosa",
+            "My",
+            "mother's"
+          ],
+          "answer": "My mother's name is Rosa."
+        },
+        {
+          "id": "u03-wo4",
+          "tokens": [
+            "She",
+            "hair",
+            "has",
+            "long",
+            "got"
+          ],
+          "answer": "She has got long hair."
+        },
+        {
+          "id": "u03-wo5",
+          "tokens": [
+            "They",
+            "haven't",
+            "children",
+            "got"
+          ],
+          "answer": "They haven't got children."
+        }
+      ],
+      "errorCorrection": [
+        {
+          "id": "u03-ef1",
+          "wrongSentence": "She have got a sister.",
+          "answer": "She has got a sister."
+        },
+        {
+          "id": "u03-ef2",
+          "wrongSentence": "I've got a brother. Her name is Tom.",
+          "answer": "I've got a brother. His name is Tom."
+        },
+        {
+          "id": "u03-ef3",
+          "wrongSentence": "This is the phone of Leo.",
+          "answer": "This is Leo's phone."
+        },
+        {
+          "id": "u03-ef4",
+          "wrongSentence": "Have you got a cat? Yes, I've got.",
+          "answer": "Have you got a cat? Yes, I have."
+        },
+        {
+          "id": "u03-ef5",
+          "wrongSentence": "My sister has got hair long.",
+          "answer": "My sister has got long hair."
+        }
+      ]
+    },
+    "writingPrompt": {
+      "id": "write-a1-03",
+      "unit": 3,
+      "lessonId": "a1-03",
+      "title": "My family",
+      "modelParagraph": "This is my family. I've got a small family. My father's name is Ali. He's fifty, and he's got a beard. My mother's name is Nadia. She's kind and funny. I've got one sister. Her name is Lina. She's fifteen, and she's got long dark hair. We've got a cat. Its name is Bella.",
+      "sentenceFrames": [
+        "I've got a big / small family.",
+        "My father's / mother's name is ___.",
+        "He's / She's ___ years old.",
+        "I've got ___ brother / sister.",
+        "He's / She's got ___ hair and ___ eyes."
+      ],
+      "checklist": [
+        "I wrote about 3 people in my family",
+        "I used have got or has got",
+        "I used 's (my mother's name)",
+        "Every sentence starts with a capital letter",
+        "Every sentence ends with a full stop (.)"
+      ],
+      "minWords": 25
+    }
+  },
+  {
+    "unit": 4,
+    "lessonId": "a1-04",
+    "title": "My Day",
+    "grammarSummary": {
+      "title": "Present simple: I work, she works",
+      "points": [
+        "Use the present simple for things you do every day, every week or always. Read, listen and repeat.",
+        "Negative",
+        "don't work",
+        "I work in an office.",
+        "don't work",
+        "You get up early.",
+        "he / she / it",
+        "doesn't work"
+      ]
+    },
+    "mainReading": {
+      "id": "read-a1-04",
+      "kind": "reading",
+      "unit": 4,
+      "lessonId": "a1-04",
+      "title": "Ken's Busy Day",
+      "subtitle": "Unit 4 • Đọc hiểu & Đúng/Sai + Trắc nghiệm",
+      "cefr": "A1",
+      "paragraphs": [
+        "Hi! It's Ken. I'm a student in London, and I've got a job in a café. My day is very busy. I get up at half past six. I have a shower, and I have breakfast: rice and green tea.",
+        "Then I go to school by bus. Classes start at nine o'clock and finish at twelve. I have lunch with my friends, Marco and Lucy. From Tuesday to Friday, I work in the café in the afternoon, from two to six. I get home at half past six. In the evening, I cook dinner and I do my homework.",
+        "I never watch TV, but I sometimes play computer games. I usually go to bed at eleven. And on Sundays? I sleep until ten!"
+      ],
+      "questions": [
+        {
+          "id": "a1-r04-tf1",
+          "type": "tf",
+          "prompt": "Ken gets up at half past six.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r04-tf2",
+          "type": "tf",
+          "prompt": "Ken has coffee for breakfast.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r04-tf3",
+          "type": "tf",
+          "prompt": "Classes finish at twelve.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r04-tf4",
+          "type": "tf",
+          "prompt": "Ken watches TV in the evening.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r04-tf5",
+          "type": "tf",
+          "prompt": "On Sundays, Ken gets up early.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r04-q1",
+          "type": "mcq",
+          "prompt": "Where does Ken work?",
+          "options": [
+            "in a shop",
+            "in a café",
+            "at school"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r04-q2",
+          "type": "mcq",
+          "prompt": "What time does he get home?",
+          "options": [
+            "half past six",
+            "six o'clock",
+            "half past two"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r04-q3",
+          "type": "mcq",
+          "prompt": "What does he usually do at eleven?",
+          "options": [
+            "He has dinner.",
+            "He does his homework.",
+            "He goes to bed."
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    "story": {
+      "id": "story-a1-04",
+      "kind": "story",
+      "unit": 4,
+      "lessonId": "a1-04",
+      "title": "Room 7, Episode 4: Anna Is Late!",
+      "subtitle": "Tập 4/12 • Truyện dài kỳ Room 7",
+      "cefr": "A1",
+      "paragraphs": [
+        "Anna and Ken run out of the airport. \"The bus!\" Ken says. But the bus doesn't stop. It's full.",
+        "\"Oh no! My test starts at four o'clock,\" Anna says. \"And Mrs Green never waits!\" Leo runs to them. \"Come with us! My mum's car is here.\"",
+        "Leo's mum drives very slowly. \"Sorry,\" she says. \"I always drive slowly in the city!\" At ten past four, Anna and Ken run into Room 7. Everyone is quiet. The tests are on the desks.",
+        "Mrs Green looks at the clock. \"You're late!\"",
+        "\"I'm very sorry, Mrs Green. I've got a very good reason!\" Anna tells her about the phone, Leo and the airport. Mrs Green smiles. \"OK, Anna. Sit down and start now. But you finish at five, like the others.\"",
+        "Anna sits down and opens the test. The first question is: \"Write about your day.\" Anna laughs. Today, that's easy!"
+      ],
+      "questions": [
+        {
+          "id": "a1-st04-q1",
+          "type": "mcq",
+          "prompt": "Why doesn't the bus stop?",
+          "options": [
+            "It's full.",
+            "It's late.",
+            "It's closed."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-st04-q2",
+          "type": "mcq",
+          "prompt": "Who has got a car?",
+          "options": [
+            "Ken",
+            "Leo's mum",
+            "Mrs Green"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-st04-q3",
+          "type": "mcq",
+          "prompt": "What time does Anna arrive at school?",
+          "options": [
+            "four o'clock",
+            "half past three",
+            "ten past four"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "a1-st04-q4",
+          "type": "mcq",
+          "prompt": "What is the first test question?",
+          "options": [
+            "Write about your family.",
+            "Write about your day.",
+            "Write about Leo."
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "practice": {
+      "fillGrammar": [
+        {
+          "id": "u04-g1",
+          "sentence": "I ___ up at six o'clock.",
+          "options": [
+            "get",
+            "gets",
+            "getting"
+          ],
+          "answer": "get"
+        },
+        {
+          "id": "u04-g2",
+          "sentence": "She ___ to work by bus.",
+          "options": [
+            "go",
+            "goes",
+            "gos"
+          ],
+          "answer": "goes"
+        },
+        {
+          "id": "u04-g3",
+          "sentence": "He ___ TV in the evening.",
+          "options": [
+            "watchs",
+            "watch",
+            "watches"
+          ],
+          "answer": "watches"
+        },
+        {
+          "id": "u04-g4",
+          "sentence": "We ___ work on Sundays.",
+          "options": [
+            "doesn't",
+            "don't",
+            "aren't"
+          ],
+          "answer": "don't"
+        },
+        {
+          "id": "u04-g5",
+          "sentence": "My mum ___ drink coffee.",
+          "options": [
+            "doesn't",
+            "don't",
+            "isn't"
+          ],
+          "answer": "doesn't"
+        },
+        {
+          "id": "u04-g6",
+          "sentence": "\" ___ your brother work here?\" \"Yes, he does.\"",
+          "options": [
+            "Do",
+            "Is",
+            "Does"
+          ],
+          "answer": "Does"
+        },
+        {
+          "id": "u04-g7",
+          "sentence": "\"Do you like tea?\" \"No, I ___ .\"",
+          "options": [
+            "don't",
+            "doesn't",
+            "not"
+          ],
+          "answer": "don't"
+        },
+        {
+          "id": "u04-g8",
+          "sentence": "I ___ have breakfast. I'm never hungry in the morning.",
+          "options": [
+            "always",
+            "never",
+            "usually"
+          ],
+          "answer": "never"
+        },
+        {
+          "id": "u04-g9",
+          "sentence": "The film starts ___ eight o'clock.",
+          "options": [
+            "on",
+            "in",
+            "at"
+          ],
+          "answer": "at"
+        },
+        {
+          "id": "u04-g10",
+          "sentence": "I go to the gym ___ Monday.",
+          "options": [
+            "on",
+            "at",
+            "in"
+          ],
+          "answer": "on"
+        }
+      ],
+      "wordOrder": [
+        {
+          "id": "u04-wo1",
+          "tokens": [
+            "seven",
+            "up",
+            "get",
+            "o'clock",
+            "at",
+            "I"
+          ],
+          "answer": "I get up at seven o'clock."
+        },
+        {
+          "id": "u04-wo2",
+          "tokens": [
+            "She",
+            "on",
+            "work",
+            "doesn't",
+            "Sundays"
+          ],
+          "answer": "She doesn't work on Sundays."
+        },
+        {
+          "id": "u04-wo3",
+          "tokens": [
+            "watch",
+            "you",
+            "in",
+            "Do",
+            "TV",
+            "the",
+            "evening",
+            "?"
+          ],
+          "answer": "Do you watch TV in the evening?"
+        },
+        {
+          "id": "u04-wo4",
+          "tokens": [
+            "He",
+            "has",
+            "breakfast",
+            "always"
+          ],
+          "answer": "He always has breakfast."
+        },
+        {
+          "id": "u04-wo5",
+          "tokens": [
+            "What",
+            "time",
+            "the",
+            "does",
+            "class",
+            "start",
+            "?"
+          ],
+          "answer": "What time does the class start?"
+        }
+      ],
+      "errorCorrection": [
+        {
+          "id": "u04-ef1",
+          "wrongSentence": "She work in a hotel.",
+          "answer": "She works in a hotel."
+        },
+        {
+          "id": "u04-ef2",
+          "wrongSentence": "He don't like coffee.",
+          "answer": "He doesn't like coffee."
+        },
+        {
+          "id": "u04-ef3",
+          "wrongSentence": "Do she get up early?",
+          "answer": "Does she get up early?"
+        },
+        {
+          "id": "u04-ef4",
+          "wrongSentence": "I go always to the gym.",
+          "answer": "I always go to the gym."
+        },
+        {
+          "id": "u04-ef5",
+          "wrongSentence": "The class starts in nine o'clock.",
+          "answer": "The class starts at nine o'clock."
+        }
+      ]
+    },
+    "writingPrompt": {
+      "id": "write-a1-04",
+      "unit": 4,
+      "lessonId": "a1-04",
+      "title": "My day",
+      "modelParagraph": "I work in a hospital, so my day starts early. I get up at six o'clock and I have a shower. I have breakfast at half past six: bread, cheese and tea. I go to work by car. I work from seven to three. In the afternoon, I go home and I sleep for one hour. In the evening, I cook dinner with my husband. We often watch a film. I usually go to bed at ten.",
+      "sentenceFrames": [
+        "I get up at ___.",
+        "I have breakfast at ___. I have ___.",
+        "I go to work / school at ___.",
+        "In the evening, I usually ___.",
+        "I go to bed at ___."
+      ],
+      "checklist": [
+        "I wrote 5 or more things I do",
+        "I used times (at seven o'clock)",
+        "I used always / usually / sometimes / never",
+        "Every sentence starts with a capital letter",
+        "Every sentence ends with a full stop (.)"
+      ],
+      "minWords": 25
+    }
+  },
+  {
+    "unit": 5,
+    "lessonId": "a1-05",
+    "title": "Food and Drink",
+    "grammarSummary": {
+      "title": "a / an, some and any",
+      "points": [
+        "Some food you can count (an apple, two apples). Some food you can't count (milk, bread). Read,",
+        "listen and repeat.",
+        "an apple (one)",
+        "I've got an apple.",
+        "I haven't got an apple.",
+        "Have you got an apple?",
+        "apples (two or more)",
+        "There are some apples."
+      ]
+    },
+    "mainReading": {
+      "id": "read-a1-05",
+      "kind": "reading",
+      "unit": 5,
+      "lessonId": "a1-05",
+      "title": "Lucy Loves Food!",
+      "subtitle": "Unit 5 • Đọc hiểu & Đúng/Sai + Trắc nghiệm",
+      "cefr": "A1",
+      "paragraphs": [
+        "Hi, I'm Lucy. I'm from Sydney, in Australia, and I'm a student in London. I love food! For breakfast, I usually have yoghurt with some fruit: a banana or some strawberries. I always drink a big glass of water, but I never drink coffee. I don't like it. For lunch, I have a sandwich or some soup with my friends. On Sundays, after the gym, I'm always very hungry! In the evening, I cook. My favourite dinner is chicken with rice and vegetables. I don't eat a lot of meat, but I like chicken and fish. And my favourite food? Chocolate! There's always some chocolate in my bag."
+      ],
+      "questions": [
+        {
+          "id": "a1-r05-tf1",
+          "type": "tf",
+          "prompt": "Lucy is from Australia.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r05-tf2",
+          "type": "tf",
+          "prompt": "Lucy drinks coffee for breakfast.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r05-tf3",
+          "type": "tf",
+          "prompt": "Lucy has lunch with her friends.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r05-tf4",
+          "type": "tf",
+          "prompt": "Lucy eats a lot of meat.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r05-tf5",
+          "type": "tf",
+          "prompt": "Lucy has got some chocolate in her bag.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r05-q1",
+          "type": "mcq",
+          "prompt": "What does Lucy usually have for breakfast?",
+          "options": [
+            "eggs and bread",
+            "yoghurt and fruit",
+            "cheese and tea"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r05-q2",
+          "type": "mcq",
+          "prompt": "When is Lucy very hungry?",
+          "options": [
+            "after the gym",
+            "in the morning",
+            "at lunch"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r05-q3",
+          "type": "mcq",
+          "prompt": "What is her favourite dinner?",
+          "options": [
+            "fish and potatoes",
+            "pizza",
+            "chicken with rice and vegetables"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    "story": {
+      "id": "story-a1-05",
+      "kind": "story",
+      "unit": 5,
+      "lessonId": "a1-05",
+      "title": "Room 7, Episode 5: Happy Birthday, Leo!",
+      "subtitle": "Tập 5/12 • Truyện dài kỳ Room 7",
+      "cefr": "A1",
+      "paragraphs": [
+        "On Saturday at twelve o'clock, Anna and Ken go to Leo's house. Anna has got some sandwiches, and Ken has got a box of Japanese sweets.",
+        "Leo opens the door. \"Hi! Come in!\" His grandparents, Jean and Bill, are there too. There are pizzas, sandwiches and some orange juice on the table. But there isn't a birthday cake.",
+        "\"Where's the cake?\" Ken asks. Leo's mum comes in from the kitchen. \"Leo, where are the eggs? I want to make the cake now!\" Leo's face goes red. \"Oh no... I haven't got any eggs!\"",
+        "\"No eggs, no cake,\" says his mum.",
+        "\"I can help,\" says Anna. \"My grandmother's chocolate cake doesn't need any eggs!\" Anna and Leo's mum make the cake. At two o'clock, everyone sings \"Happy Birthday\". The cake is delicious!",
+        "Then the doorbell rings. Leo opens the door. It's Mrs Green!",
+        "\"Mrs Green? Why are you here?\" Anna asks. Mrs Green smiles. \"I live next door. And Anna, I've got your test result...\""
+      ],
+      "questions": [
+        {
+          "id": "a1-st05-q1",
+          "type": "mcq",
+          "prompt": "What has Ken got for Leo?",
+          "options": [
+            "some sandwiches",
+            "some Japanese sweets",
+            "a cake"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-st05-q2",
+          "type": "mcq",
+          "prompt": "Why is there no cake?",
+          "options": [
+            "Leo hasn't got any eggs.",
+            "There isn't any milk.",
+            "Leo doesn't like cake."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-st05-q3",
+          "type": "mcq",
+          "prompt": "Who helps Leo's mum make the cake?",
+          "options": [
+            "Ken",
+            "Anna",
+            "Mrs Green"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-st05-q4",
+          "type": "mcq",
+          "prompt": "Where does Mrs Green live?",
+          "options": [
+            "next door",
+            "in Room 7",
+            "in Canada"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    "practice": {
+      "fillGrammar": [
+        {
+          "id": "u05-g1",
+          "sentence": "I'd like ___ apple, please.",
+          "options": [
+            "a",
+            "an",
+            "two"
+          ],
+          "answer": "an"
+        },
+        {
+          "id": "u05-g2",
+          "sentence": "There's ___ milk in the fridge.",
+          "options": [
+            "a",
+            "any",
+            "some"
+          ],
+          "answer": "some"
+        },
+        {
+          "id": "u05-g3",
+          "sentence": "We haven't got ___ bread.",
+          "options": [
+            "some",
+            "any",
+            "a"
+          ],
+          "answer": "any"
+        },
+        {
+          "id": "u05-g4",
+          "sentence": "Are there ___ eggs?",
+          "options": [
+            "any",
+            "a",
+            "an"
+          ],
+          "answer": "any"
+        },
+        {
+          "id": "u05-g5",
+          "sentence": "She ___ like fish.",
+          "options": [
+            "don't",
+            "doesn't",
+            "isn't"
+          ],
+          "answer": "doesn't"
+        },
+        {
+          "id": "u05-g6",
+          "sentence": "\"Do you like tea?\" \"Yes, I ___ .\"",
+          "options": [
+            "like",
+            "am",
+            "do"
+          ],
+          "answer": "do"
+        },
+        {
+          "id": "u05-g7",
+          "sentence": "My brother ___ pizza.",
+          "options": [
+            "love",
+            "loves",
+            "loving"
+          ],
+          "answer": "loves"
+        },
+        {
+          "id": "u05-g8",
+          "sentence": "\"Would you like some cake?\" \"Yes, ___ .\"",
+          "options": [
+            "please",
+            "thank",
+            "I like"
+          ],
+          "answer": "please"
+        },
+        {
+          "id": "u05-g9",
+          "sentence": "How much ___ the apples?",
+          "options": [
+            "is",
+            "are",
+            "do"
+          ],
+          "answer": "are"
+        },
+        {
+          "id": "u05-g10",
+          "sentence": "I like ___ .",
+          "options": [
+            "banana",
+            "bananas",
+            "a bananas"
+          ],
+          "answer": "bananas"
+        }
+      ],
+      "wordOrder": [
+        {
+          "id": "u05-wo1",
+          "tokens": [
+            "don't",
+            "fish",
+            "I",
+            "like"
+          ],
+          "answer": "I don't like fish."
+        },
+        {
+          "id": "u05-wo2",
+          "tokens": [
+            "like",
+            "you",
+            "tea",
+            "some",
+            "Would",
+            "?"
+          ],
+          "answer": "Would you like some tea?"
+        },
+        {
+          "id": "u05-wo3",
+          "tokens": [
+            "any",
+            "milk",
+            "isn't",
+            "There"
+          ],
+          "answer": "There isn't any milk."
+        },
+        {
+          "id": "u05-wo4",
+          "tokens": [
+            "is",
+            "cake",
+            "How",
+            "the",
+            "much",
+            "?"
+          ],
+          "answer": "How much is the cake?"
+        },
+        {
+          "id": "u05-wo5",
+          "tokens": [
+            "bananas",
+            "likes",
+            "apples",
+            "and",
+            "She"
+          ],
+          "answer": "She likes apples and bananas."
+        }
+      ],
+      "errorCorrection": [
+        {
+          "id": "u05-ef1",
+          "wrongSentence": "I like banana.",
+          "answer": "I like bananas."
+        },
+        {
+          "id": "u05-ef2",
+          "wrongSentence": "Are there some eggs?",
+          "answer": "Are there any eggs?"
+        },
+        {
+          "id": "u05-ef3",
+          "wrongSentence": "She don't like coffee.",
+          "answer": "She doesn't like coffee."
+        },
+        {
+          "id": "u05-ef4",
+          "wrongSentence": "I want a apple.",
+          "answer": "I want an apple."
+        },
+        {
+          "id": "u05-ef5",
+          "wrongSentence": "We haven't got some bread.",
+          "answer": "We haven't got any bread."
+        }
+      ]
+    },
+    "writingPrompt": {
+      "id": "write-a1-05",
+      "unit": 5,
+      "lessonId": "a1-05",
+      "title": "My food",
+      "modelParagraph": "I love food! For breakfast, I usually have bread with cheese and a cup of tea. I never drink coffee. For lunch, I have a salad or some soup. In the evening, my husband cooks dinner. We often have fish with potatoes and vegetables. I like fruit, and I eat an apple every day. I don't like spicy food. My favourite food is pizza, and my favourite drink is orange juice.",
+      "sentenceFrames": [
+        "For breakfast, I have ___.",
+        "For lunch, I usually ___.",
+        "I like ___, but I don't like ___.",
+        "My favourite food is ___.",
+        "My favourite drink is ___."
+      ],
+      "checklist": [
+        "I wrote about breakfast, lunch or dinner",
+        "I used I like / I don't like / I love",
+        "I used some, a or an",
+        "Every sentence starts with a capital letter",
+        "Every sentence ends with a full stop (.)"
+      ],
+      "minWords": 25
+    }
+  },
+  {
+    "unit": 6,
+    "lessonId": "a1-06",
+    "title": "My Home",
+    "grammarSummary": {
+      "title": "There is / There are",
+      "points": [
+        "Use there is and there are to say what is in a place. Read, listen and repeat.",
+        "One or more?",
+        "one (singular)",
+        "There's a sofa.",
+        "There isn't a sofa.",
+        "Is there a sofa?",
+        "two or more",
+        "(plural)"
+      ]
+    },
+    "mainReading": {
+      "id": "read-a1-06",
+      "kind": "reading",
+      "unit": 6,
+      "lessonId": "a1-06",
+      "title": "My Home Is a Boat!",
+      "subtitle": "Unit 6 • Đọc hiểu & Đúng/Sai + Trắc nghiệm",
+      "cefr": "A1",
+      "paragraphs": [
+        "Hi, I'm Oliver. I'm from Dublin, in Ireland, and I'm a musician in London. My home is very different: it's a boat! My boat is on a river in east London. It's long and thin, and it's blue and green. There are four small rooms.",
+        "At the front, there's a living room with a sofa, a little table and my guitars. In the middle, there's a kitchen. There's a cooker and a small fridge, but there isn't a washing machine. At the back, there's a bedroom and a tiny bathroom with a shower. There aren't any big windows, but there are a lot of plants on the roof. My cat, Pip, sleeps on the roof in the sun. Is my home small? Yes! Is it cold in winter? Sometimes. But I love it.",
+        "Every morning, there are ducks next to my window!"
+      ],
+      "questions": [
+        {
+          "id": "a1-r06-tf1",
+          "type": "tf",
+          "prompt": "Oliver is from Ireland.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r06-tf2",
+          "type": "tf",
+          "prompt": "Oliver's home is a flat.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r06-tf3",
+          "type": "tf",
+          "prompt": "There's a washing machine on the boat.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r06-tf4",
+          "type": "tf",
+          "prompt": "There are plants on the roof.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r06-tf5",
+          "type": "tf",
+          "prompt": "Pip is a dog.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r06-q1",
+          "type": "mcq",
+          "prompt": "How many rooms are there?",
+          "options": [
+            "two",
+            "four",
+            "five"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r06-q2",
+          "type": "mcq",
+          "prompt": "Where are Oliver's guitars?",
+          "options": [
+            "in the bedroom",
+            "in the living room",
+            "on the roof"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r06-q3",
+          "type": "mcq",
+          "prompt": "What is next to his window every morning?",
+          "options": [
+            "ducks",
+            "cats",
+            "boats"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    "story": {
+      "id": "story-a1-06",
+      "kind": "story",
+      "unit": 6,
+      "lessonId": "a1-06",
+      "title": "Room 7, Episode 6: Anna's Test Result",
+      "subtitle": "Tập 6/12 • Truyện dài kỳ Room 7",
+      "cefr": "A1",
+      "paragraphs": [
+        "Mrs Green opens a white envelope. \"Anna, your result is ninety-four out of a hundred! You're the best in Room 7!\" Everyone at the party claps. Leo gives Anna a big piece of cake.",
+        "\"So, Anna, you can go to Level 2 in January,\" says Mrs Green. But Anna isn't happy. \"Thank you, Mrs Green. But my room in the student house is only until December. I haven't got a home for January.\"",
+        "Mrs Green thinks. Then she smiles. \"Come with me.\" Her house is next door. It's old and very quiet. In the living room, there's a big sofa, and there are a lot of books. There's a piano next to the window, and there's a big black cat on the piano.",
+        "\"Upstairs, there's a small bedroom,\" says Mrs Green. \"There's a bed, a desk and a wardrobe. It's for you, Anna. Do you like it?\"",
+        "\"I love it!\" says Anna. Anna opens the wardrobe. There aren't any clothes in it, but on the floor of the wardrobe, there's an old photo. Two young people are in front of an airport: a young woman with a red bag and a young man with glasses.",
+        "On the back of the photo, there are three words: \"Margaret and Bill\". Bill? Leo's grandfather is Bill!",
+        "\"Mrs Green... what's your first name?\" Anna asks. Mrs Green's face goes white. \"Margaret. Why?\""
+      ],
+      "questions": [
+        {
+          "id": "a1-st06-q1",
+          "type": "mcq",
+          "prompt": "What is Anna's test result?",
+          "options": [
+            "49 out of 100",
+            "94 out of 100",
+            "100 out of 100"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-st06-q2",
+          "type": "mcq",
+          "prompt": "Why isn't Anna happy?",
+          "options": [
+            "She hasn't got a home for January.",
+            "She doesn't like Level 2.",
+            "She doesn't like cake."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-st06-q3",
+          "type": "mcq",
+          "prompt": "Where is the piano?",
+          "options": [
+            "next to the window",
+            "in the bedroom",
+            "in the kitchen"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-st06-q4",
+          "type": "mcq",
+          "prompt": "What is in the wardrobe?",
+          "options": [
+            "a black cat",
+            "an old photo",
+            "a red bag"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-st06-q5",
+          "type": "mcq",
+          "prompt": "Who is in the old photo?",
+          "options": [
+            "Margaret and Bill",
+            "Jean and Bill",
+            "Anna and Leo"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    "practice": {
+      "fillGrammar": [
+        {
+          "id": "u06-g1",
+          "sentence": "There ___ a sofa in the living room.",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "answer": "is"
+        },
+        {
+          "id": "u06-g2",
+          "sentence": "There ___ two bedrooms.",
+          "options": [
+            "is",
+            "are",
+            "be"
+          ],
+          "answer": "are"
+        },
+        {
+          "id": "u06-g3",
+          "sentence": "___ there a garden?",
+          "options": [
+            "Are",
+            "Is",
+            "Has"
+          ],
+          "answer": "Is"
+        },
+        {
+          "id": "u06-g4",
+          "sentence": "There aren't ___ chairs.",
+          "options": [
+            "some",
+            "a",
+            "any"
+          ],
+          "answer": "any"
+        },
+        {
+          "id": "u06-g5",
+          "sentence": "\"Is there a lift?\" \"No, there ___ .\"",
+          "options": [
+            "isn't",
+            "aren't",
+            "not"
+          ],
+          "answer": "isn't"
+        },
+        {
+          "id": "u06-g6",
+          "sentence": "How many rooms ___ there?",
+          "options": [
+            "is",
+            "are",
+            "do"
+          ],
+          "answer": "are"
+        },
+        {
+          "id": "u06-g7",
+          "sentence": "Sit ___ the sofa, please.",
+          "options": [
+            "on",
+            "under",
+            "between"
+          ],
+          "answer": "on"
+        },
+        {
+          "id": "u06-g8",
+          "sentence": "The lamp is ___ the bed and the window.",
+          "options": [
+            "between",
+            "next",
+            "in"
+          ],
+          "answer": "between"
+        },
+        {
+          "id": "u06-g9",
+          "sentence": "\"Where ___ my keys?\" \"On the table.\"",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "answer": "are"
+        },
+        {
+          "id": "u06-g10",
+          "sentence": "My bedroom is ___ . Go up the stairs.",
+          "options": [
+            "upstairs",
+            "downstairs",
+            "outside"
+          ],
+          "answer": "upstairs"
+        }
+      ],
+      "wordOrder": [
+        {
+          "id": "u06-wo1",
+          "tokens": [
+            "on",
+            "a",
+            "desk",
+            "There",
+            "is",
+            "lamp",
+            "the"
+          ],
+          "answer": "There is a lamp on the desk."
+        },
+        {
+          "id": "u06-wo2",
+          "tokens": [
+            "there",
+            "Are",
+            "chairs",
+            "any",
+            "?"
+          ],
+          "answer": "Are there any chairs?"
+        },
+        {
+          "id": "u06-wo3",
+          "tokens": [
+            "My",
+            "bedroom",
+            "upstairs",
+            "is"
+          ],
+          "answer": "My bedroom is upstairs."
+        },
+        {
+          "id": "u06-wo4",
+          "tokens": [
+            "The",
+            "is",
+            "cat",
+            "under",
+            "bed",
+            "the"
+          ],
+          "answer": "The cat is under the bed."
+        },
+        {
+          "id": "u06-wo5",
+          "tokens": [
+            "windows",
+            "aren't",
+            "There",
+            "any"
+          ],
+          "answer": "There aren't any windows."
+        }
+      ],
+      "errorCorrection": [
+        {
+          "id": "u06-ef1",
+          "wrongSentence": "There is two beds.",
+          "answer": "There are two beds."
+        },
+        {
+          "id": "u06-ef2",
+          "wrongSentence": "Is there any garden?",
+          "answer": "Is there a garden?"
+        },
+        {
+          "id": "u06-ef3",
+          "wrongSentence": "The book is in the table.",
+          "answer": "The book is on the table."
+        },
+        {
+          "id": "u06-ef4",
+          "wrongSentence": "There aren't some chairs.",
+          "answer": "There aren't any chairs."
+        },
+        {
+          "id": "u06-ef5",
+          "wrongSentence": "Yes, there's.",
+          "answer": "Yes, there is."
+        }
+      ]
+    },
+    "writingPrompt": {
+      "id": "write-a1-06",
+      "unit": 6,
+      "lessonId": "a1-06",
+      "title": "My home",
+      "modelParagraph": "I live in a flat in Manchester with my wife and my son. It isn't very big, but it's comfortable. There are two bedrooms, a living room, a small kitchen and a bathroom. My favourite room is the living room. There's a big sofa in front of the TV, and there are a lot of photos on the wall. There isn't a garden, but there are some plants next to the window. My bedroom is small. There's a bed, a wardrobe and a desk. I love my home!",
+      "sentenceFrames": [
+        "I live in a ___ in ___.",
+        "There are ___ bedrooms.",
+        "In my bedroom, there's ___.",
+        "There isn't a ___.",
+        "My favourite room is the ___."
+      ],
+      "checklist": [
+        "I wrote about my house or flat",
+        "I used there is / there are",
+        "I used in, on, under, next to or behind",
+        "Every sentence starts with a capital letter",
+        "Every sentence ends with a full stop (.)"
+      ],
+      "minWords": 25
+    }
+  },
+  {
+    "unit": 7,
+    "lessonId": "a1-07",
+    "title": "Out and About",
+    "grammarSummary": {
+      "title": "can / can't",
+      "points": [
+        "Use can to say what you are able to do. Read, listen and repeat.",
+        "I can swim.",
+        "I can't swim.",
+        "Can I swim here?",
+        "You can drive.",
+        "You can't drive.",
+        "Can you drive?",
+        "he / she / it"
+      ]
+    },
+    "mainReading": {
+      "id": "read-a1-07",
+      "kind": "reading",
+      "unit": 7,
+      "lessonId": "a1-07",
+      "title": "Kate Drives a Bus",
+      "subtitle": "Unit 7 • Đọc hiểu & Đúng/Sai + Trắc nghiệm",
+      "cefr": "A1",
+      "paragraphs": [
+        "Hi, I'm Kate. I'm a bus driver in Bath, a small, old city in the west of England. I can drive a bus, but I can't drive a train! Every day, I drive the number 10 bus from the train station to the hospital and back. I see a lot of people.",
+        "Some people can't find their stop, so I help them. The city centre is beautiful. There are a lot of old buildings, cafés and shops. The famous Roman Baths are next to Bath Abbey. Tourists love them! There isn't an underground in Bath, but you can walk everywhere. It's a small city. After work, I don't stay at home. I go to the park with my dog, or I ride my bike next to the river. I love my city!"
+      ],
+      "questions": [
+        {
+          "id": "a1-r07-tf1",
+          "type": "tf",
+          "prompt": "Kate can drive a train.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r07-tf2",
+          "type": "tf",
+          "prompt": "Kate's bus goes to the hospital.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r07-tf3",
+          "type": "tf",
+          "prompt": "The Roman Baths are next to Bath Abbey.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r07-tf4",
+          "type": "tf",
+          "prompt": "There's an underground in Bath.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r07-tf5",
+          "type": "tf",
+          "prompt": "Kate has got a dog.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r07-q1",
+          "type": "mcq",
+          "prompt": "Where is Bath?",
+          "options": [
+            "in the west of England",
+            "in Scotland",
+            "in London"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r07-q2",
+          "type": "mcq",
+          "prompt": "What do some people on the bus need?",
+          "options": [
+            "money",
+            "help to find their stop",
+            "a ticket"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r07-q3",
+          "type": "mcq",
+          "prompt": "What does Kate do after work?",
+          "options": [
+            "She watches TV.",
+            "She goes to the park or rides her bike.",
+            "She drives her car."
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "story": {
+      "id": "story-a1-07",
+      "kind": "story",
+      "unit": 7,
+      "lessonId": "a1-07",
+      "title": "Room 7, Episode 7: Margaret and Bill",
+      "subtitle": "Tập 7/12 • Truyện dài kỳ Room 7",
+      "cefr": "A1",
+      "paragraphs": [
+        "Margaret! Mrs Green sits down on the bed. She looks at the photo for a long time.",
+        "\"Bill is my brother,\" she says quietly. \"He lives in Canada, and I live here. We don't talk. It's a long story.\"",
+        "\"But Mrs Green, Bill is Leo's grandfather! The old man with glasses at the party!\" Mrs Green's eyes open wide. \"That's Bill? But his hair is white now!\"",
+        "They run to Leo's house. But Bill and Jean aren't there.",
+        "\"Grandma and Grandpa? They're at their hotel now,\" says Leo. \"The Park Hotel, in the city centre. Their plane to Canada is tomorrow morning!\"",
+        "\"Can you take me there?\" Mrs Green asks.",
+        "\"Yes, of course! But I can't drive,\" says Leo.",
+        "\"We can take the bus,\" says Anna. They get off the bus at the station. Leo looks at the map on his phone. \"Go straight on, then turn left at the bank. The hotel is opposite the park.\"",
+        "They go straight on and turn left. There's the bank. And there, opposite the park, is the Park Hotel! At reception, a young man smiles. \"Can I help you?\"",
+        "\"We're here to see Mr Bill Carter,\" says Leo. The man looks at his computer. \"Sorry. Mr and Mrs Carter aren't here. They're at the shops. But Mr Carter has got a letter here. It's for a woman called Margaret...\""
+      ],
+      "questions": [
+        {
+          "id": "a1-st07-q1",
+          "type": "mcq",
+          "prompt": "Who is Bill?",
+          "options": [
+            "Mrs Green's brother",
+            "Mrs Green's husband",
+            "Anna's grandfather"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-st07-q2",
+          "type": "mcq",
+          "prompt": "Where are Bill and Jean at the end?",
+          "options": [
+            "at Leo's party",
+            "at the hotel reception",
+            "at the shops"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "a1-st07-q3",
+          "type": "mcq",
+          "prompt": "How do they go to the city centre?",
+          "options": [
+            "by car",
+            "by bus",
+            "on foot"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-st07-q4",
+          "type": "mcq",
+          "prompt": "Where is the hotel?",
+          "options": [
+            "next to the bank",
+            "opposite the park",
+            "at the station"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-st07-q5",
+          "type": "mcq",
+          "prompt": "Who is the letter for?",
+          "options": [
+            "Leo",
+            "Anna",
+            "a woman called Margaret"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    "practice": {
+      "fillGrammar": [
+        {
+          "id": "u07-g1",
+          "sentence": "I ___ swim. I love the water!",
+          "options": [
+            "can",
+            "can't",
+            "cans"
+          ],
+          "answer": "can"
+        },
+        {
+          "id": "u07-g2",
+          "sentence": "Penguins ___ fly.",
+          "options": [
+            "can",
+            "can't",
+            "don't can"
+          ],
+          "answer": "can't"
+        },
+        {
+          "id": "u07-g3",
+          "sentence": "She can ___ the guitar.",
+          "options": [
+            "plays",
+            "to play",
+            "play"
+          ],
+          "answer": "play"
+        },
+        {
+          "id": "u07-g4",
+          "sentence": "\"Can you drive?\" \"No, I ___ .\"",
+          "options": [
+            "don't",
+            "can't",
+            "not"
+          ],
+          "answer": "can't"
+        },
+        {
+          "id": "u07-g5",
+          "sentence": "___ you speak French?",
+          "options": [
+            "Is",
+            "Are",
+            "Can"
+          ],
+          "answer": "Can"
+        },
+        {
+          "id": "u07-g6",
+          "sentence": "Go straight ___ , then turn left.",
+          "options": [
+            "on",
+            "in",
+            "at"
+          ],
+          "answer": "on"
+        },
+        {
+          "id": "u07-g7",
+          "sentence": "Turn right ___ the traffic lights.",
+          "options": [
+            "at",
+            "on",
+            "in"
+          ],
+          "answer": "at"
+        },
+        {
+          "id": "u07-g8",
+          "sentence": "Take the ___ street on the left.",
+          "options": [
+            "two",
+            "second",
+            "twice"
+          ],
+          "answer": "second"
+        },
+        {
+          "id": "u07-g9",
+          "sentence": "___ me. Where's the station?",
+          "options": [
+            "Sorry",
+            "Excuse",
+            "Please"
+          ],
+          "answer": "Excuse"
+        },
+        {
+          "id": "u07-g10",
+          "sentence": "I go to work ___ bus.",
+          "options": [
+            "by",
+            "on",
+            "with"
+          ],
+          "answer": "by"
+        }
+      ],
+      "wordOrder": [
+        {
+          "id": "u07-wo1",
+          "tokens": [
+            "a",
+            "Can",
+            "ride",
+            "bike",
+            "you",
+            "?"
+          ],
+          "answer": "Can you ride a bike?"
+        },
+        {
+          "id": "u07-wo2",
+          "tokens": [
+            "I",
+            "can't",
+            "the",
+            "guitar",
+            "play"
+          ],
+          "answer": "I can't play the guitar."
+        },
+        {
+          "id": "u07-wo3",
+          "tokens": [
+            "Turn",
+            "bank",
+            "left",
+            "at",
+            "the"
+          ],
+          "answer": "Turn left at the bank."
+        },
+        {
+          "id": "u07-wo4",
+          "tokens": [
+            "the",
+            "is",
+            "Where",
+            "train",
+            "station",
+            "?"
+          ],
+          "answer": "Where is the train station?"
+        },
+        {
+          "id": "u07-wo5",
+          "tokens": [
+            "the",
+            "hotel",
+            "is",
+            "opposite",
+            "park",
+            "The"
+          ],
+          "answer": "The hotel is opposite the park."
+        }
+      ],
+      "errorCorrection": [
+        {
+          "id": "u07-ef1",
+          "wrongSentence": "She cans swim.",
+          "answer": "She can swim."
+        },
+        {
+          "id": "u07-ef2",
+          "wrongSentence": "I can to drive.",
+          "answer": "I can drive."
+        },
+        {
+          "id": "u07-ef3",
+          "wrongSentence": "Do you can cook?",
+          "answer": "Can you cook?"
+        },
+        {
+          "id": "u07-ef4",
+          "wrongSentence": "He can plays the guitar.",
+          "answer": "He can play the guitar."
+        },
+        {
+          "id": "u07-ef5",
+          "wrongSentence": "Take the two street on the left.",
+          "answer": "Take the second street on the left."
+        }
+      ]
+    },
+    "writingPrompt": {
+      "id": "write-a1-07",
+      "unit": 7,
+      "lessonId": "a1-07",
+      "title": "My town",
+      "modelParagraph": "I live in Leeds, a big city in the north of England. In my street, there's a supermarket, a chemist's and a small café. The bus stop is at the corner. My favourite place is the park. It's opposite my flat, and I can walk there in two minutes. There's a big library in the city centre, and I often go there on Saturdays. I can't drive, so I go everywhere by bus or on foot. There isn't a cinema near my flat, but there's one next to the station.",
+      "sentenceFrames": [
+        "I live in ___.",
+        "In my street, there's ___.",
+        "My favourite place is ___. It's next to / opposite ___.",
+        "I can ___, but I can't ___.",
+        "I go to work / school by ___."
+      ],
+      "checklist": [
+        "I wrote about places in my town",
+        "I used can or can't",
+        "I used next to, opposite, at the corner or near",
+        "Every sentence starts with a capital letter",
+        "Every sentence ends with a full stop (.)"
+      ],
+      "minWords": 25
+    }
+  },
+  {
+    "unit": 8,
+    "lessonId": "a1-08",
+    "title": "Shopping",
+    "grammarSummary": {
+      "title": "this, that, these, those",
+      "points": [
+        "Use this and these for things near you. Use that and those for things far from you. Read, listen and",
+        "question",
+        "one thing",
+        "This is my bag.",
+        "That is my coat.",
+        "How much is this jacket?",
+        "two or more",
+        "These are my shoes."
+      ]
+    },
+    "mainReading": {
+      "id": "read-a1-08",
+      "kind": "reading",
+      "unit": 8,
+      "lessonId": "a1-08",
+      "title": "Molly's Charity Shop",
+      "subtitle": "Unit 8 • Đọc hiểu & Đúng/Sai + Trắc nghiệm",
+      "cefr": "A1",
+      "paragraphs": [
+        "Hi, I'm Molly. I'm from New Zealand, but I live in London now. On Saturdays, I work in a charity shop. People give us their old clothes, and we sell them. The money helps sick children. In our shop, there are dresses, jackets, jeans, bags and shoes. Some clothes are very old, but some are new! This week, there's a beautiful red coat.",
+        "It's only twelve pounds! I love my job because every customer has got a story. An old man comes in every Saturday and buys a blue scarf. It's for his wife. She loves blue! I don't buy new clothes. My favourite jumper is from our shop. It's green and yellow, and it's very warm."
+      ],
+      "questions": [
+        {
+          "id": "a1-r08-tf1",
+          "type": "tf",
+          "prompt": "Molly is from Australia.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r08-tf2",
+          "type": "tf",
+          "prompt": "Molly works in the shop on Saturdays.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r08-tf3",
+          "type": "tf",
+          "prompt": "The money from the shop helps sick children.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r08-tf4",
+          "type": "tf",
+          "prompt": "The red coat is twenty pounds.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r08-tf5",
+          "type": "tf",
+          "prompt": "Molly's favourite jumper is green and yellow.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r08-q1",
+          "type": "mcq",
+          "prompt": "Where do the clothes come from?",
+          "options": [
+            "from a factory",
+            "from people",
+            "from China"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r08-q2",
+          "type": "mcq",
+          "prompt": "What does the old man buy?",
+          "options": [
+            "a blue scarf",
+            "a red coat",
+            "a green jumper"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r08-q3",
+          "type": "mcq",
+          "prompt": "Why does Molly love her job?",
+          "options": [
+            "The money is good.",
+            "Every customer has got a story.",
+            "The clothes are free."
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "story": {
+      "id": "story-a1-08",
+      "kind": "story",
+      "unit": 8,
+      "lessonId": "a1-08",
+      "title": "Room 7, Episode 8: Bill's Message",
+      "subtitle": "Tập 8/12 • Truyện dài kỳ Room 7",
+      "cefr": "A1",
+      "paragraphs": [
+        "called Margaret. The receptionist shows the envelope to Mrs Green. On the envelope, there's a name and an address: \"Margaret Green, 19 Elm Road\".",
+        "\"That's my address!\" she says. The receptionist gives it to her. She opens the letter and reads it.",
+        "\"Dear Maggie, My plane to Canada is tomorrow. I've got your address, but I can't knock on your door. I'm sorry about everything. Today, I'm at Camden Market with my wife, Jean. Please come.",
+        "Bill.\"",
+        "\"Camden Market? It's very big,\" says Leo. \"There are hundreds of shops!\" They take the underground to Camden. The market is full of people. There are clothes, shoes, bags, food... and a lot of music.",
+        "\"How can we find him?\" Anna asks. Leo smiles. \"Grandpa always wears a brown hat. Look for a brown hat!\" They look and look. There are black hats, red hats, white hats... Then Leo points. \"There! Next to the scarf shop!\"",
+        "An old man with glasses and a brown hat is at a shop. He's got a blue scarf in his hand.",
+        "\"How much is this scarf?\" he asks.",
+        "\"Fifteen pounds,\" says the shop assistant.",
+        "\"It's for my sister. Blue is her favourite colour.\" Mrs Green walks to him. \"Blue is still my favourite colour, Bill.\" The old man turns around. The scarf falls from his hand. \"Maggie?\"",
+        "Behind him, Jean stands with two shopping bags. \"Bill? Who is this woman?\""
+      ],
+      "questions": [
+        {
+          "id": "a1-st08-q1",
+          "type": "mcq",
+          "prompt": "Whose address is on the envelope?",
+          "options": [
+            "Leo's",
+            "Mrs Green's",
+            "Bill's"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-st08-q2",
+          "type": "mcq",
+          "prompt": "Where is Bill today?",
+          "options": [
+            "at the hotel",
+            "at Camden Market",
+            "at the airport"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-st08-q3",
+          "type": "mcq",
+          "prompt": "How do they find Bill?",
+          "options": [
+            "He calls them.",
+            "They look for a brown hat.",
+            "Jean helps them."
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-st08-q4",
+          "type": "mcq",
+          "prompt": "How much is the scarf?",
+          "options": [
+            "£5",
+            "£15",
+            "£50"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-st08-q5",
+          "type": "mcq",
+          "prompt": "Who is the scarf for?",
+          "options": [
+            "Jean",
+            "Bill's sister",
+            "Anna"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "practice": {
+      "fillGrammar": [
+        {
+          "id": "u08-g1",
+          "sentence": "___ is my coat. (in my hand)",
+          "options": [
+            "This",
+            "These",
+            "Those"
+          ],
+          "answer": "This"
+        },
+        {
+          "id": "u08-g2",
+          "sentence": "___ are my shoes. (in my hand)",
+          "options": [
+            "This",
+            "That",
+            "These"
+          ],
+          "answer": "These"
+        },
+        {
+          "id": "u08-g3",
+          "sentence": "Look at ___ bag over there!",
+          "options": [
+            "this",
+            "that",
+            "these"
+          ],
+          "answer": "that"
+        },
+        {
+          "id": "u08-g4",
+          "sentence": "How much ___ these jeans?",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "answer": "are"
+        },
+        {
+          "id": "u08-g5",
+          "sentence": "\"How much is this hat?\" \" ___ fifteen pounds.\"",
+          "options": [
+            "They're",
+            "It's",
+            "This"
+          ],
+          "answer": "It's"
+        },
+        {
+          "id": "u08-g6",
+          "sentence": "She's got a ___ .",
+          "options": [
+            "dress red",
+            "red dress",
+            "reds dress"
+          ],
+          "answer": "red dress"
+        },
+        {
+          "id": "u08-g7",
+          "sentence": "___ colour is your jacket?",
+          "options": [
+            "How",
+            "What",
+            "Which colour"
+          ],
+          "answer": "What"
+        },
+        {
+          "id": "u08-g8",
+          "sentence": "Can I try it ___ ?",
+          "options": [
+            "in",
+            "on",
+            "at"
+          ],
+          "answer": "on"
+        },
+        {
+          "id": "u08-g9",
+          "sentence": "These trousers are too ___ . I need a small.",
+          "options": [
+            "big",
+            "small",
+            "cheap"
+          ],
+          "answer": "big"
+        },
+        {
+          "id": "u08-g10",
+          "sentence": "He always ___ a brown hat.",
+          "options": [
+            "wear",
+            "wears",
+            "is wear"
+          ],
+          "answer": "wears"
+        }
+      ],
+      "wordOrder": [
+        {
+          "id": "u08-wo1",
+          "tokens": [
+            "much",
+            "these",
+            "are",
+            "shoes",
+            "How",
+            "?"
+          ],
+          "answer": "How much are these shoes?"
+        },
+        {
+          "id": "u08-wo2",
+          "tokens": [
+            "Can",
+            "I",
+            "this",
+            "try",
+            "on",
+            "jacket",
+            "?"
+          ],
+          "answer": "Can I try this jacket on?"
+        },
+        {
+          "id": "u08-wo3",
+          "tokens": [
+            "dress",
+            "That",
+            "is",
+            "beautiful",
+            "red"
+          ],
+          "answer": "That red dress is beautiful."
+        },
+        {
+          "id": "u08-wo4",
+          "tokens": [
+            "usually",
+            "I",
+            "wear",
+            "the",
+            "at",
+            "jeans",
+            "weekend"
+          ],
+          "answer": "I usually wear jeans at the weekend."
+        },
+        {
+          "id": "u08-wo5",
+          "tokens": [
+            "you",
+            "a",
+            "got",
+            "it",
+            "large",
+            "in",
+            "Have",
+            "?"
+          ],
+          "answer": "Have you got it in a large? (2."
+        }
+      ],
+      "errorCorrection": [
+        {
+          "id": "u08-ef1",
+          "wrongSentence": "This jeans is cheap.",
+          "answer": "These jeans are cheap."
+        },
+        {
+          "id": "u08-ef2",
+          "wrongSentence": "I like the dress red.",
+          "answer": "I like the red dress."
+        },
+        {
+          "id": "u08-ef3",
+          "wrongSentence": "How much is these gloves?",
+          "answer": "How much are these gloves?"
+        },
+        {
+          "id": "u08-ef4",
+          "wrongSentence": "She wear a blue hat.",
+          "answer": "She wears a blue hat."
+        },
+        {
+          "id": "u08-ef5",
+          "wrongSentence": "Those shoe are nice.",
+          "answer": "Those shoes are nice."
+        }
+      ]
+    },
+    "writingPrompt": {
+      "id": "write-a1-08",
+      "unit": 8,
+      "lessonId": "a1-08",
+      "title": "My clothes",
+      "modelParagraph": "I'm a nurse, so at work I wear a blue uniform and white trainers. At the weekend, I usually wear jeans and a jumper. My favourite jumper is purple, and it's very warm. In winter, I wear a long black coat, a scarf and boots. I don't like dresses, but I love hats! I've got six hats. I buy my clothes at the market because it's cheap. My favourite colour is purple.",
+      "sentenceFrames": [
+        "At work / school, I wear ___.",
+        "At the weekend, I usually wear ___.",
+        "My favourite clothes are ___. They're ___.",
+        "I don't like ___.",
+        "My favourite colour is ___."
+      ],
+      "checklist": [
+        "I wrote about my clothes",
+        "I used colours before the noun (a black coat)",
+        "I used wear / wears",
+        "Every sentence starts with a capital letter",
+        "Every sentence ends with a full stop (.)"
+      ],
+      "minWords": 25
+    }
+  },
+  {
+    "unit": 9,
+    "lessonId": "a1-09",
+    "title": "Free Time",
+    "grammarSummary": {
+      "title": "like, love, hate + -ing",
+      "points": [
+        "Use love, like, don't like and hate + verb-ing to talk about your hobbies. Read, listen and repeat.",
+        "I / you / we / they",
+        "he / she / it",
+        "question",
+        "I love reading.",
+        "She loves dancing.",
+        "What do you love doing?",
+        "We like swimming."
+      ]
+    },
+    "mainReading": {
+      "id": "read-a1-09",
+      "kind": "reading",
+      "unit": 9,
+      "lessonId": "a1-09",
+      "title": "Rosie's Saturday Run",
+      "subtitle": "Unit 9 • Đọc hiểu & Đúng/Sai + Trắc nghiệm",
+      "cefr": "A1",
+      "paragraphs": [
+        "Hi, I'm Rosie. I'm from Leeds, and I'm a nurse in Manchester. I work long hours, so my free time is very important to me. Every Saturday at nine o'clock, I go to parkrun. It's a five-kilometre run in the park, and it's free!",
+        "About three hundred people run with me. Some people run fast, and some people walk. Older people, children and dogs come too! I'm not fast. I usually finish in thirty- five minutes, but that's OK. I love running with other people. After the run, we always have coffee and cake in the park café. On Sundays, I don't run. I read, I paint, or I go to the cinema with my sister. I never go to the gym. I hate it!"
+      ],
+      "questions": [
+        {
+          "id": "a1-r09-tf1",
+          "type": "tf",
+          "prompt": "Rosie is from Scotland.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r09-tf2",
+          "type": "tf",
+          "prompt": "Rosie's parkrun is on Saturday mornings.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r09-tf3",
+          "type": "tf",
+          "prompt": "parkrun costs five pounds.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r09-tf4",
+          "type": "tf",
+          "prompt": "Rosie usually finishes in thirty-five minutes.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r09-tf5",
+          "type": "tf",
+          "prompt": "Rosie goes to the gym twice a week.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r09-q1",
+          "type": "mcq",
+          "prompt": "How long is the run?",
+          "options": [
+            "five kilometres",
+            "three kilometres",
+            "ten kilometres"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r09-q2",
+          "type": "mcq",
+          "prompt": "What do they do after the run?",
+          "options": [
+            "They go home.",
+            "They have coffee and cake.",
+            "They go to the gym."
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r09-q3",
+          "type": "mcq",
+          "prompt": "What does Rosie do on Sundays?",
+          "options": [
+            "She runs.",
+            "She reads, paints or goes to the cinema.",
+            "She works at the hospital."
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "story": {
+      "id": "story-a1-09",
+      "kind": "story",
+      "unit": 9,
+      "lessonId": "a1-09",
+      "title": "Room 7, Episode 9: Brother and Sister",
+      "subtitle": "Tập 9/12 • Truyện dài kỳ Room 7",
+      "cefr": "A1",
+      "paragraphs": [
+        "\"Who is this woman?\" Bill looks at Jean. Then he looks at Mrs Green.",
+        "\"Jean, this is Maggie. Margaret. She's my sister.\"",
+        "\"Your sister?\" says Jean. \"But you never talk about a sister!\"",
+        "\"I know,\" says Bill quietly. \"I'm sorry.\" They sit down in a small café in the market. Leo buys five cups of tea. Nobody talks. Then Anna smiles at Mrs Green. \"Mrs Green, what do you do in your free time?\"",
+        "\"I play the piano,\" she says. \"Every evening, after dinner.\" For the first time, Bill smiles. \"Do you still play our song, Maggie?\"",
+        "\"Every Sunday.\" Jean looks at her husband. \"Bill plays the guitar every day. And he always plays the same song. But he never tells me the name.\"",
+        "Mrs Green's eyes are wet. \"It hasn't got a name. It's just our song.\" Leo looks at his phone. \"Grandpa, your plane is at nine o'clock tomorrow morning.\"",
+        "Bill takes his sister's hand. \"Maggie, can we talk tonight? Please. Forty years is a long time.\" Mrs Green stands up. \"Come to my house at eight o'clock.\" She puts on the blue scarf. \"And bring your guitar.\""
+      ],
+      "questions": [
+        {
+          "id": "a1-st09-q1",
+          "type": "mcq",
+          "prompt": "Who is Margaret?",
+          "options": [
+            "Bill's wife",
+            "Bill's sister",
+            "Leo's mum"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-st09-q2",
+          "type": "mcq",
+          "prompt": "Where do they sit down?",
+          "options": [
+            "in a café",
+            "in a hotel",
+            "at Leo's house"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-st09-q3",
+          "type": "mcq",
+          "prompt": "What does Mrs Green do every evening?",
+          "options": [
+            "She plays the piano.",
+            "She plays the guitar.",
+            "She goes swimming."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-st09-q4",
+          "type": "mcq",
+          "prompt": "How often does Bill play the guitar?",
+          "options": [
+            "every day",
+            "once a week",
+            "never"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-st09-q5",
+          "type": "mcq",
+          "prompt": "What does Mrs Green say to Bill?",
+          "options": [
+            "Go to Canada!",
+            "Come to my house at eight and bring your guitar.",
+            "I hate your song."
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "practice": {
+      "fillGrammar": [
+        {
+          "id": "u09-g1",
+          "sentence": "I love ___ in the sea.",
+          "options": [
+            "swim",
+            "swimming",
+            "swims"
+          ],
+          "answer": "swimming"
+        },
+        {
+          "id": "u09-g2",
+          "sentence": "She ___ dancing.",
+          "options": [
+            "like",
+            "likes",
+            "liking"
+          ],
+          "answer": "likes"
+        },
+        {
+          "id": "u09-g3",
+          "sentence": "He doesn't like ___ .",
+          "options": [
+            "run",
+            "runing",
+            "running"
+          ],
+          "answer": "running"
+        },
+        {
+          "id": "u09-g4",
+          "sentence": "We ___ tennis on Fridays.",
+          "options": [
+            "play",
+            "go",
+            "do"
+          ],
+          "answer": "play"
+        },
+        {
+          "id": "u09-g5",
+          "sentence": "They ___ cycling at the weekend.",
+          "options": [
+            "play",
+            "go",
+            "do"
+          ],
+          "answer": "go"
+        },
+        {
+          "id": "u09-g6",
+          "sentence": "My mum ___ yoga twice a week.",
+          "options": [
+            "plays",
+            "goes",
+            "does"
+          ],
+          "answer": "does"
+        },
+        {
+          "id": "u09-g7",
+          "sentence": "Can you play ___ piano?",
+          "options": [
+            "a",
+            "the",
+            "—"
+          ],
+          "answer": "the"
+        },
+        {
+          "id": "u09-g8",
+          "sentence": "___ often do you go to the gym?",
+          "options": [
+            "What",
+            "How",
+            "When"
+          ],
+          "answer": "How"
+        },
+        {
+          "id": "u09-g9",
+          "sentence": "I go swimming ___ a week. (2 times)",
+          "options": [
+            "once",
+            "twice",
+            "two"
+          ],
+          "answer": "twice"
+        },
+        {
+          "id": "u09-g10",
+          "sentence": "\"Do you like chess?\" \"Yes, I ___ .\"",
+          "options": [
+            "like",
+            "do",
+            "am"
+          ],
+          "answer": "do"
+        }
+      ],
+      "wordOrder": [
+        {
+          "id": "u09-wo1",
+          "tokens": [
+            "in",
+            "do",
+            "time",
+            "What",
+            "free",
+            "your",
+            "do",
+            "you",
+            "?"
+          ],
+          "answer": "What do you do in your free time?"
+        },
+        {
+          "id": "u09-wo2",
+          "tokens": [
+            "twice",
+            "week",
+            "swimming",
+            "goes",
+            "She",
+            "a"
+          ],
+          "answer": "She goes swimming twice a week."
+        },
+        {
+          "id": "u09-wo3",
+          "tokens": [
+            "games",
+            "video",
+            "don't",
+            "like",
+            "I",
+            "playing"
+          ],
+          "answer": "I don't like playing video games."
+        },
+        {
+          "id": "u09-wo4",
+          "tokens": [
+            "tennis",
+            "often",
+            "you",
+            "play",
+            "do",
+            "How",
+            "?"
+          ],
+          "answer": "How often do you play tennis?"
+        },
+        {
+          "id": "u09-wo5",
+          "tokens": [
+            "taking",
+            "dad",
+            "loves",
+            "photos",
+            "My"
+          ],
+          "answer": "My dad loves taking photos."
+        }
+      ],
+      "errorCorrection": [
+        {
+          "id": "u09-ef1",
+          "wrongSentence": "I like swim.",
+          "answer": "I like swimming."
+        },
+        {
+          "id": "u09-ef2",
+          "wrongSentence": "She love dancing.",
+          "answer": "She loves dancing."
+        },
+        {
+          "id": "u09-ef3",
+          "wrongSentence": "We play cycling on Sundays.",
+          "answer": "We go cycling on Sundays."
+        },
+        {
+          "id": "u09-ef4",
+          "wrongSentence": "He doesn't likes running.",
+          "answer": "He doesn't like running."
+        },
+        {
+          "id": "u09-ef5",
+          "wrongSentence": "I go to the gym two times in a week.",
+          "answer": "I go to the gym twice a week."
+        }
+      ]
+    },
+    "writingPrompt": {
+      "id": "write-a1-09",
+      "unit": 9,
+      "lessonId": "a1-09",
+      "title": "My free time",
+      "modelParagraph": "I'm a student, and I'm very busy in the week. But at the weekend, I've got a lot of free time. On Saturday mornings, I play tennis with my friend. I love it! In the afternoon, I usually read or take photos in the park. On Sundays, I go cycling with my dad. I can play the piano, and I practise three times a week. I don't like watching TV, and I never play video games.",
+      "sentenceFrames": [
+        "In my free time, I ___.",
+        "I love ___ing.",
+        "I ___ once / twice a week.",
+        "I can / can't ___.",
+        "I don't like ___ing."
+      ],
+      "checklist": [
+        "I wrote about my free time",
+        "I used love / like / hate + -ing",
+        "I used play, go or do",
+        "I said how often (once a week, every day...)",
+        "Every sentence starts with a capital letter and ends with a full stop"
+      ],
+      "minWords": 25
+    }
+  },
+  {
+    "unit": 10,
+    "lessonId": "a1-10",
+    "title": "Right Now",
+    "grammarSummary": {
+      "title": "Present continuous: I'm waiting",
+      "points": [
+        "Use am / is / are + verb-ing for things happening now, at the moment. Read, listen and repeat.",
+        "positive ✅",
+        "negative ❌",
+        "question",
+        "I'm working.",
+        "I'm not working.",
+        "Am I late?",
+        "he / she / it"
+      ]
+    },
+    "mainReading": {
+      "id": "read-a1-10",
+      "kind": "reading",
+      "unit": 10,
+      "lessonId": "a1-10",
+      "title": "Max on the Beach",
+      "subtitle": "Unit 10 • Đọc hiểu & Đúng/Sai + Trắc nghiệm",
+      "cefr": "A1",
+      "paragraphs": [
+        "Good morning! I'm Max, and I'm a weather reporter. I'm from Sydney, in Australia, but I live and work in England now. Today, I'm standing on the beach in Brighton. It's December, so it's winter here. It's very cold, only four degrees, and it's windy! The sea is grey, and it's raining a little. But look! Some people are swimming in the sea!",
+        "They're laughing and shouting. A woman is walking her dog, and two children are throwing stones into the water. At the moment, my family in Sydney is having a barbecue on the beach. It's summer there, and it's thirty degrees! I usually love my job, but today I'm wearing two jumpers, and I'm still cold! Back to you in the studio!"
+      ],
+      "questions": [
+        {
+          "id": "a1-r10-tf1",
+          "type": "tf",
+          "prompt": "Max is from England.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r10-tf2",
+          "type": "tf",
+          "prompt": "It's four degrees in Brighton.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r10-tf3",
+          "type": "tf",
+          "prompt": "Nobody is swimming in the sea.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r10-tf4",
+          "type": "tf",
+          "prompt": "It's summer in Sydney.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r10-tf5",
+          "type": "tf",
+          "prompt": "Max is wearing three jumpers.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r10-q1",
+          "type": "mcq",
+          "prompt": "What's the weather like in Brighton?",
+          "options": [
+            "cold, windy and a little rainy",
+            "hot and sunny",
+            "snowy"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r10-q2",
+          "type": "mcq",
+          "prompt": "What is Max's family doing?",
+          "options": [
+            "having a barbecue on the beach",
+            "swimming in Brighton",
+            "watching TV"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r10-q3",
+          "type": "mcq",
+          "prompt": "What are the two children doing?",
+          "options": [
+            "building a sandcastle",
+            "throwing stones into the water",
+            "swimming"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "story": {
+      "id": "story-a1-10",
+      "kind": "story",
+      "unit": 10,
+      "lessonId": "a1-10",
+      "title": "Room 7, Episode 10: Our Song",
+      "subtitle": "Tập 10/12 • Truyện dài kỳ Room 7",
+      "cefr": "A1",
+      "paragraphs": [
+        "house, and Bill is bringing his guitar. It's eight o'clock on a cold, rainy evening. In Mrs Green's living room, a fire is burning, and the big black cat is sleeping on the piano.",
+        "Anna and Leo are sitting on the sofa. Mrs Green is standing at the window. She isn't talking. Then the doorbell rings. Bill and Jean are standing at the door. They're wet, but Bill is smiling. He's holding his guitar.",
+        "\"Come in, come in!\" says Mrs Green. Bill sits down next to the piano and opens his guitar case. Mrs Green moves the cat and sits at the piano.",
+        "\"Ready, Maggie?\"",
+        "\"Ready.\" And they start to play. It's a slow, beautiful song. Mrs Green is playing the piano, Bill is playing the guitar, and they're both smiling.",
+        "Anna looks at Leo. He's recording the song on his phone. Jean is crying, but she's smiling too. When the song finishes, nobody says anything. Outside, it's still raining.",
+        "Then Jean asks, \"Bill, you and Maggie don't talk. Forty years! Why? What's the story?\" Bill looks at his sister. Mrs Green looks at the fire.",
+        "\"Tell them, Bill,\" she says quietly. \"Tell them about the summer of 1986.\""
+      ],
+      "questions": [
+        {
+          "id": "a1-st10-q1",
+          "type": "mcq",
+          "prompt": "What's the weather like?",
+          "options": [
+            "cold and rainy",
+            "hot and sunny",
+            "snowy"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-st10-q2",
+          "type": "mcq",
+          "prompt": "Where is the cat sleeping at the start?",
+          "options": [
+            "on the sofa",
+            "on the piano",
+            "next to the fire"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-st10-q3",
+          "type": "mcq",
+          "prompt": "What is Bill holding at the door?",
+          "options": [
+            "an umbrella",
+            "his guitar",
+            "a letter"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-st10-q4",
+          "type": "mcq",
+          "prompt": "What is Leo doing during the song?",
+          "options": [
+            "He's crying.",
+            "He's recording the song on his phone.",
+            "He's playing the guitar."
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-st10-q5",
+          "type": "mcq",
+          "prompt": "What does Mrs Green say at the end?",
+          "options": [
+            "Go home, Bill.",
+            "Tell them about the summer of 1986.",
+            "Play it again."
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "practice": {
+      "fillGrammar": [
+        {
+          "id": "u10-g1",
+          "sentence": "Look! It ___ raining.",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "answer": "is"
+        },
+        {
+          "id": "u10-g2",
+          "sentence": "I ___ watching TV right now.",
+          "options": [
+            "'m",
+            "'s",
+            "'re"
+          ],
+          "answer": "'m"
+        },
+        {
+          "id": "u10-g3",
+          "sentence": "They ___ playing football at the moment.",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "answer": "are"
+        },
+        {
+          "id": "u10-g4",
+          "sentence": "She isn't ___ a coat.",
+          "options": [
+            "wear",
+            "wears",
+            "wearing"
+          ],
+          "answer": "wearing"
+        },
+        {
+          "id": "u10-g5",
+          "sentence": "What ___ you doing?",
+          "options": [
+            "do",
+            "are",
+            "is"
+          ],
+          "answer": "are"
+        },
+        {
+          "id": "u10-g6",
+          "sentence": "He's ___ on the sofa. (sit)",
+          "options": [
+            "siting",
+            "sitting",
+            "sits"
+          ],
+          "answer": "sitting"
+        },
+        {
+          "id": "u10-g7",
+          "sentence": "I usually walk to work, but today I ___ the bus.",
+          "options": [
+            "take",
+            "'m taking",
+            "takes"
+          ],
+          "answer": "'m taking"
+        },
+        {
+          "id": "u10-g8",
+          "sentence": "It's ___ today. Take your sunglasses!",
+          "options": [
+            "rainy",
+            "foggy",
+            "sunny"
+          ],
+          "answer": "sunny"
+        },
+        {
+          "id": "u10-g9",
+          "sentence": "In ___ , the leaves are red and yellow.",
+          "options": [
+            "spring",
+            "summer",
+            "autumn"
+          ],
+          "answer": "autumn"
+        },
+        {
+          "id": "u10-g10",
+          "sentence": "What's the weather ___ ?",
+          "options": [
+            "like",
+            "how",
+            "is"
+          ],
+          "answer": "like"
+        }
+      ],
+      "wordOrder": [
+        {
+          "id": "u10-wo1",
+          "tokens": [
+            "are",
+            "you",
+            "doing",
+            "What",
+            "now",
+            "?"
+          ],
+          "answer": "What are you doing now?"
+        },
+        {
+          "id": "u10-wo2",
+          "tokens": [
+            "today",
+            "raining",
+            "London",
+            "It's",
+            "in"
+          ],
+          "answer": "It's raining in London today."
+        },
+        {
+          "id": "u10-wo3",
+          "tokens": [
+            "wearing",
+            "isn't",
+            "coat",
+            "a",
+            "She"
+          ],
+          "answer": "She isn't wearing a coat."
+        },
+        {
+          "id": "u10-wo4",
+          "tokens": [
+            "waiting",
+            "they",
+            "the",
+            "Are",
+            "bus",
+            "for",
+            "?"
+          ],
+          "answer": "Are they waiting for the bus?"
+        },
+        {
+          "id": "u10-wo5",
+          "tokens": [
+            "What's",
+            "like",
+            "weather",
+            "Spain",
+            "the",
+            "in",
+            "?"
+          ],
+          "answer": "What's the weather like in Spain?"
+        }
+      ],
+      "errorCorrection": [
+        {
+          "id": "u10-ef1",
+          "wrongSentence": "I watching TV.",
+          "answer": "I'm watching TV."
+        },
+        {
+          "id": "u10-ef2",
+          "wrongSentence": "She is sit on the sofa.",
+          "answer": "She is sitting on the sofa."
+        },
+        {
+          "id": "u10-ef3",
+          "wrongSentence": "It's rain today.",
+          "answer": "It's raining today."
+        },
+        {
+          "id": "u10-ef4",
+          "wrongSentence": "Are you work now?",
+          "answer": "Are you working now?"
+        },
+        {
+          "id": "u10-ef5",
+          "wrongSentence": "He doesn't wearing a coat.",
+          "answer": "He isn't wearing a coat."
+        }
+      ]
+    },
+    "writingPrompt": {
+      "id": "write-a1-10",
+      "unit": 10,
+      "lessonId": "a1-10",
+      "title": "Right now",
+      "modelParagraph": "It's seven o'clock in the evening, and I'm sitting on my sofa. Outside, it's dark and it's raining. My husband is cooking dinner in the kitchen, and our children are doing their homework. The cat is sleeping next to me. I'm not watching TV. I'm writing this text! I usually go to the gym on Mondays, but today I'm staying at home because the weather is terrible. My favourite season is summer because it's sunny and warm.",
+      "sentenceFrames": [
+        "It's ___ o'clock, and I'm ___ing.",
+        "Outside, it's ___.",
+        "My ___ is ___ing.",
+        "I usually ___, but today I'm ___ing.",
+        "My favourite season is ___ because ___."
+      ],
+      "checklist": [
+        "I wrote about now",
+        "I used am / is / are + -ing",
+        "I wrote about the weather",
+        "I used usually + present simple one time",
+        "Every sentence starts with a capital letter and ends with a full stop"
+      ],
+      "minWords": 25
+    }
+  },
+  {
+    "unit": 11,
+    "lessonId": "a1-11",
+    "title": "Yesterday",
+    "grammarSummary": {
+      "title": "Past simple: was, were and -ed verbs",
+      "points": [
+        "Use the past simple for finished actions: yesterday, last week, in 1986. Read, listen and repeat.",
+        "positive ✅",
+        "negative ❌",
+        "question",
+        "be: I / he / she / it",
+        "I was tired.",
+        "She wasn't at home.",
+        "Was it cold?"
+      ]
+    },
+    "mainReading": {
+      "id": "read-a1-11",
+      "kind": "reading",
+      "unit": 11,
+      "lessonId": "a1-11",
+      "title": "Gwen and the Moon",
+      "subtitle": "Unit 11 • Đọc hiểu & Đúng/Sai + Trắc nghiệm",
+      "cefr": "A1",
+      "paragraphs": [
+        "My name is Gwen, and I live in Cardiff, in Wales. I want to tell you about a very special night. In July 1969, I was ten years old. We lived in a small village in Wales. My family didn't own a television, but our neighbour, Mr Price, owned one. On the night of the twentieth of July, twenty people from our village watched the Moon landing in his small living room. The children were on the floor, and the adults were on chairs. We waited and waited. I was very tired, but I was excited too. At about four o'clock in the morning, Neil Armstrong stepped onto the Moon. Everybody cheered and clapped. My little brother cried because he was scared! After that night, I loved space. I studied science at university, and I worked as a science teacher for forty years. I still remember that night."
+      ],
+      "questions": [
+        {
+          "id": "a1-r11-tf1",
+          "type": "tf",
+          "prompt": "Gwen was twelve years old in 1969.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r11-tf2",
+          "type": "tf",
+          "prompt": "Gwen's family owned a television.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r11-tf3",
+          "type": "tf",
+          "prompt": "Twenty people watched the Moon landing in Mr Price's living room.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r11-tf4",
+          "type": "tf",
+          "prompt": "Armstrong stepped onto the Moon at about 4 am.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r11-tf5",
+          "type": "tf",
+          "prompt": "Gwen worked as a doctor.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r11-q1",
+          "type": "mcq",
+          "prompt": "Where did Gwen live in 1969?",
+          "options": [
+            "in a village in Wales",
+            "in London",
+            "in Scotland"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r11-q2",
+          "type": "mcq",
+          "prompt": "How did Gwen feel that night?",
+          "options": [
+            "tired and excited",
+            "bored",
+            "angry"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r11-q3",
+          "type": "mcq",
+          "prompt": "Why did her little brother cry?",
+          "options": [
+            "He was hungry.",
+            "He was scared.",
+            "He was tired."
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "story": {
+      "id": "story-a1-11",
+      "kind": "story",
+      "unit": 11,
+      "lessonId": "a1-11",
+      "title": "Room 7, Episode 11: Forty Years Ago",
+      "subtitle": "Tập 11/12 • Truyện dài kỳ Room 7",
+      "cefr": "A1",
+      "paragraphs": [
+        "know: why didn't they talk for forty years? Bill looks at the fire for a long time. Then he starts.",
+        "\"In 1986, I was thirty, and Maggie was twenty. We lived in a small flat in Camden with our mother. Every evening, we played music together. Maggie played the piano, and I played the guitar. We wanted to be famous!",
+        "\"That summer, there was a big music competition in London. We practised our song every day for three months. And we were in the final! It was on a Saturday evening in July.\"",
+        "\"But on the Friday, a company in Canada phoned him,\" says Mrs Green. \"They offered Bill a job. A very good job. And the plane was on Saturday morning.\"",
+        "\"On Saturday morning, I phoned Maggie from the airport,\" says Bill. \"She arrived with our mother an hour later.\" Anna looks at the old photo in her hand. \"This photo! The airport!\"",
+        "\"Yes,\" says Mrs Green. \"Mum wanted a photo, so we smiled for her camera. Then I asked Bill, 'Please stay. Only one more day. Play with me tonight.' And Bill answered, 'No.'\"",
+        "\"I was young and stupid,\" says Bill quietly. \"I wanted the job. I didn't stay.\"",
+        "\"I played our song alone in the final that evening,\" says Mrs Green. \"And I didn't talk to my brother again. For forty years.\" Nobody moves. Then Mrs Green opens the piano stool and takes out an old envelope.",
+        "\"This letter arrived from Canada in 1987,\" she says. \"I was very angry. I never opened it.\" Bill's face goes white. \"You never opened it? Maggie... everything is in that letter.\""
+      ],
+      "questions": [
+        {
+          "id": "a1-st11-q1",
+          "type": "mcq",
+          "prompt": "How old was Maggie in 1986?",
+          "options": [
+            "twenty",
+            "thirty",
+            "forty"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-st11-q2",
+          "type": "mcq",
+          "prompt": "What did Bill and Maggie want?",
+          "options": [
+            "to be famous",
+            "to live in Canada",
+            "to be teachers"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-st11-q3",
+          "type": "mcq",
+          "prompt": "Why did Bill go to the airport?",
+          "options": [
+            "He wanted a job in Canada.",
+            "He wanted a holiday.",
+            "He wanted to meet Jean."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-st11-q4",
+          "type": "mcq",
+          "prompt": "Who played the song in the final?",
+          "options": [
+            "Bill and Maggie",
+            "Maggie alone",
+            "Bill alone"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-st11-q5",
+          "type": "mcq",
+          "prompt": "What did Mrs Green never do?",
+          "options": [
+            "play the piano",
+            "open Bill's letter",
+            "visit Camden"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    "practice": {
+      "fillGrammar": [
+        {
+          "id": "u11-g1",
+          "sentence": "I ___ tired yesterday.",
+          "options": [
+            "was",
+            "were",
+            "am"
+          ],
+          "answer": "was"
+        },
+        {
+          "id": "u11-g2",
+          "sentence": "They ___ at the party last night.",
+          "options": [
+            "was",
+            "were",
+            "are"
+          ],
+          "answer": "were"
+        },
+        {
+          "id": "u11-g3",
+          "sentence": "We ___ a film last night.",
+          "options": [
+            "watch",
+            "watched",
+            "watching"
+          ],
+          "answer": "watched"
+        },
+        {
+          "id": "u11-g4",
+          "sentence": "She ___ dinner yesterday. (cook)",
+          "options": [
+            "cook",
+            "cooks",
+            "cooked"
+          ],
+          "answer": "cooked"
+        },
+        {
+          "id": "u11-g5",
+          "sentence": "I didn't ___ TV last night.",
+          "options": [
+            "watch",
+            "watched",
+            "watches"
+          ],
+          "answer": "watch"
+        },
+        {
+          "id": "u11-g6",
+          "sentence": "___ you phone your mum yesterday?",
+          "options": [
+            "Do",
+            "Did",
+            "Were"
+          ],
+          "answer": "Did"
+        },
+        {
+          "id": "u11-g7",
+          "sentence": "He ___ at home. He was at work.",
+          "options": [
+            "didn't",
+            "wasn't",
+            "weren't"
+          ],
+          "answer": "wasn't"
+        },
+        {
+          "id": "u11-g8",
+          "sentence": "We visited Rome two weeks ___ .",
+          "options": [
+            "last",
+            "ago",
+            "before"
+          ],
+          "answer": "ago"
+        },
+        {
+          "id": "u11-g9",
+          "sentence": "Where were you ___ night?",
+          "options": [
+            "yesterday",
+            "last",
+            "ago"
+          ],
+          "answer": "last"
+        },
+        {
+          "id": "u11-g10",
+          "sentence": "\"Did you like the film?\" \"Yes, I ___ .\"",
+          "options": [
+            "liked",
+            "did",
+            "was"
+          ],
+          "answer": "did"
+        }
+      ],
+      "wordOrder": [
+        {
+          "id": "u11-wo1",
+          "tokens": [
+            "a",
+            "watched",
+            "film",
+            "I",
+            "last",
+            "night"
+          ],
+          "answer": "I watched a film last night."
+        },
+        {
+          "id": "u11-wo2",
+          "tokens": [
+            "at",
+            "home",
+            "Were",
+            "yesterday",
+            "you",
+            "?"
+          ],
+          "answer": "Were you at home yesterday?"
+        },
+        {
+          "id": "u11-wo3",
+          "tokens": [
+            "didn't",
+            "cook",
+            "She",
+            "dinner"
+          ],
+          "answer": "She didn't cook dinner."
+        },
+        {
+          "id": "u11-wo4",
+          "tokens": [
+            "your",
+            "weekend",
+            "was",
+            "How",
+            "?"
+          ],
+          "answer": "How was your weekend?"
+        },
+        {
+          "id": "u11-wo5",
+          "tokens": [
+            "two",
+            "grandmother",
+            "ago",
+            "visited",
+            "We",
+            "days",
+            "our"
+          ],
+          "answer": "We visited our grandmother two days"
+        }
+      ],
+      "errorCorrection": [
+        {
+          "id": "u11-ef1",
+          "wrongSentence": "I were tired.",
+          "answer": "I was tired."
+        },
+        {
+          "id": "u11-ef2",
+          "wrongSentence": "She didn't cooked dinner.",
+          "answer": "She didn't cook dinner."
+        },
+        {
+          "id": "u11-ef3",
+          "wrongSentence": "We watch a film yesterday.",
+          "answer": "We watched a film yesterday."
+        },
+        {
+          "id": "u11-ef4",
+          "wrongSentence": "Did you stayed at home?",
+          "answer": "Did you stay at home?"
+        },
+        {
+          "id": "u11-ef5",
+          "wrongSentence": "They was at the party.",
+          "answer": "They were at the party."
+        }
+      ]
+    },
+    "writingPrompt": {
+      "id": "write-a1-11",
+      "unit": 11,
+      "lessonId": "a1-11",
+      "title": "My last weekend",
+      "modelParagraph": "Last weekend was great. On Saturday morning, I stayed in bed until ten o'clock. Then I cleaned my flat and cooked lunch. In the afternoon, I walked to the park with my sister. It was sunny and warm. In the evening, we watched a film at the cinema. It was very funny! On Sunday, I visited my parents. My mum cooked chicken, and we talked for hours. I didn't study English, but I listened to English songs in the car!",
+      "sentenceFrames": [
+        "Last weekend was ___.",
+        "On Saturday, I ___ed ___.",
+        "In the evening, I ___.",
+        "On Sunday, I ___.",
+        "I didn't ___."
+      ],
+      "checklist": [
+        "My text is about last weekend",
+        "I used was / were",
+        "I used verbs with -ed",
+        "I used didn't + verb one time",
+        "Every sentence starts with a capital letter and ends with a full stop"
+      ],
+      "minWords": 25
+    }
+  },
+  {
+    "unit": 12,
+    "lessonId": "a1-12",
+    "title": "Plans and Dreams",
+    "grammarSummary": {
+      "title": "going to: plans and predictions",
+      "points": [
+        "Use be going to + verb for plans (I'm going to travel) and for things we can see now (Look! It's going",
+        "to rain). Read, listen and repeat.",
+        "positive ✅",
+        "negative ❌",
+        "question",
+        "I'm going to travel.",
+        "I'm not going to work.",
+        "Am I going to be late?"
+      ]
+    },
+    "mainReading": {
+      "id": "read-a1-12",
+      "kind": "reading",
+      "unit": 12,
+      "lessonId": "a1-12",
+      "title": "Peter's Big Walk",
+      "subtitle": "Unit 12 • Đọc hiểu & Đúng/Sai + Trắc nghiệm",
+      "cefr": "A1",
+      "paragraphs": [
+        "My name is Peter, and I'm from Bristol. Last month, I retired. I was a bus driver for thirty years. Now I have a lot of time, and I have a big plan. Next spring, I'm going to walk the Camino de Santiago. It's a very old path. It starts in a small town in France and finishes in the city of Santiago, in Spain. That's about eight hundred kilometres! I'm going to walk about twenty-five kilometres every day, so it's going to take five weeks.",
+        "I'm not going to stay in hotels. I'm going to sleep in cheap hostels for walkers. My wife isn't going to walk with me, because she hates walking! But she's going to fly to Santiago and meet me at the end. Then we're going to have a holiday by the sea. I'm a bit nervous, but I'm very excited. Every evening, I'm going to write a short diary. One day, I'd like to write a book!"
+      ],
+      "questions": [
+        {
+          "id": "a1-r12-tf1",
+          "type": "tf",
+          "prompt": "Peter was a taxi driver.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r12-tf2",
+          "type": "tf",
+          "prompt": "The path starts in Spain.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r12-tf3",
+          "type": "tf",
+          "prompt": "Peter is going to walk about twenty-five kilometres every day.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r12-tf4",
+          "type": "tf",
+          "prompt": "Peter's wife is going to walk with him.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r12-tf5",
+          "type": "tf",
+          "prompt": "Peter and his wife are going to have a holiday by the sea.",
+          "options": [
+            "Đúng (T)",
+            "Sai (F)"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-r12-q1",
+          "type": "mcq",
+          "prompt": "How long is the walk going to take?",
+          "options": [
+            "five days",
+            "five weeks",
+            "five months"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-r12-q2",
+          "type": "mcq",
+          "prompt": "Where is Peter going to sleep?",
+          "options": [
+            "in hotels",
+            "in a tent",
+            "in hostels for walkers"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "a1-r12-q3",
+          "type": "mcq",
+          "prompt": "How does Peter feel?",
+          "options": [
+            "nervous and excited",
+            "bored",
+            "angry"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    "story": {
+      "id": "story-a1-12",
+      "kind": "story",
+      "unit": 12,
+      "lessonId": "a1-12",
+      "title": "Room 7, Episode 12: The Letter",
+      "subtitle": "Tập 12/12 • Truyện dài kỳ Room 7",
+      "cefr": "A1",
+      "paragraphs": [
+        "it. Now Bill is looking at it. Mrs Green looks at the old envelope for a long time. Her hands are shaking.",
+        "\"Open it, Maggie,\" says Jean quietly. \"Please.\" Mrs Green opens the envelope and takes out a letter. She reads it aloud.",
+        "\"Dear Maggie, I'm sorry. I was wrong. I wanted the job, but I miss you, and I miss our music. I'm going to come back to London in the summer. On the nineteenth of July, I'm going to wait for you at our old flat in Camden, at seven o'clock in the evening. I'm going to bring my guitar. Please come.",
+        "We're going to play our song together again. Your brother, Bill.\" Nobody speaks. Then Mrs Green looks at Bill. \"Did you go?\"",
+        "\"Yes,\" says Bill. \"I waited outside the flat for three hours. You didn't come. So I travelled back to Canada, and I didn't write again.\"",
+        "\"I didn't know,\" says Mrs Green. Tears are running down her face. \"Forty years, Bill. Forty years!\" Bill takes her hand. \"We're not going to wait forty more years, Maggie.\"",
+        "\"No,\" she says, and she smiles. \"We're not.\" Leo stands up. \"Grandpa, are you going to fly to Canada tomorrow?\" Bill looks at Jean. Jean smiles happily. \"We're going to change our tickets. We're going to stay in London for two more weeks.\"",
+        "\"And next summer,\" says Mrs Green, \"you're going to come back. And on the nineteenth of July, we're going to play our song in Camden. Together.\"",
+        "Anna puts the old airport photo on the piano. Leo takes out his phone. \"Now we're going to take a new photo,\" he says. \"All of us!\"",
+        "Everybody smiles. Click. The end of the A1 story. Room 7 continues in Level A2!"
+      ],
+      "questions": [
+        {
+          "id": "a1-st12-q1",
+          "type": "mcq",
+          "prompt": "When did Bill want to meet Maggie?",
+          "options": [
+            "on the nineteenth of July",
+            "at Christmas",
+            "in the spring"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-st12-q2",
+          "type": "mcq",
+          "prompt": "Where did Bill wait?",
+          "options": [
+            "at the airport",
+            "outside their old flat in Camden",
+            "in a café"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-st12-q3",
+          "type": "mcq",
+          "prompt": "How long did Bill wait?",
+          "options": [
+            "three hours",
+            "forty minutes",
+            "two days"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "a1-st12-q4",
+          "type": "mcq",
+          "prompt": "What are Bill and Jean going to do?",
+          "options": [
+            "fly to Canada tomorrow",
+            "stay in London for two more weeks",
+            "buy a house in Camden"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "a1-st12-q5",
+          "type": "mcq",
+          "prompt": "What are Bill and Maggie going to do next summer?",
+          "options": [
+            "play their song in Camden",
+            "visit Canada",
+            "open a café"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    "practice": {
+      "fillGrammar": [
+        {
+          "id": "u12-g1",
+          "sentence": "I ___ going to learn to drive.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "am"
+        },
+        {
+          "id": "u12-g2",
+          "sentence": "She ___ going to buy a house.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "is"
+        },
+        {
+          "id": "u12-g3",
+          "sentence": "They're going to ___ house next month.",
+          "options": [
+            "move",
+            "moves",
+            "moving"
+          ],
+          "answer": "move"
+        },
+        {
+          "id": "u12-g4",
+          "sentence": "We ___ going to stay at home. We're going to travel.",
+          "options": [
+            "isn't",
+            "aren't",
+            "don't"
+          ],
+          "answer": "aren't"
+        },
+        {
+          "id": "u12-g5",
+          "sentence": "___ you going to come to the party?",
+          "options": [
+            "Do",
+            "Is",
+            "Are"
+          ],
+          "answer": "Are"
+        },
+        {
+          "id": "u12-g6",
+          "sentence": "Look at those clouds! It's going to ___ .",
+          "options": [
+            "rain",
+            "rains",
+            "rained"
+          ],
+          "answer": "rain"
+        },
+        {
+          "id": "u12-g7",
+          "sentence": "What ___ he going to do tomorrow?",
+          "options": [
+            "is",
+            "does",
+            "are"
+          ],
+          "answer": "is"
+        },
+        {
+          "id": "u12-g8",
+          "sentence": "I'd like ___ see the Northern Lights.",
+          "options": [
+            "to",
+            "-",
+            "for"
+          ],
+          "answer": "to"
+        },
+        {
+          "id": "u12-g9",
+          "sentence": "My exam is ___ week.",
+          "options": [
+            "last",
+            "next",
+            "ago"
+          ],
+          "answer": "next"
+        },
+        {
+          "id": "u12-g10",
+          "sentence": "\"Are you going to cook tonight?\" \"No, I'm ___ .\"",
+          "options": [
+            "no",
+            "not",
+            "don't"
+          ],
+          "answer": "not"
+        }
+      ],
+      "wordOrder": [
+        {
+          "id": "u12-wo1",
+          "tokens": [
+            "to",
+            "going",
+            "I'm",
+            "to",
+            "drive",
+            "learn"
+          ],
+          "answer": "I'm going to learn to drive."
+        },
+        {
+          "id": "u12-wo2",
+          "tokens": [
+            "year",
+            "travel",
+            "to",
+            "next",
+            "Are",
+            "you",
+            "going",
+            "?"
+          ],
+          "answer": "Are you going to travel next year?"
+        },
+        {
+          "id": "u12-wo3",
+          "tokens": [
+            "work",
+            "to",
+            "going",
+            "She",
+            "tomorrow",
+            "isn't"
+          ],
+          "answer": "She isn't going to work tomorrow."
+        },
+        {
+          "id": "u12-wo4",
+          "tokens": [
+            "tonight",
+            "you",
+            "to",
+            "What",
+            "going",
+            "are",
+            "do",
+            "?"
+          ],
+          "answer": "What are you going to do tonight?"
+        },
+        {
+          "id": "u12-wo5",
+          "tokens": [
+            "sea",
+            "by",
+            "to",
+            "the",
+            "I'd",
+            "like",
+            "live"
+          ],
+          "answer": "I'd like to live by the sea."
+        }
+      ],
+      "errorCorrection": [
+        {
+          "id": "u12-ef1",
+          "wrongSentence": "I going to travel.",
+          "answer": "I'm going to travel."
+        },
+        {
+          "id": "u12-ef2",
+          "wrongSentence": "She's going to buys a car.",
+          "answer": "She's going to buy a car."
+        },
+        {
+          "id": "u12-ef3",
+          "wrongSentence": "Do you going to come?",
+          "answer": "Are you going to come?"
+        },
+        {
+          "id": "u12-ef4",
+          "wrongSentence": "They isn't going to move.",
+          "answer": "They aren't going to move."
+        },
+        {
+          "id": "u12-ef5",
+          "wrongSentence": "I'd like see Japan.",
+          "answer": "I'd like to see Japan."
+        }
+      ]
+    },
+    "writingPrompt": {
+      "id": "write-a1-12",
+      "unit": 12,
+      "lessonId": "a1-12",
+      "title": "My plans and dreams",
+      "modelParagraph": "This weekend, I'm going to visit my parents. On Saturday, we're going to cook a big lunch together, and in the evening, I'm going to watch a football match with my dad. Next year, I'm going to learn to drive. I'm a bit nervous! I'm not going to buy a car, because I want to save money. One day, I'd like to live by the sea and open a small café. I'd also like to visit Japan and see the cherry blossom.",
+      "sentenceFrames": [
+        "This weekend, I'm going to ___.",
+        "On Saturday, we're going to ___.",
+        "Next year, I'm going to ___.",
+        "I'm not going to ___.",
+        "One day, I'd like to ___."
+      ],
+      "checklist": [
+        "My text is about my plans and dreams",
+        "I used going to + verb",
+        "I used one negative: I'm not going to...",
+        "I used I'd like to or I want to",
+        "Every sentence starts with a capital letter and ends with a full stop"
+      ],
+      "minWords": 25
+    }
+  }
+]

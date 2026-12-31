@@ -1,0 +1,73 @@
+/* Lucian UX/UI Prompt theme tokens · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/
+   Mapped to Sona Studio warm-editorial light/dark tokens (.dark class & data-theme attribute). */
+:root{
+  color-scheme:light;
+  --ux-page:#f6f4ef;
+  --ux-surface:#ffffff;
+  --ux-surface-2:#f0ede6;
+  --ux-surface-3:#e4e0d8;
+  --ux-ink:#171b1e;
+  --ux-ink-2:#4c5258;
+  --ux-ink-3:#6b7178;
+  --ux-line:rgba(23,27,30,.09);
+  --ux-line-2:rgba(23,27,30,.15);
+  --ux-accent:#0f766e;
+  --ux-accent-2:#d94e2a;
+  --ux-accent-soft:rgba(15,118,110,.12);
+  --ux-accent-ink:#ffffff;
+  --ux-mint:#0f766e;
+  --ux-warn:#c27803;
+  --ux-danger:#c83e2b;
+  --ux-glass:rgba(255,255,255,.72);
+  --ux-glass-line:rgba(255,255,255,.88);
+  --ux-shadow:rgba(23,27,30,.10);
+  --ux-shadow-strong:rgba(23,27,30,.22);
+  --ux-grad:linear-gradient(120deg,#0f4c45,#0f766e 58%,#d94e2a);
+  --ux-ease:cubic-bezier(.2,.8,.2,1);
+  --ux-spring:cubic-bezier(.34,1.45,.64,1);
+}
+:root.dark,
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --ux-page:#0b0d11;
+  --ux-surface:#14171f;
+  --ux-surface-2:#1c212c;
+  --ux-surface-3:#2a3140;
+  --ux-ink:#f1efea;
+  --ux-ink-2:rgba(241,239,234,.74);
+  --ux-ink-3:rgba(241,239,234,.50);
+  --ux-line:rgba(255,255,255,.09);
+  --ux-line-2:rgba(255,255,255,.17);
+  --ux-accent:#2dd4bf;
+  --ux-accent-2:#f07150;
+  --ux-accent-soft:rgba(45,212,191,.15);
+  --ux-accent-ink:#042f2e;
+  --ux-mint:#2dd4bf;
+  --ux-warn:#f59e0b;
+  --ux-danger:#f87171;
+  --ux-glass:rgba(20,23,31,.72);
+  --ux-glass-line:rgba(255,255,255,.16);
+  --ux-shadow:rgba(0,0,0,.45);
+  --ux-shadow-strong:rgba(0,0,0,.72);
+  --ux-grad:linear-gradient(120deg,#2dd4bf,#14b8a6 58%,#f07150);
+}
+
+.ux,.ux *,.ux *::before,.ux *::after{box-sizing:border-box}
+.ux{
+  font-family:inherit;
+  color:var(--ux-ink);-webkit-font-smoothing:antialiased;letter-spacing:-.01em;
+  -webkit-tap-highlight-color:transparent;
+  word-break:normal;overflow-wrap:break-word;
+}
+
+:where(.ux) :is(button,input,textarea,select){font:inherit;color:inherit}
+:where(.ux) button{cursor:pointer}
+.ux :focus-visible{outline:2px solid var(--ux-accent);outline-offset:3px}
+.ux [hidden]{display:none!important}
+
+@media (prefers-reduced-motion:reduce){
+  .ux,.ux *,.ux *::before,.ux *::after{
+    animation-duration:.001ms!important;animation-iteration-count:1!important;
+    transition-duration:.001ms!important;scroll-behavior:auto!important;
+  }
+}

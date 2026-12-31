@@ -1,0 +1,2994 @@
+[
+  {
+    "id": "a1-01",
+    "track": "a1",
+    "order": 1,
+    "title": "Unit 1: Hello! Nice to Meet You",
+    "subtitle": "Hội thoại: At the Language School • The verb be: am, is, are",
+    "cefr": "A1",
+    "audioType": "tts",
+    "durationSec": 29.0,
+    "tags": [
+      "Mất gốc A1",
+      "AI Voice",
+      "Hội thoại",
+      "The verb be"
+    ],
+    "goals": [
+      "The verb be: am, is, are"
+    ],
+    "hasCloze": false,
+    "sentences": [
+      {
+        "id": "a1-01-s-1",
+        "speaker": "Receptionist",
+        "text": "Good morning! Welcome to the school.",
+        "startSec": 0.0,
+        "endSec": 3.1
+      },
+      {
+        "id": "a1-01-s-2",
+        "speaker": "Anna",
+        "text": "Good morning. Thank you.",
+        "startSec": 3.1,
+        "endSec": 5.1
+      },
+      {
+        "id": "a1-01-s-3",
+        "speaker": "Receptionist",
+        "text": "What's your name, please?",
+        "startSec": 5.1,
+        "endSec": 7.2
+      },
+      {
+        "id": "a1-01-s-4",
+        "speaker": "Anna",
+        "text": "My name is Anna. Anna Silva.",
+        "startSec": 7.2,
+        "endSec": 9.6
+      },
+      {
+        "id": "a1-01-s-5",
+        "speaker": "Receptionist",
+        "text": "How do you spell Silva?",
+        "startSec": 9.6,
+        "endSec": 11.6
+      },
+      {
+        "id": "a1-01-s-6",
+        "speaker": "Anna",
+        "text": "S, I, L, V, A.",
+        "startSec": 11.6,
+        "endSec": 13.6
+      },
+      {
+        "id": "a1-01-s-7",
+        "speaker": "Receptionist",
+        "text": "Thank you, Anna. You are in Room seven.",
+        "startSec": 13.6,
+        "endSec": 16.9
+      },
+      {
+        "id": "a1-01-s-8",
+        "speaker": "Anna",
+        "text": "Room seven. Sorry, what's the teacher's name?",
+        "startSec": 16.9,
+        "endSec": 20.7
+      },
+      {
+        "id": "a1-01-s-9",
+        "speaker": "Receptionist",
+        "text": "Her name is Mrs Green. She's very nice.",
+        "startSec": 20.7,
+        "endSec": 24.0
+      },
+      {
+        "id": "a1-01-s-10",
+        "speaker": "Anna",
+        "text": "Great. Thank you very much!",
+        "startSec": 24.0,
+        "endSec": 26.3
+      },
+      {
+        "id": "a1-01-s-11",
+        "speaker": "Receptionist",
+        "text": "You're welcome. Have a good day!",
+        "startSec": 26.3,
+        "endSec": 29.0
+      }
+    ],
+    "keyPhrases": [
+      {
+        "id": "a1-01-kp-1",
+        "phrase": "hello",
+        "exampleSentence": "Hello! I'm Sara."
+      },
+      {
+        "id": "a1-01-kp-2",
+        "phrase": "hi",
+        "exampleSentence": "Hi, Tom!"
+      },
+      {
+        "id": "a1-01-kp-3",
+        "phrase": "goodbye",
+        "exampleSentence": "Goodbye! See you"
+      },
+      {
+        "id": "a1-01-kp-4",
+        "phrase": "good morning",
+        "exampleSentence": "Good morning, Mr Brown."
+      },
+      {
+        "id": "a1-01-kp-5",
+        "phrase": "good afternoon",
+        "exampleSentence": "Good afternoon, everyone."
+      },
+      {
+        "id": "a1-01-kp-6",
+        "phrase": "good evening",
+        "exampleSentence": "Good evening. Welcome!"
+      },
+      {
+        "id": "a1-01-kp-7",
+        "phrase": "good night",
+        "exampleSentence": "Good night, Mum."
+      },
+      {
+        "id": "a1-01-kp-8",
+        "phrase": "please",
+        "exampleSentence": "A coffee, please."
+      },
+      {
+        "id": "a1-01-kp-9",
+        "phrase": "thank you",
+        "exampleSentence": "Thank you very much!"
+      },
+      {
+        "id": "a1-01-kp-10",
+        "phrase": "sorry",
+        "exampleSentence": "Oh, sorry!"
+      },
+      {
+        "id": "a1-01-kp-11",
+        "phrase": "man",
+        "exampleSentence": "He is a man."
+      },
+      {
+        "id": "a1-01-kp-12",
+        "phrase": "woman",
+        "exampleSentence": "She is a woman."
+      },
+      {
+        "id": "a1-01-kp-13",
+        "phrase": "boy",
+        "exampleSentence": "He is a boy."
+      },
+      {
+        "id": "a1-01-kp-14",
+        "phrase": "girl",
+        "exampleSentence": "She is a girl."
+      },
+      {
+        "id": "a1-01-kp-15",
+        "phrase": "baby",
+        "exampleSentence": "The baby is happy."
+      },
+      {
+        "id": "a1-01-kp-16",
+        "phrase": "friend",
+        "exampleSentence": "Ali is my friend."
+      },
+      {
+        "id": "a1-01-kp-17",
+        "phrase": "teacher",
+        "exampleSentence": "She is a teacher."
+      },
+      {
+        "id": "a1-01-kp-18",
+        "phrase": "student",
+        "exampleSentence": "I am a student."
+      },
+      {
+        "id": "a1-01-kp-19",
+        "phrase": "name",
+        "exampleSentence": "My name is Sara."
+      },
+      {
+        "id": "a1-01-kp-20",
+        "phrase": "book",
+        "exampleSentence": "It is a book."
+      },
+      {
+        "id": "a1-01-kp-21",
+        "phrase": "pen",
+        "exampleSentence": "It is a pen."
+      },
+      {
+        "id": "a1-01-kp-22",
+        "phrase": "pencil",
+        "exampleSentence": "It is a pencil."
+      },
+      {
+        "id": "a1-01-kp-23",
+        "phrase": "bag",
+        "exampleSentence": "It is a bag."
+      },
+      {
+        "id": "a1-01-kp-24",
+        "phrase": "phone",
+        "exampleSentence": "It is a phone."
+      },
+      {
+        "id": "a1-01-kp-25",
+        "phrase": "table",
+        "exampleSentence": "It is a table."
+      },
+      {
+        "id": "a1-01-kp-26",
+        "phrase": "chair",
+        "exampleSentence": "It is a chair."
+      },
+      {
+        "id": "a1-01-kp-27",
+        "phrase": "door",
+        "exampleSentence": "It is a door."
+      },
+      {
+        "id": "a1-01-kp-28",
+        "phrase": "window",
+        "exampleSentence": "It is a window."
+      }
+    ]
+  },
+  {
+    "id": "a1-02",
+    "track": "a1",
+    "order": 2,
+    "title": "Unit 2: Where Are You From?",
+    "subtitle": "Hội thoại: A New Classmate • be with we, you, they + not",
+    "cefr": "A1",
+    "audioType": "tts",
+    "durationSec": 40.5,
+    "tags": [
+      "Mất gốc A1",
+      "AI Voice",
+      "Hội thoại",
+      "be with we, you, they + not"
+    ],
+    "goals": [
+      "be with we, you, they + not"
+    ],
+    "hasCloze": false,
+    "sentences": [
+      {
+        "id": "a1-02-s-1",
+        "speaker": "Lucy",
+        "text": "Hi! I'm Lucy. Are you a new student?",
+        "startSec": 0.0,
+        "endSec": 3.1
+      },
+      {
+        "id": "a1-02-s-2",
+        "speaker": "Ken",
+        "text": "Yes, I am. I'm Ken. Nice to meet you.",
+        "startSec": 3.1,
+        "endSec": 6.2
+      },
+      {
+        "id": "a1-02-s-3",
+        "speaker": "Lucy",
+        "text": "Nice to meet you, too. Where are you from, Ken?",
+        "startSec": 6.2,
+        "endSec": 10.2
+      },
+      {
+        "id": "a1-02-s-4",
+        "speaker": "Ken",
+        "text": "I'm from Japan. From Osaka.",
+        "startSec": 10.2,
+        "endSec": 12.5
+      },
+      {
+        "id": "a1-02-s-5",
+        "speaker": "Lucy",
+        "text": "Oh, cool! Is Osaka a big city?",
+        "startSec": 12.5,
+        "endSec": 15.1
+      },
+      {
+        "id": "a1-02-s-6",
+        "speaker": "Ken",
+        "text": "Yes, it is. It's very big. And where are you from?",
+        "startSec": 15.1,
+        "endSec": 19.3
+      },
+      {
+        "id": "a1-02-s-7",
+        "speaker": "Lucy",
+        "text": "I'm from Australia. From Sydney.",
+        "startSec": 19.3,
+        "endSec": 22.0
+      },
+      {
+        "id": "a1-02-s-8",
+        "speaker": "Ken",
+        "text": "Sydney! Is it hot there?",
+        "startSec": 22.0,
+        "endSec": 24.0
+      },
+      {
+        "id": "a1-02-s-9",
+        "speaker": "Lucy",
+        "text": "Yes, it's hot in summer. Are you here with your family?",
+        "startSec": 24.0,
+        "endSec": 28.7
+      },
+      {
+        "id": "a1-02-s-10",
+        "speaker": "Ken",
+        "text": "No, I'm not. I'm here with my friend Marco. He's Italian.",
+        "startSec": 28.7,
+        "endSec": 33.5
+      },
+      {
+        "id": "a1-02-s-11",
+        "speaker": "Lucy",
+        "text": "Great. What's your phone number?",
+        "startSec": 33.5,
+        "endSec": 36.2
+      },
+      {
+        "id": "a1-02-s-12",
+        "speaker": "Ken",
+        "text": "It's oh seven nine, three four five, eight two one.",
+        "startSec": 36.2,
+        "endSec": 40.5
+      }
+    ],
+    "keyPhrases": [
+      {
+        "id": "a1-02-kp-1",
+        "phrase": "the UK",
+        "exampleSentence": "London is in the UK."
+      },
+      {
+        "id": "a1-02-kp-2",
+        "phrase": "the USA",
+        "exampleSentence": "New York is in the USA."
+      },
+      {
+        "id": "a1-02-kp-3",
+        "phrase": "world",
+        "exampleSentence": "The world is big."
+      },
+      {
+        "id": "a1-02-kp-4",
+        "phrase": "map",
+        "exampleSentence": "Look at the map."
+      },
+      {
+        "id": "a1-02-kp-5",
+        "phrase": "city",
+        "exampleSentence": "Tokyo is a big city."
+      },
+      {
+        "id": "a1-02-kp-6",
+        "phrase": "village",
+        "exampleSentence": "My village is small."
+      },
+      {
+        "id": "a1-02-kp-7",
+        "phrase": "street",
+        "exampleSentence": "This is my street."
+      },
+      {
+        "id": "a1-02-kp-8",
+        "phrase": "passport",
+        "exampleSentence": "Here is my passport."
+      },
+      {
+        "id": "a1-02-kp-9",
+        "phrase": "suitcase",
+        "exampleSentence": "My suitcase is blue."
+      },
+      {
+        "id": "a1-02-kp-10",
+        "phrase": "airport",
+        "exampleSentence": "We are at the airport."
+      },
+      {
+        "id": "a1-02-kp-11",
+        "phrase": "tourist",
+        "exampleSentence": "He is a tourist."
+      },
+      {
+        "id": "a1-02-kp-12",
+        "phrase": "language",
+        "exampleSentence": "English is a language."
+      },
+      {
+        "id": "a1-02-kp-13",
+        "phrase": "big",
+        "exampleSentence": "London is a big city."
+      },
+      {
+        "id": "a1-02-kp-14",
+        "phrase": "small",
+        "exampleSentence": "It is a small house."
+      },
+      {
+        "id": "a1-02-kp-15",
+        "phrase": "old",
+        "exampleSentence": "The castle is very old."
+      },
+      {
+        "id": "a1-02-kp-16",
+        "phrase": "new",
+        "exampleSentence": "The building is new."
+      },
+      {
+        "id": "a1-02-kp-17",
+        "phrase": "hot",
+        "exampleSentence": "Egypt is hot in summer."
+      },
+      {
+        "id": "a1-02-kp-18",
+        "phrase": "cold",
+        "exampleSentence": "Canada is cold in winter."
+      },
+      {
+        "id": "a1-02-kp-19",
+        "phrase": "beautiful",
+        "exampleSentence": "The lake is beautiful."
+      },
+      {
+        "id": "a1-02-kp-20",
+        "phrase": "famous",
+        "exampleSentence": "She is a famous singer."
+      },
+      {
+        "id": "a1-02-kp-21",
+        "phrase": "twenty-one",
+        "exampleSentence": "Twenty-one students."
+      },
+      {
+        "id": "a1-02-kp-22",
+        "phrase": "twenty-three",
+        "exampleSentence": "I am twenty-three."
+      },
+      {
+        "id": "a1-02-kp-23",
+        "phrase": "twenty-five",
+        "exampleSentence": "He is twenty-five."
+      },
+      {
+        "id": "a1-02-kp-24",
+        "phrase": "thirty",
+        "exampleSentence": "Thirty days."
+      },
+      {
+        "id": "a1-02-kp-25",
+        "phrase": "thirty-four",
+        "exampleSentence": "Room thirty-four."
+      },
+      {
+        "id": "a1-02-kp-26",
+        "phrase": "forty",
+        "exampleSentence": "My mother is forty."
+      },
+      {
+        "id": "a1-02-kp-27",
+        "phrase": "forty-six",
+        "exampleSentence": "Bus forty-six."
+      },
+      {
+        "id": "a1-02-kp-28",
+        "phrase": "fifty",
+        "exampleSentence": "Fifty countries."
+      }
+    ]
+  },
+  {
+    "id": "a1-03",
+    "track": "a1",
+    "order": 3,
+    "title": "Unit 3: My Family",
+    "subtitle": "Hội thoại: Is That Your Brother? • have got / has got + possessive 's",
+    "cefr": "A1",
+    "audioType": "tts",
+    "durationSec": 42.3,
+    "tags": [
+      "Mất gốc A1",
+      "AI Voice",
+      "Hội thoại",
+      "have got / has got + possessive 's"
+    ],
+    "goals": [
+      "have got / has got + possessive 's"
+    ],
+    "hasCloze": false,
+    "sentences": [
+      {
+        "id": "a1-03-s-1",
+        "speaker": "Lucy",
+        "text": "Ken, is this your family?",
+        "startSec": 0.0,
+        "endSec": 2.1
+      },
+      {
+        "id": "a1-03-s-2",
+        "speaker": "Ken",
+        "text": "Yes, it is. That's my mother, and that's my father.",
+        "startSec": 2.1,
+        "endSec": 6.4
+      },
+      {
+        "id": "a1-03-s-3",
+        "speaker": "Lucy",
+        "text": "Your mum is very pretty. And who's this? Is he your brother?",
+        "startSec": 6.4,
+        "endSec": 11.5
+      },
+      {
+        "id": "a1-03-s-4",
+        "speaker": "Ken",
+        "text": "Yes. That's my brother, Hiro. He's twenty-six.",
+        "startSec": 11.5,
+        "endSec": 15.4
+      },
+      {
+        "id": "a1-03-s-5",
+        "speaker": "Lucy",
+        "text": "Has he got children?",
+        "startSec": 15.4,
+        "endSec": 17.4
+      },
+      {
+        "id": "a1-03-s-6",
+        "speaker": "Ken",
+        "text": "Yes, he has. He's got a little daughter. Her name's Aiko. She's two.",
+        "startSec": 17.4,
+        "endSec": 23.2
+      },
+      {
+        "id": "a1-03-s-7",
+        "speaker": "Lucy",
+        "text": "Aww! So you're an uncle!",
+        "startSec": 23.2,
+        "endSec": 25.2
+      },
+      {
+        "id": "a1-03-s-8",
+        "speaker": "Ken",
+        "text": "Yes, I am! Have you got any brothers or sisters, Lucy?",
+        "startSec": 25.2,
+        "endSec": 29.8
+      },
+      {
+        "id": "a1-03-s-9",
+        "speaker": "Lucy",
+        "text": "No, I haven't. I'm an only child. But I've got eleven cousins!",
+        "startSec": 29.8,
+        "endSec": 35.1
+      },
+      {
+        "id": "a1-03-s-10",
+        "speaker": "Ken",
+        "text": "Eleven! That's a big family.",
+        "startSec": 35.1,
+        "endSec": 37.5
+      },
+      {
+        "id": "a1-03-s-11",
+        "speaker": "Lucy",
+        "text": "Yes! My dad has got four sisters.",
+        "startSec": 37.5,
+        "endSec": 40.3
+      },
+      {
+        "id": "a1-03-s-12",
+        "speaker": "Ken",
+        "text": "Wow! Four aunts!",
+        "startSec": 40.3,
+        "endSec": 42.3
+      }
+    ],
+    "keyPhrases": [
+      {
+        "id": "a1-03-kp-1",
+        "phrase": "mother",
+        "exampleSentence": "My mother is kind."
+      },
+      {
+        "id": "a1-03-kp-2",
+        "phrase": "father",
+        "exampleSentence": "My father is tall."
+      },
+      {
+        "id": "a1-03-kp-3",
+        "phrase": "parents",
+        "exampleSentence": "My parents are from Brazil."
+      },
+      {
+        "id": "a1-03-kp-4",
+        "phrase": "sister",
+        "exampleSentence": "This is my sister."
+      },
+      {
+        "id": "a1-03-kp-5",
+        "phrase": "brother",
+        "exampleSentence": "My brother is seventeen."
+      },
+      {
+        "id": "a1-03-kp-6",
+        "phrase": "son",
+        "exampleSentence": "Their son is five."
+      },
+      {
+        "id": "a1-03-kp-7",
+        "phrase": "daughter",
+        "exampleSentence": "Their daughter is six."
+      },
+      {
+        "id": "a1-03-kp-8",
+        "phrase": "grandmother",
+        "exampleSentence": "My grandmother is"
+      },
+      {
+        "id": "a1-03-kp-9",
+        "phrase": "grandfather",
+        "exampleSentence": "My grandfather is eighty."
+      },
+      {
+        "id": "a1-03-kp-10",
+        "phrase": "grandparents",
+        "exampleSentence": "My grandparents are in Canada."
+      },
+      {
+        "id": "a1-03-kp-11",
+        "phrase": "baby",
+        "exampleSentence": "The baby is one."
+      },
+      {
+        "id": "a1-03-kp-12",
+        "phrase": "children",
+        "exampleSentence": "They have got three"
+      },
+      {
+        "id": "a1-03-kp-13",
+        "phrase": "husband",
+        "exampleSentence": "Diego is Rosa's husband."
+      },
+      {
+        "id": "a1-03-kp-14",
+        "phrase": "wife",
+        "exampleSentence": "Rosa is Diego's wife."
+      },
+      {
+        "id": "a1-03-kp-15",
+        "phrase": "aunt",
+        "exampleSentence": "My aunt is my mum's"
+      },
+      {
+        "id": "a1-03-kp-16",
+        "phrase": "uncle",
+        "exampleSentence": "My uncle is my dad's"
+      },
+      {
+        "id": "a1-03-kp-17",
+        "phrase": "cousin",
+        "exampleSentence": "My cousin is ten."
+      },
+      {
+        "id": "a1-03-kp-18",
+        "phrase": "twins",
+        "exampleSentence": "They are twins."
+      },
+      {
+        "id": "a1-03-kp-19",
+        "phrase": "tall",
+        "exampleSentence": "My brother is very tall."
+      },
+      {
+        "id": "a1-03-kp-20",
+        "phrase": "short",
+        "exampleSentence": "My grandmother is short."
+      },
+      {
+        "id": "a1-03-kp-21",
+        "phrase": "young",
+        "exampleSentence": "My aunt is young."
+      },
+      {
+        "id": "a1-03-kp-22",
+        "phrase": "old",
+        "exampleSentence": "My grandfather is old."
+      },
+      {
+        "id": "a1-03-kp-23",
+        "phrase": "funny",
+        "exampleSentence": "My uncle is very funny."
+      },
+      {
+        "id": "a1-03-kp-24",
+        "phrase": "quiet",
+        "exampleSentence": "My sister is quiet."
+      },
+      {
+        "id": "a1-03-kp-25",
+        "phrase": "kind",
+        "exampleSentence": "My mother is very kind."
+      },
+      {
+        "id": "a1-03-kp-26",
+        "phrase": "happy",
+        "exampleSentence": "He is very happy."
+      },
+      {
+        "id": "a1-03-kp-27",
+        "phrase": "long hair",
+        "exampleSentence": "She has got long hair."
+      },
+      {
+        "id": "a1-03-kp-28",
+        "phrase": "short hair",
+        "exampleSentence": "She has got short hair."
+      }
+    ]
+  },
+  {
+    "id": "a1-04",
+    "track": "a1",
+    "order": 4,
+    "title": "Unit 4: My Day",
+    "subtitle": "Hội thoại: Why Are You Tired? • Present simple: I work, she works",
+    "cefr": "A1",
+    "audioType": "tts",
+    "durationSec": 48.8,
+    "tags": [
+      "Mất gốc A1",
+      "AI Voice",
+      "Hội thoại",
+      "Present simple"
+    ],
+    "goals": [
+      "Present simple: I work, she works"
+    ],
+    "hasCloze": false,
+    "sentences": [
+      {
+        "id": "a1-04-s-1",
+        "speaker": null,
+        "text": "Chloé: Omar, you look tired!",
+        "startSec": 0.0,
+        "endSec": 2.4
+      },
+      {
+        "id": "a1-04-s-2",
+        "speaker": "Omar",
+        "text": "I am! I get up at five o'clock from Monday to Saturday. Chloé: Five o'clock? Why?",
+        "startSec": 2.4,
+        "endSec": 9.3
+      },
+      {
+        "id": "a1-04-s-3",
+        "speaker": "Omar",
+        "text": "I work in a hotel in the morning. My work starts at six. Chloé: Wow. What time do you finish?",
+        "startSec": 9.3,
+        "endSec": 17.2
+      },
+      {
+        "id": "a1-04-s-4",
+        "speaker": "Omar",
+        "text": "At half past eight. Then I come to school. Chloé: Do you work at the weekend?",
+        "startSec": 17.2,
+        "endSec": 23.7
+      },
+      {
+        "id": "a1-04-s-5",
+        "speaker": "Omar",
+        "text": "Yes, I do. I work on Saturdays, but not on Sundays. Chloé: And what do you do on Sundays?",
+        "startSec": 23.7,
+        "endSec": 31.3
+      },
+      {
+        "id": "a1-04-s-6",
+        "speaker": "Omar",
+        "text": "I sleep! And I often call my family in Egypt. Chloé: Does your family live in Cairo?",
+        "startSec": 31.3,
+        "endSec": 38.4
+      },
+      {
+        "id": "a1-04-s-7",
+        "speaker": "Omar",
+        "text": "Yes, they do. My parents and my two sisters. Chloé: That's nice. I sometimes call my mum, but she never answers her phone!",
+        "startSec": 38.4,
+        "endSec": 48.8
+      }
+    ],
+    "keyPhrases": [
+      {
+        "id": "a1-04-kp-1",
+        "phrase": "wake up",
+        "exampleSentence": "I wake up at seven."
+      },
+      {
+        "id": "a1-04-kp-2",
+        "phrase": "get up",
+        "exampleSentence": "I get up at quarter past"
+      },
+      {
+        "id": "a1-04-kp-3",
+        "phrase": "have a shower",
+        "exampleSentence": "I have a shower every"
+      },
+      {
+        "id": "a1-04-kp-4",
+        "phrase": "get dressed",
+        "exampleSentence": "I get dressed in my"
+      },
+      {
+        "id": "a1-04-kp-5",
+        "phrase": "have breakfast",
+        "exampleSentence": "I have breakfast at eight."
+      },
+      {
+        "id": "a1-04-kp-6",
+        "phrase": "brush my teeth",
+        "exampleSentence": "I brush my teeth after"
+      },
+      {
+        "id": "a1-04-kp-7",
+        "phrase": "go to work",
+        "exampleSentence": "My mum goes to work at"
+      },
+      {
+        "id": "a1-04-kp-8",
+        "phrase": "go to school",
+        "exampleSentence": "The children go to school"
+      },
+      {
+        "id": "a1-04-kp-9",
+        "phrase": "have lunch",
+        "exampleSentence": "We have lunch at one"
+      },
+      {
+        "id": "a1-04-kp-10",
+        "phrase": "finish work",
+        "exampleSentence": "My dad finishes work at"
+      },
+      {
+        "id": "a1-04-kp-11",
+        "phrase": "go home",
+        "exampleSentence": "I go home at six."
+      },
+      {
+        "id": "a1-04-kp-12",
+        "phrase": "cook dinner",
+        "exampleSentence": "My brother cooks dinner."
+      },
+      {
+        "id": "a1-04-kp-13",
+        "phrase": "watch TV",
+        "exampleSentence": "They watch TV in the"
+      },
+      {
+        "id": "a1-04-kp-14",
+        "phrase": "go to bed",
+        "exampleSentence": "I go to bed at eleven."
+      },
+      {
+        "id": "a1-04-kp-15",
+        "phrase": "read",
+        "exampleSentence": "My grandfather reads"
+      },
+      {
+        "id": "a1-04-kp-16",
+        "phrase": "listen to music",
+        "exampleSentence": "She listens to music every"
+      },
+      {
+        "id": "a1-04-kp-17",
+        "phrase": "play football",
+        "exampleSentence": "He plays football on Saturdays."
+      },
+      {
+        "id": "a1-04-kp-18",
+        "phrase": "play the guitar",
+        "exampleSentence": "Mia plays the guitar."
+      },
+      {
+        "id": "a1-04-kp-19",
+        "phrase": "go shopping",
+        "exampleSentence": "She goes shopping on Saturday."
+      },
+      {
+        "id": "a1-04-kp-20",
+        "phrase": "meet friends",
+        "exampleSentence": "I meet friends at the café."
+      },
+      {
+        "id": "a1-04-kp-21",
+        "phrase": "do homework",
+        "exampleSentence": "I do my homework in the"
+      },
+      {
+        "id": "a1-04-kp-22",
+        "phrase": "morning",
+        "exampleSentence": "I drink coffee in the"
+      },
+      {
+        "id": "a1-04-kp-23",
+        "phrase": "afternoon",
+        "exampleSentence": "I work in the afternoon."
+      },
+      {
+        "id": "a1-04-kp-24",
+        "phrase": "evening",
+        "exampleSentence": "We have dinner in the"
+      },
+      {
+        "id": "a1-04-kp-25",
+        "phrase": "night",
+        "exampleSentence": "I sleep at night."
+      },
+      {
+        "id": "a1-04-kp-26",
+        "phrase": "early",
+        "exampleSentence": "I get up early."
+      },
+      {
+        "id": "a1-04-kp-27",
+        "phrase": "late",
+        "exampleSentence": "I'm late for work!"
+      },
+      {
+        "id": "a1-04-kp-28",
+        "phrase": "weekend",
+        "exampleSentence": "Saturday and Sunday are"
+      }
+    ]
+  },
+  {
+    "id": "a1-05",
+    "track": "a1",
+    "order": 5,
+    "title": "Unit 5: Food and Drink",
+    "subtitle": "Hội thoại: At Rosie's Café • a / an, some and any",
+    "cefr": "A1",
+    "audioType": "tts",
+    "durationSec": 42.2,
+    "tags": [
+      "Mất gốc A1",
+      "AI Voice",
+      "Hội thoại",
+      "a / an, some and any"
+    ],
+    "goals": [
+      "a / an, some and any"
+    ],
+    "hasCloze": false,
+    "sentences": [
+      {
+        "id": "a1-05-s-1",
+        "speaker": "Waiter",
+        "text": "Hello! What would you like?",
+        "startSec": 0.0,
+        "endSec": 2.3
+      },
+      {
+        "id": "a1-05-s-2",
+        "speaker": "Sofia",
+        "text": "Hi. I'd like a cheese sandwich, please.",
+        "startSec": 2.3,
+        "endSec": 5.6
+      },
+      {
+        "id": "a1-05-s-3",
+        "speaker": "Waiter",
+        "text": "Sorry, we haven't got any cheese today. We've got chicken or egg.",
+        "startSec": 5.6,
+        "endSec": 11.1
+      },
+      {
+        "id": "a1-05-s-4",
+        "speaker": "Sofia",
+        "text": "Oh. A chicken sandwich, then.",
+        "startSec": 11.1,
+        "endSec": 13.6
+      },
+      {
+        "id": "a1-05-s-5",
+        "speaker": "Waiter",
+        "text": "Would you like a drink?",
+        "startSec": 13.6,
+        "endSec": 15.6
+      },
+      {
+        "id": "a1-05-s-6",
+        "speaker": "Sofia",
+        "text": "Yes, please. A cup of tea with milk.",
+        "startSec": 15.6,
+        "endSec": 18.7
+      },
+      {
+        "id": "a1-05-s-7",
+        "speaker": "Waiter",
+        "text": "Sugar?",
+        "startSec": 18.7,
+        "endSec": 20.7
+      },
+      {
+        "id": "a1-05-s-8",
+        "speaker": "Sofia",
+        "text": "No sugar, thanks.",
+        "startSec": 20.7,
+        "endSec": 22.7
+      },
+      {
+        "id": "a1-05-s-9",
+        "speaker": "Waiter",
+        "text": "Anything else?",
+        "startSec": 22.7,
+        "endSec": 24.7
+      },
+      {
+        "id": "a1-05-s-10",
+        "speaker": "Sofia",
+        "text": "Hmm... Is there any chocolate cake?",
+        "startSec": 24.7,
+        "endSec": 27.7
+      },
+      {
+        "id": "a1-05-s-11",
+        "speaker": "Waiter",
+        "text": "Yes, there is. It's delicious!",
+        "startSec": 27.7,
+        "endSec": 30.3
+      },
+      {
+        "id": "a1-05-s-12",
+        "speaker": "Sofia",
+        "text": "Great! A piece of chocolate cake, please. How much is that?",
+        "startSec": 30.3,
+        "endSec": 35.3
+      },
+      {
+        "id": "a1-05-s-13",
+        "speaker": "Waiter",
+        "text": "That's eight pounds fifty, please.",
+        "startSec": 35.3,
+        "endSec": 38.2
+      },
+      {
+        "id": "a1-05-s-14",
+        "speaker": "Sofia",
+        "text": "Here you are.",
+        "startSec": 38.2,
+        "endSec": 40.2
+      },
+      {
+        "id": "a1-05-s-15",
+        "speaker": "Waiter",
+        "text": "Thank you!",
+        "startSec": 40.2,
+        "endSec": 42.2
+      }
+    ],
+    "keyPhrases": [
+      {
+        "id": "a1-05-kp-1",
+        "phrase": "bread",
+        "exampleSentence": "I have bread for breakfast."
+      },
+      {
+        "id": "a1-05-kp-2",
+        "phrase": "cheese",
+        "exampleSentence": "I love cheese!"
+      },
+      {
+        "id": "a1-05-kp-3",
+        "phrase": "eggs",
+        "exampleSentence": "There are six eggs in the"
+      },
+      {
+        "id": "a1-05-kp-4",
+        "phrase": "rice",
+        "exampleSentence": "We eat rice every day."
+      },
+      {
+        "id": "a1-05-kp-5",
+        "phrase": "pasta",
+        "exampleSentence": "The children like pasta."
+      },
+      {
+        "id": "a1-05-kp-6",
+        "phrase": "chicken",
+        "exampleSentence": "My mum cooks chicken on Sundays."
+      },
+      {
+        "id": "a1-05-kp-7",
+        "phrase": "fish",
+        "exampleSentence": "I don't eat fish."
+      },
+      {
+        "id": "a1-05-kp-8",
+        "phrase": "meat",
+        "exampleSentence": "He doesn't eat meat."
+      },
+      {
+        "id": "a1-05-kp-9",
+        "phrase": "soup",
+        "exampleSentence": "This soup is hot!"
+      },
+      {
+        "id": "a1-05-kp-10",
+        "phrase": "a sandwich",
+        "exampleSentence": "I'd like a sandwich, please."
+      },
+      {
+        "id": "a1-05-kp-11",
+        "phrase": "a pizza",
+        "exampleSentence": "Let's have a pizza!"
+      },
+      {
+        "id": "a1-05-kp-12",
+        "phrase": "salad",
+        "exampleSentence": "I have a salad for lunch."
+      },
+      {
+        "id": "a1-05-kp-13",
+        "phrase": "an apple",
+        "exampleSentence": "I eat an apple every day."
+      },
+      {
+        "id": "a1-05-kp-14",
+        "phrase": "a banana",
+        "exampleSentence": "Monkeys love bananas!"
+      },
+      {
+        "id": "a1-05-kp-15",
+        "phrase": "an orange",
+        "exampleSentence": "This orange is sweet."
+      },
+      {
+        "id": "a1-05-kp-16",
+        "phrase": "strawberries",
+        "exampleSentence": "I love strawberries."
+      },
+      {
+        "id": "a1-05-kp-17",
+        "phrase": "a tomato",
+        "exampleSentence": "Is a tomato a fruit?"
+      },
+      {
+        "id": "a1-05-kp-18",
+        "phrase": "potatoes",
+        "exampleSentence": "We've got some potatoes."
+      },
+      {
+        "id": "a1-05-kp-19",
+        "phrase": "carrots",
+        "exampleSentence": "Rabbits eat carrots."
+      },
+      {
+        "id": "a1-05-kp-20",
+        "phrase": "an onion",
+        "exampleSentence": "Onions make me cry!"
+      },
+      {
+        "id": "a1-05-kp-21",
+        "phrase": "water",
+        "exampleSentence": "Drink a lot of water."
+      },
+      {
+        "id": "a1-05-kp-22",
+        "phrase": "milk",
+        "exampleSentence": "Is there any milk?"
+      },
+      {
+        "id": "a1-05-kp-23",
+        "phrase": "coffee",
+        "exampleSentence": "My dad drinks coffee in the"
+      },
+      {
+        "id": "a1-05-kp-24",
+        "phrase": "tea",
+        "exampleSentence": "Would you like a cup of"
+      },
+      {
+        "id": "a1-05-kp-25",
+        "phrase": "orange juice",
+        "exampleSentence": "I have orange juice for"
+      },
+      {
+        "id": "a1-05-kp-26",
+        "phrase": "hot chocolate",
+        "exampleSentence": "I drink hot chocolate in"
+      },
+      {
+        "id": "a1-05-kp-27",
+        "phrase": "a cake",
+        "exampleSentence": "It's a birthday cake!"
+      },
+      {
+        "id": "a1-05-kp-28",
+        "phrase": "chocolate",
+        "exampleSentence": "There's always some"
+      }
+    ]
+  },
+  {
+    "id": "a1-06",
+    "track": "a1",
+    "order": 6,
+    "title": "Unit 6: My Home",
+    "subtitle": "Hội thoại: A Room to Rent • There is / There are",
+    "cefr": "A1",
+    "audioType": "tts",
+    "durationSec": 57.5,
+    "tags": [
+      "Mất gốc A1",
+      "AI Voice",
+      "Hội thoại",
+      "There is / There are"
+    ],
+    "goals": [
+      "There is / There are"
+    ],
+    "hasCloze": false,
+    "sentences": [
+      {
+        "id": "a1-06-s-1",
+        "speaker": "Mrs Brown",
+        "text": "Hello! You're Marco? Come in, please.",
+        "startSec": 0.0,
+        "endSec": 3.1
+      },
+      {
+        "id": "a1-06-s-2",
+        "speaker": "Marco",
+        "text": "Thank you. Is there a room for students?",
+        "startSec": 3.1,
+        "endSec": 6.5
+      },
+      {
+        "id": "a1-06-s-3",
+        "speaker": "Mrs Brown",
+        "text": "Yes, there is. It's upstairs. Come with me.",
+        "startSec": 6.5,
+        "endSec": 10.2
+      },
+      {
+        "id": "a1-06-s-4",
+        "speaker": "Marco",
+        "text": "Oh, it's nice and big! Is there a desk?",
+        "startSec": 10.2,
+        "endSec": 13.5
+      },
+      {
+        "id": "a1-06-s-5",
+        "speaker": "Mrs Brown",
+        "text": "Yes. There's a desk next to the window, and there's a wardrobe behind the door.",
+        "startSec": 13.5,
+        "endSec": 20.2
+      },
+      {
+        "id": "a1-06-s-6",
+        "speaker": "Marco",
+        "text": "Great. Where's the bathroom?",
+        "startSec": 20.2,
+        "endSec": 22.6
+      },
+      {
+        "id": "a1-06-s-7",
+        "speaker": "Mrs Brown",
+        "text": "It's next to your room. There's a shower, but there isn't a bath.",
+        "startSec": 22.6,
+        "endSec": 28.1
+      },
+      {
+        "id": "a1-06-s-8",
+        "speaker": "Marco",
+        "text": "That's OK. Is there a kitchen for students?",
+        "startSec": 28.1,
+        "endSec": 31.8
+      },
+      {
+        "id": "a1-06-s-9",
+        "speaker": "Mrs Brown",
+        "text": "Yes, it's downstairs. There are two fridges: one for me and one for students.",
+        "startSec": 31.8,
+        "endSec": 38.3
+      },
+      {
+        "id": "a1-06-s-10",
+        "speaker": "Marco",
+        "text": "Are there any other students in the house?",
+        "startSec": 38.3,
+        "endSec": 41.9
+      },
+      {
+        "id": "a1-06-s-11",
+        "speaker": "Mrs Brown",
+        "text": "Yes, there are two: a girl from Spain and a boy from China.",
+        "startSec": 41.9,
+        "endSec": 46.9
+      },
+      {
+        "id": "a1-06-s-12",
+        "speaker": "Marco",
+        "text": "And how much is the room?",
+        "startSec": 46.9,
+        "endSec": 49.0
+      },
+      {
+        "id": "a1-06-s-13",
+        "speaker": "Mrs Brown",
+        "text": "It's a hundred and fifty pounds a week.",
+        "startSec": 49.0,
+        "endSec": 52.3
+      },
+      {
+        "id": "a1-06-s-14",
+        "speaker": "Marco",
+        "text": "OK. I'd like the room, please!",
+        "startSec": 52.3,
+        "endSec": 54.9
+      },
+      {
+        "id": "a1-06-s-15",
+        "speaker": "Mrs Brown",
+        "text": "Wonderful! Welcome home, Marco!",
+        "startSec": 54.9,
+        "endSec": 57.5
+      }
+    ],
+    "keyPhrases": [
+      {
+        "id": "a1-06-kp-1",
+        "phrase": "a living room",
+        "exampleSentence": "We watch TV in the living"
+      },
+      {
+        "id": "a1-06-kp-2",
+        "phrase": "a kitchen",
+        "exampleSentence": "Mum cooks in the kitchen."
+      },
+      {
+        "id": "a1-06-kp-3",
+        "phrase": "a bedroom",
+        "exampleSentence": "My bedroom is small."
+      },
+      {
+        "id": "a1-06-kp-4",
+        "phrase": "a bathroom",
+        "exampleSentence": "The bathroom is next to"
+      },
+      {
+        "id": "a1-06-kp-5",
+        "phrase": "a dining room",
+        "exampleSentence": "We have dinner in the"
+      },
+      {
+        "id": "a1-06-kp-6",
+        "phrase": "a hall",
+        "exampleSentence": "My coat is in the hall."
+      },
+      {
+        "id": "a1-06-kp-7",
+        "phrase": "a garden",
+        "exampleSentence": "There are flowers in the"
+      },
+      {
+        "id": "a1-06-kp-8",
+        "phrase": "a garage",
+        "exampleSentence": "The car is in the garage."
+      },
+      {
+        "id": "a1-06-kp-9",
+        "phrase": "a bed",
+        "exampleSentence": "I sleep in my bed."
+      },
+      {
+        "id": "a1-06-kp-10",
+        "phrase": "a sofa",
+        "exampleSentence": "Sit on the sofa."
+      },
+      {
+        "id": "a1-06-kp-11",
+        "phrase": "an armchair",
+        "exampleSentence": "Grandpa sits in his"
+      },
+      {
+        "id": "a1-06-kp-12",
+        "phrase": "a table",
+        "exampleSentence": "The plates are on the"
+      },
+      {
+        "id": "a1-06-kp-13",
+        "phrase": "a chair",
+        "exampleSentence": "There are four chairs in the"
+      },
+      {
+        "id": "a1-06-kp-14",
+        "phrase": "a desk",
+        "exampleSentence": "My laptop is on my desk."
+      },
+      {
+        "id": "a1-06-kp-15",
+        "phrase": "a wardrobe",
+        "exampleSentence": "My clothes are in the"
+      },
+      {
+        "id": "a1-06-kp-16",
+        "phrase": "a bookcase",
+        "exampleSentence": "There are a lot of books in"
+      },
+      {
+        "id": "a1-06-kp-17",
+        "phrase": "a lamp",
+        "exampleSentence": "There's a lamp next to my"
+      },
+      {
+        "id": "a1-06-kp-18",
+        "phrase": "a mirror",
+        "exampleSentence": "There's a mirror in the"
+      },
+      {
+        "id": "a1-06-kp-19",
+        "phrase": "a cupboard",
+        "exampleSentence": "The cups are in the"
+      },
+      {
+        "id": "a1-06-kp-20",
+        "phrase": "curtains",
+        "exampleSentence": "Close the curtains, please."
+      },
+      {
+        "id": "a1-06-kp-21",
+        "phrase": "a fridge",
+        "exampleSentence": "The milk is in the fridge."
+      },
+      {
+        "id": "a1-06-kp-22",
+        "phrase": "a cooker",
+        "exampleSentence": "There's a pan on the"
+      },
+      {
+        "id": "a1-06-kp-23",
+        "phrase": "a sink",
+        "exampleSentence": "The dishes are in the sink."
+      },
+      {
+        "id": "a1-06-kp-24",
+        "phrase": "a washing machine",
+        "exampleSentence": "There's a washing"
+      },
+      {
+        "id": "a1-06-kp-25",
+        "phrase": "a dishwasher",
+        "exampleSentence": "We haven't got a"
+      },
+      {
+        "id": "a1-06-kp-26",
+        "phrase": "a shower",
+        "exampleSentence": "I have a shower every"
+      },
+      {
+        "id": "a1-06-kp-27",
+        "phrase": "a bath",
+        "exampleSentence": "The baby is in the bath."
+      },
+      {
+        "id": "a1-06-kp-28",
+        "phrase": "a toilet",
+        "exampleSentence": "Where's the toilet, please?"
+      }
+    ]
+  },
+  {
+    "id": "a1-07",
+    "track": "a1",
+    "order": 7,
+    "title": "Unit 7: Out and About",
+    "subtitle": "Hội thoại: Excuse Me, Where's the Station? • can / can't",
+    "cefr": "A1",
+    "audioType": "tts",
+    "durationSec": 45.0,
+    "tags": [
+      "Mất gốc A1",
+      "AI Voice",
+      "Hội thoại",
+      "can / can't"
+    ],
+    "goals": [
+      "can / can't"
+    ],
+    "hasCloze": false,
+    "sentences": [
+      {
+        "id": "a1-07-s-1",
+        "speaker": "Jack",
+        "text": "Excuse me. Can you help me? Where's the train station?",
+        "startSec": 0.0,
+        "endSec": 4.6
+      },
+      {
+        "id": "a1-07-s-2",
+        "speaker": "Woman",
+        "text": "The station? It isn't far. Go straight on, then take the second street on the left.",
+        "startSec": 4.6,
+        "endSec": 11.7
+      },
+      {
+        "id": "a1-07-s-3",
+        "speaker": "Jack",
+        "text": "The second street on the left. OK.",
+        "startSec": 11.7,
+        "endSec": 14.6
+      },
+      {
+        "id": "a1-07-s-4",
+        "speaker": "Woman",
+        "text": "Then go past the cinema. The station is on the right, opposite the park.",
+        "startSec": 14.6,
+        "endSec": 20.7
+      },
+      {
+        "id": "a1-07-s-5",
+        "speaker": "Jack",
+        "text": "Is there a bank near the station?",
+        "startSec": 20.7,
+        "endSec": 23.5
+      },
+      {
+        "id": "a1-07-s-6",
+        "speaker": "Woman",
+        "text": "Yes, there's a bank next to the station.",
+        "startSec": 23.5,
+        "endSec": 26.9
+      },
+      {
+        "id": "a1-07-s-7",
+        "speaker": "Jack",
+        "text": "Great. Can I walk there?",
+        "startSec": 26.9,
+        "endSec": 28.9
+      },
+      {
+        "id": "a1-07-s-8",
+        "speaker": "Woman",
+        "text": "Yes, you can. It's about ten minutes on foot.",
+        "startSec": 28.9,
+        "endSec": 32.7
+      },
+      {
+        "id": "a1-07-s-9",
+        "speaker": "Jack",
+        "text": "And can I buy a train ticket at the station?",
+        "startSec": 32.7,
+        "endSec": 36.4
+      },
+      {
+        "id": "a1-07-s-10",
+        "speaker": "Woman",
+        "text": "Yes, you can. There's a ticket office inside.",
+        "startSec": 36.4,
+        "endSec": 40.2
+      },
+      {
+        "id": "a1-07-s-11",
+        "speaker": "Jack",
+        "text": "Thank you very much!",
+        "startSec": 40.2,
+        "endSec": 42.2
+      },
+      {
+        "id": "a1-07-s-12",
+        "speaker": "Woman",
+        "text": "You're welcome. Have a good trip!",
+        "startSec": 42.2,
+        "endSec": 45.0
+      }
+    ],
+    "keyPhrases": [
+      {
+        "id": "a1-07-kp-1",
+        "phrase": "a bank",
+        "exampleSentence": "There's a bank next to the"
+      },
+      {
+        "id": "a1-07-kp-2",
+        "phrase": "a post office",
+        "exampleSentence": "I buy stamps at the post"
+      },
+      {
+        "id": "a1-07-kp-3",
+        "phrase": "a supermarket",
+        "exampleSentence": "The supermarket is open"
+      },
+      {
+        "id": "a1-07-kp-4",
+        "phrase": "a chemist's",
+        "exampleSentence": "You can buy medicine at"
+      },
+      {
+        "id": "a1-07-kp-5",
+        "phrase": "a hospital",
+        "exampleSentence": "My sister is a doctor at the"
+      },
+      {
+        "id": "a1-07-kp-6",
+        "phrase": "a library",
+        "exampleSentence": "I read books at the library."
+      },
+      {
+        "id": "a1-07-kp-7",
+        "phrase": "a museum",
+        "exampleSentence": "The museum is free on Mondays."
+      },
+      {
+        "id": "a1-07-kp-8",
+        "phrase": "a park",
+        "exampleSentence": "Let's walk in the park."
+      },
+      {
+        "id": "a1-07-kp-9",
+        "phrase": "a train station",
+        "exampleSentence": "The train leaves the station"
+      },
+      {
+        "id": "a1-07-kp-10",
+        "phrase": "a bus stop",
+        "exampleSentence": "Wait at the bus stop."
+      },
+      {
+        "id": "a1-07-kp-11",
+        "phrase": "a cinema",
+        "exampleSentence": "We see a film at the"
+      },
+      {
+        "id": "a1-07-kp-12",
+        "phrase": "a hotel",
+        "exampleSentence": "Our hotel is opposite the"
+      },
+      {
+        "id": "a1-07-kp-13",
+        "phrase": "a restaurant",
+        "exampleSentence": "There's a good restaurant"
+      },
+      {
+        "id": "a1-07-kp-14",
+        "phrase": "a school",
+        "exampleSentence": "My school is near the park."
+      },
+      {
+        "id": "a1-07-kp-15",
+        "phrase": "a bus",
+        "exampleSentence": "I go to work by bus."
+      },
+      {
+        "id": "a1-07-kp-16",
+        "phrase": "a train",
+        "exampleSentence": "The train is fast."
+      },
+      {
+        "id": "a1-07-kp-17",
+        "phrase": "a taxi",
+        "exampleSentence": "Let's take a taxi!"
+      },
+      {
+        "id": "a1-07-kp-18",
+        "phrase": "a bike",
+        "exampleSentence": "I ride my bike to school."
+      },
+      {
+        "id": "a1-07-kp-19",
+        "phrase": "the underground",
+        "exampleSentence": "Take the underground. It's"
+      },
+      {
+        "id": "a1-07-kp-20",
+        "phrase": "on foot",
+        "exampleSentence": "The park isn't far. Let's go"
+      },
+      {
+        "id": "a1-07-kp-21",
+        "phrase": "go straight on",
+        "exampleSentence": "Go straight on to the park."
+      },
+      {
+        "id": "a1-07-kp-22",
+        "phrase": "turn left",
+        "exampleSentence": "Turn left at the bank."
+      },
+      {
+        "id": "a1-07-kp-23",
+        "phrase": "turn right",
+        "exampleSentence": "Turn right at the cinema."
+      },
+      {
+        "id": "a1-07-kp-24",
+        "phrase": "on the left",
+        "exampleSentence": "The hotel is on the left."
+      },
+      {
+        "id": "a1-07-kp-25",
+        "phrase": "on the right",
+        "exampleSentence": "The bank is on the right."
+      },
+      {
+        "id": "a1-07-kp-26",
+        "phrase": "at the corner",
+        "exampleSentence": "There's a café at the"
+      },
+      {
+        "id": "a1-07-kp-27",
+        "phrase": "cross the road",
+        "exampleSentence": "Cross the road at the"
+      },
+      {
+        "id": "a1-07-kp-28",
+        "phrase": "the traffic lights",
+        "exampleSentence": "Turn left at the traffic lights."
+      }
+    ]
+  },
+  {
+    "id": "a1-08",
+    "track": "a1",
+    "order": 8,
+    "title": "Unit 8: Shopping",
+    "subtitle": "Hội thoại: Can I Try It On? • this, that, these, those",
+    "cefr": "A1",
+    "audioType": "tts",
+    "durationSec": 44.3,
+    "tags": [
+      "Mất gốc A1",
+      "AI Voice",
+      "Hội thoại",
+      "this, that, these, those"
+    ],
+    "goals": [
+      "this, that, these, those"
+    ],
+    "hasCloze": false,
+    "sentences": [
+      {
+        "id": "a1-08-s-1",
+        "speaker": "Shop assistant",
+        "text": "Hello! Can I help you?",
+        "startSec": 0.0,
+        "endSec": 2.0
+      },
+      {
+        "id": "a1-08-s-2",
+        "speaker": "Sarah",
+        "text": "Yes, please. How much is this jacket?",
+        "startSec": 2.0,
+        "endSec": 5.1
+      },
+      {
+        "id": "a1-08-s-3",
+        "speaker": "Shop assistant",
+        "text": "It's forty-five pounds.",
+        "startSec": 5.1,
+        "endSec": 7.1
+      },
+      {
+        "id": "a1-08-s-4",
+        "speaker": "Sarah",
+        "text": "Can I try it on?",
+        "startSec": 7.1,
+        "endSec": 9.1
+      },
+      {
+        "id": "a1-08-s-5",
+        "speaker": "Shop assistant",
+        "text": "Of course. The changing rooms are over there.",
+        "startSec": 9.1,
+        "endSec": 12.9
+      },
+      {
+        "id": "a1-08-s-6",
+        "speaker": "Sarah",
+        "text": "Hmm. It's too small. Have you got it in a large?",
+        "startSec": 12.9,
+        "endSec": 17.0
+      },
+      {
+        "id": "a1-08-s-7",
+        "speaker": "Shop assistant",
+        "text": "Yes, here you are. We've got it in black or brown.",
+        "startSec": 17.0,
+        "endSec": 21.2
+      },
+      {
+        "id": "a1-08-s-8",
+        "speaker": "Sarah",
+        "text": "The black one, please. Oh, it's perfect! I'll take it.",
+        "startSec": 21.2,
+        "endSec": 25.8
+      },
+      {
+        "id": "a1-08-s-9",
+        "speaker": "Shop assistant",
+        "text": "Great. Anything else?",
+        "startSec": 25.8,
+        "endSec": 27.8
+      },
+      {
+        "id": "a1-08-s-10",
+        "speaker": "Sarah",
+        "text": "How much are those sunglasses?",
+        "startSec": 27.8,
+        "endSec": 30.4
+      },
+      {
+        "id": "a1-08-s-11",
+        "speaker": "Shop assistant",
+        "text": "These? They're twelve pounds.",
+        "startSec": 30.4,
+        "endSec": 32.9
+      },
+      {
+        "id": "a1-08-s-12",
+        "speaker": "Sarah",
+        "text": "OK, the jacket and the sunglasses, please. Can I pay by card?",
+        "startSec": 32.9,
+        "endSec": 38.1
+      },
+      {
+        "id": "a1-08-s-13",
+        "speaker": "Shop assistant",
+        "text": "Yes, of course. That's fifty-seven pounds, please.",
+        "startSec": 38.1,
+        "endSec": 42.3
+      },
+      {
+        "id": "a1-08-s-14",
+        "speaker": "Sarah",
+        "text": "Here you are. Thank you!",
+        "startSec": 42.3,
+        "endSec": 44.3
+      }
+    ],
+    "keyPhrases": [
+      {
+        "id": "a1-08-kp-1",
+        "phrase": "a T-shirt",
+        "exampleSentence": "I wear a T-shirt in summer."
+      },
+      {
+        "id": "a1-08-kp-2",
+        "phrase": "a shirt",
+        "exampleSentence": "Dad wears a shirt to work."
+      },
+      {
+        "id": "a1-08-kp-3",
+        "phrase": "a jumper",
+        "exampleSentence": "This jumper is very warm."
+      },
+      {
+        "id": "a1-08-kp-4",
+        "phrase": "a jacket",
+        "exampleSentence": "Take your jacket. It's cold!"
+      },
+      {
+        "id": "a1-08-kp-5",
+        "phrase": "a coat",
+        "exampleSentence": "My winter coat is long."
+      },
+      {
+        "id": "a1-08-kp-6",
+        "phrase": "a dress",
+        "exampleSentence": "She's got a beautiful red"
+      },
+      {
+        "id": "a1-08-kp-7",
+        "phrase": "a skirt",
+        "exampleSentence": "Her skirt is blue."
+      },
+      {
+        "id": "a1-08-kp-8",
+        "phrase": "trousers",
+        "exampleSentence": "These trousers are too"
+      },
+      {
+        "id": "a1-08-kp-9",
+        "phrase": "jeans",
+        "exampleSentence": "I wear jeans every day."
+      },
+      {
+        "id": "a1-08-kp-10",
+        "phrase": "shoes",
+        "exampleSentence": "Your shoes are under the"
+      },
+      {
+        "id": "a1-08-kp-11",
+        "phrase": "trainers",
+        "exampleSentence": "I need new trainers for the"
+      },
+      {
+        "id": "a1-08-kp-12",
+        "phrase": "boots",
+        "exampleSentence": "I wear boots in the snow."
+      },
+      {
+        "id": "a1-08-kp-13",
+        "phrase": "a hat",
+        "exampleSentence": "Bill always wears a brown"
+      },
+      {
+        "id": "a1-08-kp-14",
+        "phrase": "a scarf",
+        "exampleSentence": "This blue scarf is fifteen"
+      },
+      {
+        "id": "a1-08-kp-15",
+        "phrase": "a bag",
+        "exampleSentence": "My bag is very heavy."
+      },
+      {
+        "id": "a1-08-kp-16",
+        "phrase": "gloves",
+        "exampleSentence": "Where are my gloves?"
+      },
+      {
+        "id": "a1-08-kp-17",
+        "phrase": "sunglasses",
+        "exampleSentence": "These sunglasses are cool!"
+      },
+      {
+        "id": "a1-08-kp-18",
+        "phrase": "a watch",
+        "exampleSentence": "It's a present: a new"
+      },
+      {
+        "id": "a1-08-kp-19",
+        "phrase": "red",
+        "exampleSentence": "Her dress is red."
+      },
+      {
+        "id": "a1-08-kp-20",
+        "phrase": "orange",
+        "exampleSentence": "An orange is orange!"
+      },
+      {
+        "id": "a1-08-kp-21",
+        "phrase": "yellow",
+        "exampleSentence": "Anna's jumper is yellow."
+      },
+      {
+        "id": "a1-08-kp-22",
+        "phrase": "green",
+        "exampleSentence": "Mrs Green wears a green"
+      },
+      {
+        "id": "a1-08-kp-23",
+        "phrase": "blue",
+        "exampleSentence": "Blue is my favourite colour."
+      },
+      {
+        "id": "a1-08-kp-24",
+        "phrase": "purple",
+        "exampleSentence": "Jean's cardigan is purple."
+      },
+      {
+        "id": "a1-08-kp-25",
+        "phrase": "brown",
+        "exampleSentence": "His hat is brown."
+      },
+      {
+        "id": "a1-08-kp-26",
+        "phrase": "black",
+        "exampleSentence": "I've got black shoes."
+      },
+      {
+        "id": "a1-08-kp-27",
+        "phrase": "white",
+        "exampleSentence": "These trainers are white."
+      },
+      {
+        "id": "a1-08-kp-28",
+        "phrase": "a clothes shop",
+        "exampleSentence": "There's a new clothes"
+      }
+    ]
+  },
+  {
+    "id": "a1-09",
+    "track": "a1",
+    "order": 9,
+    "title": "Unit 9: Free Time",
+    "subtitle": "Hội thoại: At the Sports Centre • like, love, hate + -ing",
+    "cefr": "A1",
+    "audioType": "tts",
+    "durationSec": 57.8,
+    "tags": [
+      "Mất gốc A1",
+      "AI Voice",
+      "Hội thoại",
+      "like, love, hate + -ing"
+    ],
+    "goals": [
+      "like, love, hate + -ing"
+    ],
+    "hasCloze": false,
+    "sentences": [
+      {
+        "id": "a1-09-s-1",
+        "speaker": "Receptionist",
+        "text": "Good morning. Welcome to Park Lane Sports Centre. Can I help you?",
+        "startSec": 0.0,
+        "endSec": 5.5
+      },
+      {
+        "id": "a1-09-s-2",
+        "speaker": "Raj",
+        "text": "Yes, please. I want to do some exercise. What classes have you got?",
+        "startSec": 5.5,
+        "endSec": 11.2
+      },
+      {
+        "id": "a1-09-s-3",
+        "speaker": "Receptionist",
+        "text": "We've got yoga, karate and swimming lessons. Do you like swimming?",
+        "startSec": 11.2,
+        "endSec": 16.8
+      },
+      {
+        "id": "a1-09-s-4",
+        "speaker": "Raj",
+        "text": "No, I don't. I can't swim very well. How often is the yoga class?",
+        "startSec": 16.8,
+        "endSec": 22.3
+      },
+      {
+        "id": "a1-09-s-5",
+        "speaker": "Receptionist",
+        "text": "Twice a week, on Mondays and Thursdays, at seven o'clock in the evening.",
+        "startSec": 22.3,
+        "endSec": 28.4
+      },
+      {
+        "id": "a1-09-s-6",
+        "speaker": "Raj",
+        "text": "Hmm. I play football on Thursdays. What about karate?",
+        "startSec": 28.4,
+        "endSec": 32.9
+      },
+      {
+        "id": "a1-09-s-7",
+        "speaker": "Receptionist",
+        "text": "Karate is on Saturday mornings at ten.",
+        "startSec": 32.9,
+        "endSec": 36.1
+      },
+      {
+        "id": "a1-09-s-8",
+        "speaker": "Raj",
+        "text": "Great. I'm free on Saturdays. How much is it?",
+        "startSec": 36.1,
+        "endSec": 39.9
+      },
+      {
+        "id": "a1-09-s-9",
+        "speaker": "Receptionist",
+        "text": "It's eight pounds a class, or twenty-five pounds a month.",
+        "startSec": 39.9,
+        "endSec": 44.7
+      },
+      {
+        "id": "a1-09-s-10",
+        "speaker": "Raj",
+        "text": "Twenty-five pounds a month, please. Can I pay by card?",
+        "startSec": 44.7,
+        "endSec": 49.3
+      },
+      {
+        "id": "a1-09-s-11",
+        "speaker": "Receptionist",
+        "text": "Of course. And the gym is free for members, so you can come every day!",
+        "startSec": 49.3,
+        "endSec": 55.3
+      },
+      {
+        "id": "a1-09-s-12",
+        "speaker": "Raj",
+        "text": "Every day? Maybe once a week!",
+        "startSec": 55.3,
+        "endSec": 57.8
+      }
+    ],
+    "keyPhrases": [
+      {
+        "id": "a1-09-kp-1",
+        "phrase": "drawing",
+        "exampleSentence": "My son loves drawing"
+      },
+      {
+        "id": "a1-09-kp-2",
+        "phrase": "painting",
+        "exampleSentence": "My grandmother paints"
+      },
+      {
+        "id": "a1-09-kp-3",
+        "phrase": "taking photos",
+        "exampleSentence": "I take photos of birds in"
+      },
+      {
+        "id": "a1-09-kp-4",
+        "phrase": "gardening",
+        "exampleSentence": "Dad does the gardening at"
+      },
+      {
+        "id": "a1-09-kp-5",
+        "phrase": "playing video games",
+        "exampleSentence": "My brother plays video"
+      },
+      {
+        "id": "a1-09-kp-6",
+        "phrase": "playing chess",
+        "exampleSentence": "Do you like playing chess?"
+      },
+      {
+        "id": "a1-09-kp-7",
+        "phrase": "camping",
+        "exampleSentence": "We go camping in summer."
+      },
+      {
+        "id": "a1-09-kp-8",
+        "phrase": "fishing",
+        "exampleSentence": "My uncle goes fishing"
+      },
+      {
+        "id": "a1-09-kp-9",
+        "phrase": "baking",
+        "exampleSentence": "Lucy loves baking cakes."
+      },
+      {
+        "id": "a1-09-kp-10",
+        "phrase": "play tennis",
+        "exampleSentence": "I play tennis once a week."
+      },
+      {
+        "id": "a1-09-kp-11",
+        "phrase": "play basketball",
+        "exampleSentence": "Leo plays basketball with"
+      },
+      {
+        "id": "a1-09-kp-12",
+        "phrase": "go running",
+        "exampleSentence": "She goes running in the"
+      },
+      {
+        "id": "a1-09-kp-13",
+        "phrase": "go cycling",
+        "exampleSentence": "We go cycling at the"
+      },
+      {
+        "id": "a1-09-kp-14",
+        "phrase": "go swimming",
+        "exampleSentence": "Anna goes swimming on Saturday mornings."
+      },
+      {
+        "id": "a1-09-kp-15",
+        "phrase": "go skiing",
+        "exampleSentence": "Do you go skiing in winter?"
+      },
+      {
+        "id": "a1-09-kp-16",
+        "phrase": "do yoga",
+        "exampleSentence": "My mum does yoga twice"
+      },
+      {
+        "id": "a1-09-kp-17",
+        "phrase": "do karate",
+        "exampleSentence": "My little brother does"
+      },
+      {
+        "id": "a1-09-kp-18",
+        "phrase": "play golf",
+        "exampleSentence": "Grandpa plays golf on Fridays."
+      },
+      {
+        "id": "a1-09-kp-19",
+        "phrase": "play the piano",
+        "exampleSentence": "Mrs Green plays the piano"
+      },
+      {
+        "id": "a1-09-kp-20",
+        "phrase": "play the drums",
+        "exampleSentence": "My neighbour plays the"
+      },
+      {
+        "id": "a1-09-kp-21",
+        "phrase": "play the violin",
+        "exampleSentence": "She plays the violin in an"
+      },
+      {
+        "id": "a1-09-kp-22",
+        "phrase": "a concert",
+        "exampleSentence": "There's a rock concert at"
+      },
+      {
+        "id": "a1-09-kp-23",
+        "phrase": "a swimming pool",
+        "exampleSentence": "The swimming pool opens"
+      },
+      {
+        "id": "a1-09-kp-24",
+        "phrase": "a sports centre",
+        "exampleSentence": "There's a yoga class at the"
+      },
+      {
+        "id": "a1-09-kp-25",
+        "phrase": "a stadium",
+        "exampleSentence": "The football stadium is full"
+      },
+      {
+        "id": "a1-09-kp-26",
+        "phrase": "a theatre",
+        "exampleSentence": "We go to the theatre twice"
+      },
+      {
+        "id": "a1-09-kp-27",
+        "phrase": "every day",
+        "exampleSentence": "I read every day."
+      },
+      {
+        "id": "a1-09-kp-28",
+        "phrase": "once a week",
+        "exampleSentence": "I play tennis once a week."
+      }
+    ]
+  },
+  {
+    "id": "a1-10",
+    "track": "a1",
+    "order": 10,
+    "title": "Unit 10: Right Now",
+    "subtitle": "Hội thoại: Where Are You? • Present continuous: I'm waiting",
+    "cefr": "A1",
+    "audioType": "tts",
+    "durationSec": 53.3,
+    "tags": [
+      "Mất gốc A1",
+      "AI Voice",
+      "Hội thoại",
+      "Present continuous"
+    ],
+    "goals": [
+      "Present continuous: I'm waiting"
+    ],
+    "hasCloze": false,
+    "sentences": [
+      {
+        "id": "a1-10-s-1",
+        "speaker": "Kate",
+        "text": "Hi, Sam! Where are you? The film starts in ten minutes!",
+        "startSec": 0.0,
+        "endSec": 4.7
+      },
+      {
+        "id": "a1-10-s-2",
+        "speaker": "Sam",
+        "text": "Sorry, Kate! I'm on the bus.",
+        "startSec": 4.7,
+        "endSec": 7.1
+      },
+      {
+        "id": "a1-10-s-3",
+        "speaker": "Kate",
+        "text": "On the bus? Why aren't you walking? It's only fifteen minutes.",
+        "startSec": 7.1,
+        "endSec": 12.4
+      },
+      {
+        "id": "a1-10-s-4",
+        "speaker": "Sam",
+        "text": "Because it's raining! It's raining really hard here.",
+        "startSec": 12.4,
+        "endSec": 16.8
+      },
+      {
+        "id": "a1-10-s-5",
+        "speaker": "Kate",
+        "text": "Really? It isn't raining here. It's cold, but it's sunny.",
+        "startSec": 16.8,
+        "endSec": 21.6
+      },
+      {
+        "id": "a1-10-s-6",
+        "speaker": "Sam",
+        "text": "Well, it's raining in Park Road. And the bus isn't moving!",
+        "startSec": 21.6,
+        "endSec": 26.5
+      },
+      {
+        "id": "a1-10-s-7",
+        "speaker": "Kate",
+        "text": "Why not?",
+        "startSec": 26.5,
+        "endSec": 28.5
+      },
+      {
+        "id": "a1-10-s-8",
+        "speaker": "Sam",
+        "text": "There's a lot of traffic. Everyone is driving because of the rain.",
+        "startSec": 28.5,
+        "endSec": 34.1
+      },
+      {
+        "id": "a1-10-s-9",
+        "speaker": "Kate",
+        "text": "Oh no. What are you doing now?",
+        "startSec": 34.1,
+        "endSec": 36.7
+      },
+      {
+        "id": "a1-10-s-10",
+        "speaker": "Sam",
+        "text": "I'm getting off the bus. I'm running!",
+        "startSec": 36.7,
+        "endSec": 39.8
+      },
+      {
+        "id": "a1-10-s-11",
+        "speaker": "Kate",
+        "text": "Have you got an umbrella?",
+        "startSec": 39.8,
+        "endSec": 41.9
+      },
+      {
+        "id": "a1-10-s-12",
+        "speaker": "Sam",
+        "text": "No, I haven't. I'm very wet! OK, I can see the cinema. I'm coming!",
+        "startSec": 41.9,
+        "endSec": 47.5
+      },
+      {
+        "id": "a1-10-s-13",
+        "speaker": "Kate",
+        "text": "Great. I'm standing outside, next to the door. I've got the tickets!",
+        "startSec": 47.5,
+        "endSec": 53.3
+      }
+    ],
+    "keyPhrases": [
+      {
+        "id": "a1-10-kp-1",
+        "phrase": "sunny",
+        "exampleSentence": "It's sunny today. Let's go"
+      },
+      {
+        "id": "a1-10-kp-2",
+        "phrase": "cloudy",
+        "exampleSentence": "It's cloudy, but it isn't"
+      },
+      {
+        "id": "a1-10-kp-3",
+        "phrase": "raining",
+        "exampleSentence": "Take an umbrella. It's"
+      },
+      {
+        "id": "a1-10-kp-4",
+        "phrase": "snowing",
+        "exampleSentence": "Look! It's snowing!"
+      },
+      {
+        "id": "a1-10-kp-5",
+        "phrase": "windy",
+        "exampleSentence": "It's very windy. Hold your"
+      },
+      {
+        "id": "a1-10-kp-6",
+        "phrase": "foggy",
+        "exampleSentence": "It's foggy. I can't see the"
+      },
+      {
+        "id": "a1-10-kp-7",
+        "phrase": "stormy",
+        "exampleSentence": "It's stormy tonight. Stay at"
+      },
+      {
+        "id": "a1-10-kp-8",
+        "phrase": "warm",
+        "exampleSentence": "It's warm today, about"
+      },
+      {
+        "id": "a1-10-kp-9",
+        "phrase": "freezing",
+        "exampleSentence": "It's freezing! Wear a coat"
+      },
+      {
+        "id": "a1-10-kp-10",
+        "phrase": "spring",
+        "exampleSentence": "In spring, the trees are"
+      },
+      {
+        "id": "a1-10-kp-11",
+        "phrase": "summer",
+        "exampleSentence": "In summer, we go to the"
+      },
+      {
+        "id": "a1-10-kp-12",
+        "phrase": "autumn",
+        "exampleSentence": "In autumn, the leaves are"
+      },
+      {
+        "id": "a1-10-kp-13",
+        "phrase": "winter",
+        "exampleSentence": "In winter, it's cold and"
+      },
+      {
+        "id": "a1-10-kp-14",
+        "phrase": "waiting",
+        "exampleSentence": "She's waiting for the bus."
+      },
+      {
+        "id": "a1-10-kp-15",
+        "phrase": "sleeping",
+        "exampleSentence": "Grandpa is sleeping on the"
+      },
+      {
+        "id": "a1-10-kp-16",
+        "phrase": "laughing",
+        "exampleSentence": "She's laughing at a funny"
+      },
+      {
+        "id": "a1-10-kp-17",
+        "phrase": "crying",
+        "exampleSentence": "The baby is crying. He's"
+      },
+      {
+        "id": "a1-10-kp-18",
+        "phrase": "carrying",
+        "exampleSentence": "He's carrying a big box."
+      },
+      {
+        "id": "a1-10-kp-19",
+        "phrase": "walking the dog",
+        "exampleSentence": "My dad is walking the dog"
+      },
+      {
+        "id": "a1-10-kp-20",
+        "phrase": "an umbrella",
+        "exampleSentence": "Have you got an umbrella?"
+      },
+      {
+        "id": "a1-10-kp-21",
+        "phrase": "a raincoat",
+        "exampleSentence": "She's wearing a yellow"
+      },
+      {
+        "id": "a1-10-kp-22",
+        "phrase": "wellies",
+        "exampleSentence": "Wear your wellies. It's very"
+      },
+      {
+        "id": "a1-10-kp-23",
+        "phrase": "five degrees",
+        "exampleSentence": "It's five degrees. It's cold!"
+      },
+      {
+        "id": "a1-10-kp-24",
+        "phrase": "nine degrees",
+        "exampleSentence": "It's nine degrees this"
+      },
+      {
+        "id": "a1-10-kp-25",
+        "phrase": "twelve degrees",
+        "exampleSentence": "It's twelve degrees and"
+      },
+      {
+        "id": "a1-10-kp-26",
+        "phrase": "eighteen degrees",
+        "exampleSentence": "In spring, it's about"
+      },
+      {
+        "id": "a1-10-kp-27",
+        "phrase": "twenty-one degrees",
+        "exampleSentence": "It's twenty-one degrees in"
+      },
+      {
+        "id": "a1-10-kp-28",
+        "phrase": "twenty-five degrees",
+        "exampleSentence": "It's twenty-five degrees"
+      }
+    ]
+  },
+  {
+    "id": "a1-11",
+    "track": "a1",
+    "order": 11,
+    "title": "Unit 11: Yesterday",
+    "subtitle": "Hội thoại: How Was Your Weekend? • Past simple: was, were and -ed verbs",
+    "cefr": "A1",
+    "audioType": "tts",
+    "durationSec": 52.2,
+    "tags": [
+      "Mất gốc A1",
+      "AI Voice",
+      "Hội thoại",
+      "Past simple"
+    ],
+    "goals": [
+      "Past simple: was, were and -ed verbs"
+    ],
+    "hasCloze": false,
+    "sentences": [
+      {
+        "id": "a1-11-s-1",
+        "speaker": "Emma",
+        "text": "Morning, Tom! How was your weekend?",
+        "startSec": 0.0,
+        "endSec": 3.0
+      },
+      {
+        "id": "a1-11-s-2",
+        "speaker": "Tom",
+        "text": "It was terrible!",
+        "startSec": 3.0,
+        "endSec": 5.0
+      },
+      {
+        "id": "a1-11-s-3",
+        "speaker": "Emma",
+        "text": "Oh no! Why? What happened?",
+        "startSec": 5.0,
+        "endSec": 7.2
+      },
+      {
+        "id": "a1-11-s-4",
+        "speaker": "Tom",
+        "text": "On Saturday, I wanted to go to the beach with my friends. We waited for the train for two hours. It was very late!",
+        "startSec": 7.2,
+        "endSec": 16.9
+      },
+      {
+        "id": "a1-11-s-5",
+        "speaker": "Emma",
+        "text": "Two hours? That's terrible!",
+        "startSec": 16.9,
+        "endSec": 19.2
+      },
+      {
+        "id": "a1-11-s-6",
+        "speaker": "Tom",
+        "text": "And then it rained all afternoon. We stayed in a café and played cards.",
+        "startSec": 19.2,
+        "endSec": 25.2
+      },
+      {
+        "id": "a1-11-s-7",
+        "speaker": "Emma",
+        "text": "And on Sunday?",
+        "startSec": 25.2,
+        "endSec": 27.2
+      },
+      {
+        "id": "a1-11-s-8",
+        "speaker": "Tom",
+        "text": "On Sunday, I was ill. I stayed in bed and watched films all day. How about you?",
+        "startSec": 27.2,
+        "endSec": 33.9
+      },
+      {
+        "id": "a1-11-s-9",
+        "speaker": "Emma",
+        "text": "My weekend was lovely. On Saturday, I visited my grandmother. We cooked lunch together.",
+        "startSec": 33.9,
+        "endSec": 41.3
+      },
+      {
+        "id": "a1-11-s-10",
+        "speaker": "Tom",
+        "text": "Nice! And on Sunday?",
+        "startSec": 41.3,
+        "endSec": 43.3
+      },
+      {
+        "id": "a1-11-s-11",
+        "speaker": "Emma",
+        "text": "I walked in the park, and in the evening, I danced at my friend's birthday party.",
+        "startSec": 43.3,
+        "endSec": 50.2
+      },
+      {
+        "id": "a1-11-s-12",
+        "speaker": "Tom",
+        "text": "Lucky you!",
+        "startSec": 50.2,
+        "endSec": 52.2
+      }
+    ],
+    "keyPhrases": [
+      {
+        "id": "a1-11-kp-1",
+        "phrase": "watched",
+        "exampleSentence": "I watched a film last night."
+      },
+      {
+        "id": "a1-11-kp-2",
+        "phrase": "played",
+        "exampleSentence": "We played football in the"
+      },
+      {
+        "id": "a1-11-kp-3",
+        "phrase": "cooked",
+        "exampleSentence": "Dad cooked pasta for"
+      },
+      {
+        "id": "a1-11-kp-4",
+        "phrase": "cleaned",
+        "exampleSentence": "I cleaned my room on Saturday."
+      },
+      {
+        "id": "a1-11-kp-5",
+        "phrase": "walked",
+        "exampleSentence": "She walked to work."
+      },
+      {
+        "id": "a1-11-kp-6",
+        "phrase": "listened",
+        "exampleSentence": "He listened to music on"
+      },
+      {
+        "id": "a1-11-kp-7",
+        "phrase": "visited",
+        "exampleSentence": "We visited Grandma on Sunday."
+      },
+      {
+        "id": "a1-11-kp-8",
+        "phrase": "studied",
+        "exampleSentence": "I studied for my English"
+      },
+      {
+        "id": "a1-11-kp-9",
+        "phrase": "travelled",
+        "exampleSentence": "They travelled to Spain by"
+      },
+      {
+        "id": "a1-11-kp-10",
+        "phrase": "danced",
+        "exampleSentence": "We danced all night at the"
+      },
+      {
+        "id": "a1-11-kp-11",
+        "phrase": "stayed at home",
+        "exampleSentence": "It rained, so I stayed at"
+      },
+      {
+        "id": "a1-11-kp-12",
+        "phrase": "phoned",
+        "exampleSentence": "My mum phoned me"
+      },
+      {
+        "id": "a1-11-kp-13",
+        "phrase": "tired",
+        "exampleSentence": "I was very tired after work."
+      },
+      {
+        "id": "a1-11-kp-14",
+        "phrase": "bored",
+        "exampleSentence": "The film was long. I was"
+      },
+      {
+        "id": "a1-11-kp-15",
+        "phrase": "excited",
+        "exampleSentence": "The children were very"
+      },
+      {
+        "id": "a1-11-kp-16",
+        "phrase": "scared",
+        "exampleSentence": "She was scared of the big"
+      },
+      {
+        "id": "a1-11-kp-17",
+        "phrase": "angry",
+        "exampleSentence": "My dad was angry with"
+      },
+      {
+        "id": "a1-11-kp-18",
+        "phrase": "sad",
+        "exampleSentence": "He was sad because his"
+      },
+      {
+        "id": "a1-11-kp-19",
+        "phrase": "surprised",
+        "exampleSentence": "We were surprised to see"
+      },
+      {
+        "id": "a1-11-kp-20",
+        "phrase": "nervous",
+        "exampleSentence": "I was nervous before my"
+      },
+      {
+        "id": "a1-11-kp-21",
+        "phrase": "at a party",
+        "exampleSentence": "We were at a party on Saturday."
+      },
+      {
+        "id": "a1-11-kp-22",
+        "phrase": "on holiday",
+        "exampleSentence": "They were on holiday in Greece."
+      },
+      {
+        "id": "a1-11-kp-23",
+        "phrase": "at the doctor's",
+        "exampleSentence": "I was at the doctor's this"
+      },
+      {
+        "id": "a1-11-kp-24",
+        "phrase": "yesterday",
+        "exampleSentence": "I was at home yesterday."
+      },
+      {
+        "id": "a1-11-kp-25",
+        "phrase": "last night",
+        "exampleSentence": "Where were you last night?"
+      },
+      {
+        "id": "a1-11-kp-26",
+        "phrase": "last week",
+        "exampleSentence": "We visited Rome last"
+      },
+      {
+        "id": "a1-11-kp-27",
+        "phrase": "last weekend",
+        "exampleSentence": "What did you do last"
+      },
+      {
+        "id": "a1-11-kp-28",
+        "phrase": "last year",
+        "exampleSentence": "She started university last"
+      }
+    ]
+  },
+  {
+    "id": "a1-12",
+    "track": "a1",
+    "order": 12,
+    "title": "Unit 12: Plans and Dreams",
+    "subtitle": "Hội thoại: What Are You Going to Do? • going to: plans and predictions",
+    "cefr": "A1",
+    "audioType": "tts",
+    "durationSec": 55.6,
+    "tags": [
+      "Mất gốc A1",
+      "AI Voice",
+      "Hội thoại",
+      "going to"
+    ],
+    "goals": [
+      "going to: plans and predictions"
+    ],
+    "hasCloze": false,
+    "sentences": [
+      {
+        "id": "a1-12-s-1",
+        "speaker": "Nina",
+        "text": "Hi Daniel! What are you going to do this weekend?",
+        "startSec": 0.0,
+        "endSec": 4.2
+      },
+      {
+        "id": "a1-12-s-2",
+        "speaker": "Daniel",
+        "text": "On Saturday, I'm going to help my brother. He's going to move house.",
+        "startSec": 4.2,
+        "endSec": 10.0
+      },
+      {
+        "id": "a1-12-s-3",
+        "speaker": "Nina",
+        "text": "Oh, that's a lot of work!",
+        "startSec": 10.0,
+        "endSec": 12.1
+      },
+      {
+        "id": "a1-12-s-4",
+        "speaker": "Daniel",
+        "text": "Yes, it is. And you? Are you going to stay in London?",
+        "startSec": 12.1,
+        "endSec": 16.6
+      },
+      {
+        "id": "a1-12-s-5",
+        "speaker": "Nina",
+        "text": "No, I'm not. I'm going to visit my cousin in Edinburgh. I'm going to take the train this evening.",
+        "startSec": 16.6,
+        "endSec": 24.8
+      },
+      {
+        "id": "a1-12-s-6",
+        "speaker": "Daniel",
+        "text": "Lucky you! Are you going to see the castle?",
+        "startSec": 24.8,
+        "endSec": 28.5
+      },
+      {
+        "id": "a1-12-s-7",
+        "speaker": "Nina",
+        "text": "Yes! And on Sunday, we're going to climb Arthur's Seat. It's a big hill in the city.",
+        "startSec": 28.5,
+        "endSec": 35.6
+      },
+      {
+        "id": "a1-12-s-8",
+        "speaker": "Daniel",
+        "text": "Take a coat. The weather forecast says it's going to rain on Sunday.",
+        "startSec": 35.6,
+        "endSec": 41.4
+      },
+      {
+        "id": "a1-12-s-9",
+        "speaker": "Nina",
+        "text": "Oh no! OK, I'm going to take an umbrella too.",
+        "startSec": 41.4,
+        "endSec": 45.2
+      },
+      {
+        "id": "a1-12-s-10",
+        "speaker": "Daniel",
+        "text": "And next Saturday, would you like to come to my birthday party?",
+        "startSec": 45.2,
+        "endSec": 50.6
+      },
+      {
+        "id": "a1-12-s-11",
+        "speaker": "Nina",
+        "text": "I'd love to! What time?",
+        "startSec": 50.6,
+        "endSec": 52.6
+      },
+      {
+        "id": "a1-12-s-12",
+        "speaker": "Daniel",
+        "text": "At eight o'clock. Have a good trip!",
+        "startSec": 52.6,
+        "endSec": 55.6
+      }
+    ],
+    "keyPhrases": [
+      {
+        "id": "a1-12-kp-1",
+        "phrase": "go camping",
+        "exampleSentence": "We're going to go camping"
+      },
+      {
+        "id": "a1-12-kp-2",
+        "phrase": "learn to drive",
+        "exampleSentence": "I'm going to learn to drive."
+      },
+      {
+        "id": "a1-12-kp-3",
+        "phrase": "move house",
+        "exampleSentence": "They're going to move"
+      },
+      {
+        "id": "a1-12-kp-4",
+        "phrase": "get married",
+        "exampleSentence": "Hana and Tom are going to"
+      },
+      {
+        "id": "a1-12-kp-5",
+        "phrase": "start university",
+        "exampleSentence": "My son is going to start"
+      },
+      {
+        "id": "a1-12-kp-6",
+        "phrase": "save money",
+        "exampleSentence": "I'm going to save money"
+      },
+      {
+        "id": "a1-12-kp-7",
+        "phrase": "buy a house",
+        "exampleSentence": "We're going to buy a small"
+      },
+      {
+        "id": "a1-12-kp-8",
+        "phrase": "retire",
+        "exampleSentence": "My dad is going to retire"
+      },
+      {
+        "id": "a1-12-kp-9",
+        "phrase": "run a marathon",
+        "exampleSentence": "She's going to run a"
+      },
+      {
+        "id": "a1-12-kp-10",
+        "phrase": "learn to swim",
+        "exampleSentence": "I'm going to learn to swim"
+      },
+      {
+        "id": "a1-12-kp-11",
+        "phrase": "grow vegetables",
+        "exampleSentence": "Grandpa is going to grow"
+      },
+      {
+        "id": "a1-12-kp-12",
+        "phrase": "open a café",
+        "exampleSentence": "One day, I'm going to open"
+      },
+      {
+        "id": "a1-12-kp-13",
+        "phrase": "see the Northern",
+        "exampleSentence": "Lights I'd like to see the Northern"
+      },
+      {
+        "id": "a1-12-kp-14",
+        "phrase": "climb a mountain",
+        "exampleSentence": "He wants to climb a big"
+      },
+      {
+        "id": "a1-12-kp-15",
+        "phrase": "write a book",
+        "exampleSentence": "My mum wants to write a"
+      },
+      {
+        "id": "a1-12-kp-16",
+        "phrase": "tonight",
+        "exampleSentence": "What are you going to do"
+      },
+      {
+        "id": "a1-12-kp-17",
+        "phrase": "tomorrow",
+        "exampleSentence": "I'm going to call her"
+      },
+      {
+        "id": "a1-12-kp-18",
+        "phrase": "this weekend",
+        "exampleSentence": "We're going to stay at"
+      },
+      {
+        "id": "a1-12-kp-19",
+        "phrase": "next week",
+        "exampleSentence": "She's going to start her"
+      },
+      {
+        "id": "a1-12-kp-20",
+        "phrase": "next month",
+        "exampleSentence": "They're going to move"
+      },
+      {
+        "id": "a1-12-kp-21",
+        "phrase": "next year",
+        "exampleSentence": "I'm going to learn Spanish"
+      },
+      {
+        "id": "a1-12-kp-22",
+        "phrase": "twenty twenty-seven",
+        "exampleSentence": "In twenty twenty-seven, I'm going to finish school."
+      },
+      {
+        "id": "a1-12-kp-23",
+        "phrase": "twenty thirty",
+        "exampleSentence": "In twenty thirty, my"
+      },
+      {
+        "id": "a1-12-kp-24",
+        "phrase": "twenty thirty-five",
+        "exampleSentence": "We're going to buy a"
+      },
+      {
+        "id": "a1-12-kp-25",
+        "phrase": "twenty forty",
+        "exampleSentence": "In twenty forty, I'm going"
+      },
+      {
+        "id": "a1-12-kp-26",
+        "phrase": "twenty fifty",
+        "exampleSentence": "What is the world going to"
+      },
+      {
+        "id": "a1-12-kp-27",
+        "phrase": "twenty-one hundred",
+        "exampleSentence": "Are people going to live on"
+      }
+    ]
+  }
+]

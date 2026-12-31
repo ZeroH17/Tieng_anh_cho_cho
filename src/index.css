@@ -1,0 +1,182 @@
+@import "tailwindcss";
+@import "./styles/lucian-tokens.css";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-sans: "Inter", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #f6f4ef;
+    color: #171b1e;
+  }
+  .dark body {
+    background-color: #0b0d11;
+    color: #f1efea;
+  }
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Guaranteed opaque card surfaces so custom page backgrounds never bleed into lesson content */
+.sona-surface {
+  background-color: #ffffff;
+}
+.dark .sona-surface {
+  background-color: #14171f;
+}
+
+/* ================= Sona Accent Palettes ================= */
+:root,
+[data-accent="pine"] {
+  --sona-accent: #0f4c45;
+  --sona-accent-hover: #0d403a;
+  --sona-accent-soft: #e9f2f0;
+  --sona-accent-text: #0f4c45;
+  --sona-accent-border: #0f766e;
+}
+.dark,
+.dark[data-accent="pine"] {
+  --sona-accent-soft: rgba(15, 118, 110, 0.24);
+  --sona-accent-text: #5eead4;
+}
+
+[data-accent="indigo"] {
+  --sona-accent: #312e81;
+  --sona-accent-hover: #272469;
+  --sona-accent-soft: #ecebfd;
+  --sona-accent-text: #312e81;
+  --sona-accent-border: #4f46e5;
+}
+.dark[data-accent="indigo"] {
+  --sona-accent-soft: rgba(79, 70, 229, 0.24);
+  --sona-accent-text: #a5b4fc;
+}
+
+[data-accent="terracotta"] {
+  --sona-accent: #9a3412;
+  --sona-accent-hover: #7c2d12;
+  --sona-accent-soft: #fcedea;
+  --sona-accent-text: #9a3412;
+  --sona-accent-border: #c2410c;
+}
+.dark[data-accent="terracotta"] {
+  --sona-accent-soft: rgba(194, 65, 12, 0.24);
+  --sona-accent-text: #fdba74;
+}
+
+[data-accent="slate"] {
+  --sona-accent: #1e293b;
+  --sona-accent-hover: #0f172a;
+  --sona-accent-soft: #eaeef3;
+  --sona-accent-text: #1e293b;
+  --sona-accent-border: #475569;
+}
+.dark[data-accent="slate"] {
+  --sona-accent-soft: rgba(100, 116, 139, 0.26);
+  --sona-accent-text: #e2e8f0;
+}
+
+[data-accent="olive"] {
+  --sona-accent: #3f4e2c;
+  --sona-accent-hover: #323f23;
+  --sona-accent-soft: #eef2e7;
+  --sona-accent-text: #3f4e2c;
+  --sona-accent-border: #5a6f3d;
+}
+.dark[data-accent="olive"] {
+  --sona-accent-soft: rgba(90, 111, 61, 0.28);
+  --sona-accent-text: #bef264;
+}
+
+.sona-accent-bg {
+  background-color: var(--sona-accent);
+  color: #ffffff;
+}
+.sona-accent-bg-hover:hover {
+  background-color: var(--sona-accent-hover);
+}
+.sona-accent-soft {
+  background-color: var(--sona-accent-soft);
+}
+.sona-accent-text {
+  color: var(--sona-accent-text);
+}
+.sona-accent-border {
+  border-color: var(--sona-accent-border);
+}
+
+.font-reader-serif {
+  font-family: Georgia, "Times New Roman", Cambria, serif;
+}
+
+[data-reduce-motion="true"] *,
+[data-reduce-motion="true"] *::before,
+[data-reduce-motion="true"] *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* Smooth blur scaffolding for Comprehensible Input */
+.transcript-blur {
+  filter: blur(6px);
+  user-select: none;
+  transition: filter 0.18s ease;
+}
+.transcript-blur:hover,
+.transcript-blur-revealed {
+  filter: blur(0px);
+  user-select: text;
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.55);
+}
+
+/* Audio wave bars animation for TTS mode */
+@keyframes eq-bounce {
+  0%, 100% { transform: scaleY(0.28); }
+  50% { transform: scaleY(1); }
+}
+.eq-bar {
+  transform-origin: bottom;
+  animation: eq-bounce 0.9s ease-in-out infinite;
+}
+.eq-bar:nth-child(2) { animation-delay: 0.15s; animation-duration: 0.75s; }
+.eq-bar:nth-child(3) { animation-delay: 0.3s; animation-duration: 1.05s; }
+.eq-bar:nth-child(4) { animation-delay: 0.1s; animation-duration: 0.85s; }
+.eq-bar:nth-child(5) { animation-delay: 0.25s; animation-duration: 0.95s; }
+
+/* 3D card flip for Audio-First SRS Flashcards */
+.perspective-1000 {
+  perspective: 1200px;
+}
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
